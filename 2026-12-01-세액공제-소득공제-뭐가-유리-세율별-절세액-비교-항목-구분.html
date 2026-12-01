@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>세액공제 소득공제 뭐가 유리 — 세율별 절세액 비교와 항목 구분 | 경제·금융</title>
+  <meta name="description" content="소득공제는 과세표준을 줄이고 세액공제는 산출세액에서 직접 뺀다. 같은 100만 원이라도 소득공제는 세율 6%면 6만 원, 24%면 24만 원이고 세액공제 15%는 누구나 15만 원이다. 연말정산 항목별 구분과 계산 순서를 정리했다.">
+  <meta name="keywords" content="세액공제 소득공제 차이, 소득공제 세액공제 뭐가 유리, 연말정산 계산 순서, 과세표준 세율, 산출세액, 표준세액공제 13만원, 자녀세액공제, 근로소득세액공제, 연말정산 항목">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif; font-size: 17px; line-height: 1.8; color: #1a1a1a; background: #f2f4f8; }
+    .article-wrap { max-width: 800px; margin: 0 auto; background: #fff; }
+    .hero { background: linear-gradient(135deg, #0d3b66 0%, #1a5f8a 45%, #2a7ab0 100%); padding: 48px 36px 40px; position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; right: -60px; bottom: -60px; width: 220px; height: 220px; background: rgba(255,255,255,0.05); border-radius: 50%; }
+    .category-badge { display: inline-block; background: #bbd7ee; color: #0d3b66; font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 20px; letter-spacing: 0.5px; margin-bottom: 20px; }
+    .hero h1 { font-size: clamp(21px, 3.8vw, 30px); font-weight: 900; color: #fff; line-height: 1.45; margin-bottom: 16px; word-break: keep-all; }
+    .hero-sub { color: rgba(255,255,255,0.80); font-size: 15px; line-height: 1.7; word-break: keep-all; }
+    .hero-meta { margin-top: 24px; font-size: 13px; color: rgba(255,255,255,0.58); display: flex; gap: 16px; flex-wrap: wrap; }
+    .body-content { padding: 40px 36px; }
+    .summary-box { background: #e6f0fa; border-left: 5px solid #1a5f8a; border-radius: 0 12px 12px 0; padding: 24px 28px; margin-bottom: 40px; }
+    .summary-box h2 { font-size: 14px; font-weight: 700; color: #1a5f8a; letter-spacing: 1px; margin-bottom: 14px; }
+    .summary-box ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .summary-box li { font-size: 15.5px; color: #0d3b66; font-weight: 500; padding-left: 22px; position: relative; word-break: keep-all; }
+    .summary-box li::before { content: '▶'; position: absolute; left: 0; color: #1a5f8a; font-size: 11px; top: 4px; }
+    h2.sec { font-size: 21px; font-weight: 800; color: #0d3b66; margin: 40px 0 16px; padding-bottom: 10px; border-bottom: 2px solid #e6f0fa; word-break: keep-all; }
+    h3.sub { font-size: 17px; font-weight: 700; color: #1a5f8a; margin: 26px 0 10px; word-break: keep-all; }
+    p { margin-bottom: 16px; word-break: keep-all; color: #333; }
+    strong { color: #0d3b66; }
+    ul.plain { margin: 0 0 18px 0; padding-left: 20px; }
+    ul.plain li { margin-bottom: 8px; word-break: keep-all; }
+    .pullquote { background: #f3f8fd; border-left: 4px solid #5b9bd5; padding: 20px 24px; margin: 28px 0; border-radius: 0 8px 8px 0; font-size: 16.5px; font-weight: 600; color: #0d3b66; line-height: 1.75; word-break: keep-all; }
+    .infographic-section { background: #f3f8fd; border-radius: 16px; padding: 36px 28px; margin: 40px 0; }
+    .infographic-section h3 { font-size: 16px; font-weight: 700; color: #0d3b66; margin-bottom: 28px; text-align: center; }
+    .bar-chart { display: flex; flex-direction: column; gap: 18px; }
+    .bar-item { display: flex; flex-direction: column; gap: 6px; }
+    .bar-label { font-size: 13.5px; font-weight: 600; color: #37474f; display: flex; justify-content: space-between; gap: 10px; }
+    .bar-label .val { color: #0d3b66; font-weight: 700; white-space: nowrap; }
+    .bar-track { height: 26px; background: #d6e4f2; border-radius: 6px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 6px; display: flex; align-items: center; padding-left: 10px; font-size: 12px; font-weight: 700; color: #fff; }
+    .bar-teal { background: linear-gradient(90deg, #0d3b66, #5b9bd5); }
+    .bar-cyan { background: linear-gradient(90deg, #12507f, #7fb8e6); }
+    .bar-amber { background: linear-gradient(90deg, #ef6c00, #ffb300); }
+    .bar-grey { background: linear-gradient(90deg, #546e7a, #90a4ae); }
+    table.rate { width: 100%; border-collapse: collapse; margin: 22px 0; font-size: 14.5px; }
+    table.rate th, table.rate td { border: 1px solid #c5d9ec; padding: 10px 12px; text-align: left; word-break: keep-all; }
+    table.rate th { background: #e6f0fa; color: #0d3b66; font-weight: 700; }
+    table.rate td.up { color: #0d3b66; font-weight: 700; }
+    table.rate td.down { color: #c62828; font-weight: 700; }
+    table.rate td.new { color: #ef6c00; font-weight: 700; }
+    .steps { counter-reset: st; display: flex; flex-direction: column; gap: 14px; margin: 22px 0; }
+    .step { position: relative; padding-left: 46px; }
+    .step::before { counter-increment: st; content: counter(st); position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 50%; background: #1a5f8a; color: #fff; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; }
+    .step-t { font-weight: 700; color: #0d3b66; margin-bottom: 2px; }
+    .step-d { font-size: 14.5px; color: #455a64; line-height: 1.65; word-break: keep-all; }
+    .impact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; margin: 24px 0; }
+    .impact-card { background: #fff; border: 1.5px solid #bbd7ee; border-radius: 12px; padding: 20px; text-align: center; }
+    .impact-num { font-size: 26px; font-weight: 900; color: #0d3b66; display: block; margin-bottom: 6px; }
+    .impact-label { font-size: 13px; color: #546e7a; line-height: 1.5; }
+    .flow { display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px; margin: 8px 0 4px; }
+    .flow-box { flex: 1 1 150px; background: #fff; border: 1.5px solid #bbd7ee; border-radius: 10px; padding: 14px 16px; }
+    .flow-box .ft { font-size: 13px; font-weight: 700; color: #1a5f8a; margin-bottom: 4px; }
+    .flow-box .fd { font-size: 13px; color: #546e7a; line-height: 1.55; word-break: keep-all; }
+    .legend { font-size: 13.5px; color: #37474f; }
+    .legend span.key { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; vertical-align: middle; }
+    .note { font-size: 12.5px; color: #90a4ae; margin-top: 12px; margin-bottom: 0; }
+    .formula { background: #f3f8fd; border: 1.5px dashed #5b9bd5; border-radius: 12px; padding: 22px 24px; margin: 24px 0; text-align: center; }
+    .formula .f-main { font-size: 16.5px; font-weight: 800; color: #0d3b66; line-height: 1.8; word-break: keep-all; }
+    .formula .f-note { font-size: 13px; color: #2a7ab0; margin-top: 10px; margin-bottom: 0; }
+    .warnbox { background: #fff8e1; border-left: 5px solid #f9a825; border-radius: 0 12px 12px 0; padding: 20px 24px; margin: 26px 0; }
+    .warnbox .wt { font-size: 14px; font-weight: 800; color: #ef6c00; margin-bottom: 8px; }
+    .warnbox p { font-size: 15px; color: #5d4037; margin-bottom: 0; word-break: keep-all; }
+    .case { background: #fff; border: 1.5px solid #bbd7ee; border-left: 5px solid #1a5f8a; border-radius: 0 10px 10px 0; padding: 18px 22px; margin: 20px 0; }
+    .case .ct { font-size: 13.5px; font-weight: 800; color: #0d3b66; margin-bottom: 6px; letter-spacing: 0.3px; }
+    .case p { font-size: 14.8px; margin-bottom: 8px; }
+    .case p:last-child { margin-bottom: 0; }
+    .hashtag-wrap { margin-top: 44px; padding-top: 24px; border-top: 1px solid #e0e0e0; display: flex; flex-wrap: wrap; gap: 8px; }
+    .hashtag { background: #e6f0fa; color: #1a5f8a; font-size: 13px; font-weight: 600; padding: 5px 14px; border-radius: 20px; }
+    .sources { margin-top: 36px; padding: 20px 24px; background: #fafafa; border-radius: 10px; border: 1px solid #e0e0e0; }
+    .sources h4 { font-size: 13px; font-weight: 700; color: #546e7a; margin-bottom: 10px; letter-spacing: 0.5px; }
+    .sources a { display: block; font-size: 13px; color: #1a5f8a; text-decoration: none; margin-bottom: 5px; line-height: 1.5; word-break: break-all; }
+    .sources a:hover { text-decoration: underline; }
+    .disclaimer { margin-top: 20px; font-size: 12.5px; color: #9e9e9e; line-height: 1.7; padding: 16px 20px; background: #fafafa; border-radius: 8px; border: 1px solid #eeeeee; }
+    @media (max-width: 600px) { .hero { padding: 32px 20px 28px; } .body-content { padding: 28px 20px; } .infographic-section { padding: 24px 16px; } table.rate { font-size: 13px; } table.rate th, table.rate td { padding: 8px 7px; } }
+  </style>
+<!-- SEO:BEGIN -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://sangsang.ephseed.com/2026-12-01-%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C-%EC%86%8C%EB%93%9D%EA%B3%B5%EC%A0%9C-%EB%AD%90%EA%B0%80-%EC%9C%A0%EB%A6%AC-%EC%84%B8%EC%9C%A8%EB%B3%84-%EC%A0%88%EC%84%B8%EC%95%A1-%EB%B9%84%EA%B5%90-%ED%95%AD%EB%AA%A9-%EA%B5%AC%EB%B6%84">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="생생 정보통">
+<meta property="og:title" content="세액공제 소득공제 뭐가 유리 — 세율별 절세액 비교와 항목 구분 | 경제·금융">
+<meta property="og:description" content="소득공제는 과세표준을 줄이고 세액공제는 산출세액에서 직접 뺀다. 같은 100만 원이라도 소득공제는 세율 6%면 6만 원, 24%면 24만 원이고 세액공제 15%는 누구나 15만 원이다. 연말정산 항목별 구분과 계산 순서를 정리했다.">
+<meta property="og:url" content="https://sangsang.ephseed.com/2026-12-01-%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C-%EC%86%8C%EB%93%9D%EA%B3%B5%EC%A0%9C-%EB%AD%90%EA%B0%80-%EC%9C%A0%EB%A6%AC-%EC%84%B8%EC%9C%A8%EB%B3%84-%EC%A0%88%EC%84%B8%EC%95%A1-%EB%B9%84%EA%B5%90-%ED%95%AD%EB%AA%A9-%EA%B5%AC%EB%B6%84">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://sangsang.ephseed.com/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sangsang.ephseed.com/assets/og-default.png">
+<meta property="article:published_time" content="2026-12-01T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-01T09:00:00+09:00">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N28MJLW4W9"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-N28MJLW4W9");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://sangsang.ephseed.com/#organization", "name": "생생 정보통", "url": "https://sangsang.ephseed.com/"}, {"@type": "WebSite", "@id": "https://sangsang.ephseed.com/#website", "url": "https://sangsang.ephseed.com/", "name": "생생 정보통", "description": "매일 아침 배달되는 경제·정책·생활 정보 브리핑", "inLanguage": "ko-KR", "publisher": {"@id": "https://sangsang.ephseed.com/#organization"}}, {"@type": "Article", "@id": "https://sangsang.ephseed.com/2026-12-01-%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C-%EC%86%8C%EB%93%9D%EA%B3%B5%EC%A0%9C-%EB%AD%90%EA%B0%80-%EC%9C%A0%EB%A6%AC-%EC%84%B8%EC%9C%A8%EB%B3%84-%EC%A0%88%EC%84%B8%EC%95%A1-%EB%B9%84%EA%B5%90-%ED%95%AD%EB%AA%A9-%EA%B5%AC%EB%B6%84#page", "url": "https://sangsang.ephseed.com/2026-12-01-%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C-%EC%86%8C%EB%93%9D%EA%B3%B5%EC%A0%9C-%EB%AD%90%EA%B0%80-%EC%9C%A0%EB%A6%AC-%EC%84%B8%EC%9C%A8%EB%B3%84-%EC%A0%88%EC%84%B8%EC%95%A1-%EB%B9%84%EA%B5%90-%ED%95%AD%EB%AA%A9-%EA%B5%AC%EB%B6%84", "headline": "세액공제 소득공제 뭐가 유리 — 세율별 절세액 비교와 항목 구분 | 경제·금융", "description": "소득공제는 과세표준을 줄이고 세액공제는 산출세액에서 직접 뺀다. 같은 100만 원이라도 소득공제는 세율 6%면 6만 원, 24%면 24만 원이고 세액공제 15%는 누구나 15만 원이다. 연말정산 항목별 구분과 계산 순서를 정리했다.", "inLanguage": "ko-KR", "image": "https://sangsang.ephseed.com/assets/og-default.png", "isPartOf": {"@id": "https://sangsang.ephseed.com/#website"}, "datePublished": "2026-12-01", "dateModified": "2026-12-01", "author": {"@id": "https://sangsang.ephseed.com/#organization"}, "publisher": {"@id": "https://sangsang.ephseed.com/#organization"}}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+<!-- ============================================= -->
+<!-- 카카오 애드핏 광고 — ads_fix.py 자동 주입      -->
+<!-- 직접 지우지 말 것. 지우면 그 페이지는 무수익.   -->
+<!-- ============================================= -->
+<div style="display:flex;justify-content:center;margin:12px 0;overflow:hidden;max-width:100%;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-EVlth33UH8CTDu2u"
+data-ad-width="728"
+data-ad-height="90"></ins>
+</div>
+<div class="kakao-right-fixed" style="position:fixed;top:100px;right:10px;z-index:1000;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-KMCr4AoIjIDsi9XA"
+data-ad-width="160"
+data-ad-height="600"></ins>
+</div>
+<style>@media (max-width:1200px){.kakao-right-fixed{display:none !important;}}</style>
+<!-- 새 도메인 전용 유닛 -->
+<div class="kakao-ad-lead" style="display:flex;justify-content:center;align-items:center;margin:14px auto;max-width:100%;overflow:hidden;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-qqfX36xk8gz6faM6"
+data-ad-width="320"
+data-ad-height="50"></ins>
+</div>
+<style>
+/* 728x90 은 모바일 화면에 들어가지 않는다. 가로 넘침·미노출 방지 */
+@media (max-width:767px){
+  ins.kakao_ad_area[data-ad-width="728"]{display:none !important;}
+  .fixed-top-ad{display:none !important;}
+}
+</style>
+<script type="text/javascript" src="//t1.kakaocdn.net/kas/static/ba.min.js" async></script>
+
+<article class="article-wrap">
+<!-- HUB:BREADCRUMB:BEGIN -->
+<nav class="hub-bc"><a href="/">생생 정보통</a> &rsaquo; <a href="/money/">금융·대출</a></nav>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생생 정보통", "item": "https://sangsang.ephseed.com/"}, {"@type": "ListItem", "position": 2, "name": "금융·대출", "item": "https://sangsang.ephseed.com/money/"}]}</script>
+<!-- HUB:BREADCRUMB:END -->
+  <header class="hero">
+    <div class="category-badge">💰 경제 · 금융</div>
+    <h1>세액공제 소득공제 뭐가 유리 — 세율별 절세액 비교와 항목 구분</h1>
+    <p class="hero-sub">연말정산 항목마다 &lsquo;소득공제&rsquo;와 &lsquo;세액공제&rsquo;가 따로 붙어 있다. <b>같은 100만 원을 써도 줄어드는 세금이 다른 이유</b>를 계산 순서와 세율별 절세액으로 비교하고, 어떤 항목이 어느 쪽인지 정리했다.</p>
+    <div class="hero-meta"><span>💰 경제 · 금융</span><span>📅 2026년 12월 1일</span><span>⏱️ 약 9분</span></div>
+  </header>
+  <div class="body-content">
+    <div class="summary-box">
+      <h2>핵심 요약</h2>
+      <ul>
+        <li><strong>소득공제</strong>는 세금을 매기는 기준 금액(과세표준)을 줄이고, <strong>세액공제</strong>는 계산된 세금(산출세액)에서 곧바로 뺀다. 소득공제 효과는 <strong>내 세율</strong>에 비례하고, 세액공제는 세율과 상관없이 <strong>공제율</strong>만큼이다.</li>
+        <li>같은 100만 원 공제라면 세율 6% 구간은 6만 원, 15%는 15만 원, 24%는 24만 원, 35%는 35만 원이 줄어든다(지방소득세 10% 별도). 세액공제 15% 항목은 어느 구간이든 15만 원이다.</li>
+        <li>항목별로 어느 쪽인지는 이미 정해져 있어 고를 수 없다. 대신 <strong>내 과세표준 구간</strong>을 알면 소득공제 항목(신용카드·주택자금 등)과 세액공제 항목(교육비·의료비·기부금·연금계좌 등)에 얼마를 더 쓸지 판단할 수 있다.</li>
+      </ul>
+    </div>
+
+    <p>연말정산 안내문을 펼치면 &lsquo;소득공제&rsquo;와 &lsquo;세액공제&rsquo;라는 두 단어가 번갈아 나온다. 둘 다 &ldquo;세금을 깎아 준다&rdquo;는 뜻이지만 깎는 지점이 다르다. 한쪽은 세금을 계산하기 전의 금액을 줄이고, 다른 쪽은 세금을 다 계산한 뒤 결과값에서 뺀다. 이 차이를 모르면 &ldquo;신용카드는 15% 공제인데 왜 돌려받는 돈은 적지?&rdquo; 같은 혼란이 생긴다. 이 글은 소득세 계산 순서부터 풀어서, 소득공제와 세액공제가 어떻게 다르게 작동하는지, 어떤 항목이 어느 쪽인지 한 번에 비교한다.</p>
+
+    <h2 class="sec">계산 순서 — 공제가 끼어드는 두 지점</h2>
+    <p>근로소득세는 아래 순서로 계산된다. 소득공제는 3~4번 단계에서, 세액공제는 6번 단계에서 들어간다.</p>
+    <div class="flow">
+      <div class="flow-box"><div class="ft">1. 총급여</div><div class="fd">비과세를 뺀 1년 치 급여 합계</div></div>
+      <div class="flow-box"><div class="ft">2. 근로소득금액</div><div class="fd">총급여 − 근로소득공제(총급여에 따라 자동 계산)</div></div>
+      <div class="flow-box"><div class="ft">3. 과세표준</div><div class="fd">근로소득금액 − <b>소득공제</b>(인적공제·보험료·신용카드 등)</div></div>
+      <div class="flow-box"><div class="ft">4. 산출세액</div><div class="fd">과세표준 × 세율(6~45%) − 누진공제</div></div>
+      <div class="flow-box"><div class="ft">5. 결정세액</div><div class="fd">산출세액 − <b>세액공제</b>(근로소득·자녀·교육비·의료비 등)</div></div>
+      <div class="flow-box"><div class="ft">6. 환급·추납</div><div class="fd">결정세액 − 이미 월급에서 뗀 세금</div></div>
+    </div>
+    <p>월급에서 매달 떼는 간이세액은 &lsquo;대충 낸 세금&rsquo;이고, 연말정산은 1년이 끝난 뒤 실제 결정세액과 비교해 모자라면 더 내고 넘치면 돌려받는 절차다. 환급액이 많은 해에는 공제를 많이 받은 것이 아니라 <strong>미리 낸 세금이 결정세액보다 많았던 것</strong>이다.</p>
+
+    <h2 class="sec">소득공제란 — 세율이 높을수록 효과가 커진다</h2>
+    <p>소득공제는 과세표준을 줄인다. 줄어든 금액에 <strong>내가 속한 구간의 세율</strong>이 곱해져 세금이 감소한다. 2023년부터 적용 중인 소득세 세율 구간은 아래와 같다(과세표준 기준, 지방소득세 별도).</p>
+    <table class="rate">
+      <tr><th>과세표준</th><th>세율</th><th>누진공제액</th></tr>
+      <tr><td>1,400만 원 이하</td><td>6%</td><td>—</td></tr>
+      <tr><td>1,400만 초과 ~ 5,000만 원</td><td>15%</td><td>126만 원</td></tr>
+      <tr><td>5,000만 초과 ~ 8,800만 원</td><td>24%</td><td>576만 원</td></tr>
+      <tr><td>8,800만 초과 ~ 1.5억 원</td><td>35%</td><td>1,544만 원</td></tr>
+      <tr><td>1.5억 초과 ~ 3억 원</td><td>38%</td><td>1,994만 원</td></tr>
+      <tr><td>3억 초과 ~ 5억 원</td><td>40%</td><td>2,594만 원</td></tr>
+      <tr><td>5억 초과 ~ 10억 원</td><td>42%</td><td>3,594만 원</td></tr>
+      <tr><td>10억 원 초과</td><td>45%</td><td>6,594만 원</td></tr>
+    </table>
+    <p>예를 들어 과세표준이 6,000만 원인 근로자가 소득공제를 100만 원 더 받으면 과세표준이 5,900만 원이 되고, 세금은 100만 원 × 24% = <strong>24만 원</strong> 줄어든다. 과세표준이 3,000만 원인 근로자라면 같은 100만 원 공제가 15%인 <strong>15만 원</strong>이다. 이것이 &ldquo;소득공제는 고소득자에게 유리하다&rdquo;는 말의 실제 의미다.</p>
+    <p>한 가지 더 있다. 소득공제로 과세표준이 구간 경계 아래로 내려가면 그 구간 안에서 세율이 낮아지는 효과가 겹친다. 반대로 구간 경계에서 한참 아래라면 추가 효과는 없다.</p>
+    <h3 class="sub">대표적인 소득공제 항목</h3>
+    <ul class="plain">
+      <li><strong>인적공제</strong>: 본인·배우자·부양가족 1명당 연 150만 원(기본공제), 경로우대·장애인 등은 추가공제</li>
+      <li><strong>4대보험 보험료</strong>: 국민연금·건강보험·고용보험 근로자 부담분은 전액 공제 대상이다(<a href="/2026-11-26-4대보험-요율-2026-근로자-부담-비율-월급-공제액-계산방법">4대보험 요율 정리</a>)</li>
+      <li><strong>신용카드 등 사용금액</strong>: 총급여 25% 초과분에 카드 15%·체크카드·현금영수증 30% 등(<a href="/2026-11-22-신용카드-소득공제-계산법-총급여-25퍼센트-문턱-체크카드-현금영수증-공제율-비교">신용카드 소득공제 계산법</a>)</li>
+      <li><strong>주택자금</strong>: 주택청약종합저축 납입액, 주택임차차입금 원리금 상환액, 장기주택저당차입금 이자 상환액 등(요건별 한도 적용)</li>
+    </ul>
+
+    <h2 class="sec">세액공제란 — 세율과 상관없이 같은 효과</h2>
+    <p>세액공제는 4번 단계에서 나온 산출세액에서 직접 뺀다. 지출 100만 원에 공제율 15%이면 <strong>과세표준이 얼마든 15만 원</strong>이 줄어든다. 그래서 저소득자와 고소득자의 혜택 차이가 소득공제보다 훨씬 작다. 다만 대부분 항목에 한도가 있고, 산출세액보다 큰 세액공제는 환급되지 않는다(근로소득세액공제처럼 별도 한도가 있는 항목 포함).</p>
+    <div class="warnbox">
+      <div class="wt">⚠️ 세액공제는 &lsquo;낸 세금&rsquo;까지만 줄어든다</div>
+      <p>세액공제는 산출세액에서 빼기 때문에, 공제 합계가 산출세액을 넘으면 그 초과분은 돌려받지 못한다. 총급여가 낮아 낼 세금 자체가 적은 근로자는 세액공제 항목을 많이 채워도 효과가 막힐 수 있다. 근로장려금·자녀장려금 같은 환급형 제도는 별개다.</p>
+    </div>
+    <h3 class="sub">대표적인 세액공제 항목</h3>
+    <ul class="plain">
+      <li><strong>근로소득세액공제</strong>: 자동 적용. 산출세액 130만 원 이하분은 55%, 초과분은 30%를 더해 계산하며, 한도는 총급여 3,300만 원 이하 74만 원에서 시작해 총급여가 오를수록 줄어든다(국세청 안내 기준 20만~74만 원).</li>
+      <li><strong>자녀세액공제</strong>: 만 8세 이상 기본공제 대상 자녀가 1명이면 25만 원, 2명이면 55만 원, 3명부터는 1명당 40만 원이 추가된다(3명 95만 원, 4명 135만 원).</li>
+      <li><strong>표준세액공제</strong>: 근로자가 특별소득공제·특별세액공제·월세 세액공제를 신청하지 않으면 연 13만 원이 자동 적용된다.</li>
+      <li><strong>의료비·교육비·기부금·보험료</strong>: 지출액에 공제율(보험료 12%, 의료비·교육비 15%, 기부금 15% 등)을 곱해 공제한다. 항목별 한도와 대상자 요건이 따로 있다.</li>
+      <li><strong>연금계좌·월세</strong>: 연금저축·IRP는 12%(총급여 5,500만 원 이하 15%), 월세는 15%(총급여 5,500만 원 이하 17%) 등이다(<a href="/2026-10-08-연금저축-IRP-세액공제-한도-환급액">연금저축·IRP 세액공제 한도</a>, <a href="/2026-10-15-월세-세액공제-조건-공제율-한도-서류">월세 세액공제 조건</a>).</li>
+    </ul>
+
+    <div class="infographic-section">
+      <h3>같은 100만 원 공제를 받았을 때 줄어드는 세금 (지방소득세 별도)</h3>
+      <div class="bar-chart">
+        <div class="bar-item"><div class="bar-label"><span>소득공제 · 과세표준 1,400만 원 이하 (6%)</span><span class="val">6만 원</span></div><div class="bar-track"><div class="bar-fill bar-grey" style="width:17.1%"></div></div></div>
+        <div class="bar-item"><div class="bar-label"><span>소득공제 · 1,400만~5,000만 원 (15%)</span><span class="val">15만 원</span></div><div class="bar-track"><div class="bar-fill bar-cyan" style="width:42.9%"></div></div></div>
+        <div class="bar-item"><div class="bar-label"><span>소득공제 · 5,000만~8,800만 원 (24%)</span><span class="val">24만 원</span></div><div class="bar-track"><div class="bar-fill bar-teal" style="width:68.6%"></div></div></div>
+        <div class="bar-item"><div class="bar-label"><span>소득공제 · 8,800만~1.5억 원 (35%)</span><span class="val">35만 원</span></div><div class="bar-track"><div class="bar-fill bar-amber" style="width:100%"></div></div></div>
+        <div class="bar-item"><div class="bar-label"><span>세액공제 15% 항목 (모든 구간 동일)</span><span class="val">15만 원</span></div><div class="bar-track"><div class="bar-fill bar-cyan" style="width:42.9%"></div></div></div>
+        <div class="bar-item"><div class="bar-label"><span>세액공제 12% 항목 (보험료 등)</span><span class="val">12만 원</span></div><div class="bar-track"><div class="bar-fill bar-grey" style="width:34.3%"></div></div></div>
+      </div>
+      <p class="note">출처: 소득세법 세율 구간과 항목별 공제율을 100만 원에 적용해 직접 계산. 막대 길이는 최대값(35만 원) 대비 비중.</p>
+    </div>
+
+    <h2 class="sec">뭐가 유리한가 — 구간별로 달라지는 판단</h2>
+    <p>&ldquo;소득공제가 유리하냐 세액공제가 유리하냐&rdquo;는 질문은 정확히는 <strong>&ldquo;내 세율이 공제율보다 높은가 낮은가&rdquo;</strong>다. 세액공제율이 15%인 항목과 소득공제 항목을 같은 금액으로 비교하면 이렇다.</p>
+    <table class="rate">
+      <tr><th>내 과세표준 구간</th><th>소득공제 100만 원</th><th>세액공제 15% 100만 원</th><th>유리한 쪽</th></tr>
+      <tr><td>1,400만 원 이하 (6%)</td><td>6만 원</td><td>15만 원</td><td class="up">세액공제</td></tr>
+      <tr><td>1,400만~5,000만 원 (15%)</td><td>15만 원</td><td>15만 원</td><td class="up">동일</td></tr>
+      <tr><td>5,000만~8,800만 원 (24%)</td><td>24만 원</td><td>15만 원</td><td class="up">소득공제</td></tr>
+      <tr><td>8,800만~1.5억 원 (35%)</td><td>35만 원</td><td>15만 원</td><td class="up">소득공제</td></tr>
+    </table>
+    <p>다만 위 비교는 &ldquo;같은 금액을 똑같이 공제받는다면&rdquo;이라는 가정이다. 현실에서는 신용카드 소득공제가 총급여 25% 문턱을 넘어야 하고, 교육비·의료비는 지출 자체가 정해져 있다. <strong>공제를 받으려고 지출을 늘리는 것은 대부분 손해</strong>다. 세금을 15만 원 줄이려고 100만 원을 쓰면 85만 원이 순지출이다. 쓸 일이 있는 지출을 어느 결제 수단·어느 명의로 묶을지 정하는 정도가 현실적인 활용 범위다.</p>
+    <div class="case">
+      <div class="ct">사례 · 총급여 5,000만 원대 근로자가 놓치기 쉬운 부분</div>
+      <p>과세표준이 5,000만 원 안팎이면 세율 15%와 24%의 경계에 걸려 있다. 이 경우 소득공제 항목(신용카드 초과분, 청약저축 등)을 늘려 과세표준을 5,000만 원 아래로 내리면, 내린 만큼에 대해서는 24%가 아니라 15%가 적용되어 효과가 구간 경계에서 달라진다. 연말에 공제 가능 금액이 얼마나 남았는지는 홈택스의 &lsquo;연말정산 미리보기&rsquo;로 가늠해 볼 수 있다.</p>
+    </div>
+
+    <h2 class="sec">나에게 미치는 영향 — 맞벌이·부양가족·사회초년생</h2>
+    <ul class="plain">
+      <li><strong>맞벌이</strong>: 부양가족 공제는 한 사람만 받을 수 있다. 보통 과세표준이 높은(세율이 높은) 쪽이 인적공제를 받으면 소득공제 효과가 커진다. 반대로 자녀세액공제·의료비는 세율과 무관하게 일정 비율이라 배분이 덜 민감하다. 의료비는 문턱(총급여 3%)이 있어 한쪽에 몰아주는 편이 유리한 경우가 많다.</li>
+      <li><strong>사회초년생</strong>: 낼 세금이 적으면 세액공제가 산출세액에 막혀 효과가 줄어든다. 대신 소득공제(신용카드·청약)나 근로장려금 같은 환급형 제도를 먼저 점검한다.</li>
+      <li><strong>고소득자</strong>: 소득공제의 절세 효과는 크지만 신용카드 소득공제 연 300만 원 한도, 주택 관련 소득공제 한도 같은 종합한도가 있다. 한도에 닿았다면 추가 지출은 효과가 없다.</li>
+    </ul>
+
+    <h2 class="sec">전망과 행동 제안</h2>
+    <p>소득세법은 해마다 조금씩 바뀐다. 2025년 귀속 연말정산부터 자녀세액공제가 1명 25만 원·2명 55만 원 등으로 10만 원씩 오르는 등 공제액은 매년 조정된다. 국세청은 2026년 1월 15일에 간소화 서비스를 열었고, 2026년 귀속분(2027년 1월 정산)의 개통일은 아직 공지되지 않았다. 예년처럼 1월 중순쯤 열릴 가능성이 있지만, 확정은 국세청 공지를 기다려야 한다.</p>
+    <p>정리하면 행동은 세 가지다. 첫째, 홈택스 &lsquo;연말정산 미리보기&rsquo;나 지난해 원천징수영수증으로 <strong>내 과세표준과 구간</strong>을 확인한다. 둘째, 구간이 높으면 소득공제 항목, 낮으면 세액공제 항목 중 &lsquo;원래 쓸 지출&rsquo;이 어디에 잡히는지 점검한다. 셋째, 간소화 서비스에 안 잡히는 자료(안경구입비 일부, 부양가족 증빙, 월세 계약서 등)는 12월 안에 서류를 챙겨 둔다.</p>
+
+    <div class="hashtag-wrap">
+      <span class="hashtag">#세액공제</span><span class="hashtag">#소득공제</span><span class="hashtag">#연말정산</span><span class="hashtag">#과세표준</span><span class="hashtag">#산출세액</span><span class="hashtag">#표준세액공제</span><span class="hashtag">#자녀세액공제</span><span class="hashtag">#절세</span>
+    </div>
+
+    <div class="sources">
+      <h4>📰 참고 출처</h4>
+      <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875" target="_blank" rel="noopener">국세청 — 근로소득세액공제 산출세액별 공제율·한도 안내</a>
+      <a href="https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=&nttSn=1347979" target="_blank" rel="noopener">국세청 공지 — 연말정산 간소화 서비스 2026년 1월 15일 개통 안내</a>
+      <a href="https://mobile.newsis.com/view/NISX20251217_0003444516" target="_blank" rel="noopener">뉴시스(2025.12.17) — 자녀세액공제·고향사랑기부금 상향, 올해 연말정산 달라지는 점</a>
+      <a href="https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/promotion/1309120_1118.html" target="_blank" rel="noopener">복지로 — 2025년 귀속 연말정산, 무엇이 달라졌을까</a>
+      <a href="https://www.law.go.kr/법령/소득세법" target="_blank" rel="noopener">국가법령정보센터 — 소득세법(제55조 세율, 제59조의2 자녀세액공제 등)</a>
+    </div>
+
+    <p class="disclaimer">
+      ※ 본 아티클은 공개 자료를 정리한 정보성 콘텐츠이며 개별 사안에 대한 세무 상담이 아닙니다. 세율·공제율·한도는 세법 개정에 따라 바뀔 수 있고, 계산 사례는 다른 공제가 없다는 가정으로 직접 계산한 근사치입니다. 실제 공제 가능 여부와 금액은 국세청 홈택스·국세상담센터(126) 또는 세무 전문가를 통해 확인하시기 바랍니다.
+    </p>
+
+<!-- COUPANG:CARD:BEGIN key=tax_book -->
+<div class="cp-card" data-coupang-card="tax_book">
+<style>
+.cp-card{box-sizing:border-box;margin:26px 0 10px;padding:16px 18px;border:1px solid #e3e8ee;border-radius:10px;background:#fafbfc;font-family:'Noto Sans KR',-apple-system,BlinkMacSystemFont,sans-serif;text-align:left}
+.cp-card .cp-kicker{margin:0 0 10px;font-size:11.5px;letter-spacing:.02em;color:#8a95a1;font-weight:700}
+.cp-card .cp-row{display:flex;gap:14px;align-items:flex-start}
+.cp-card .cp-thumb{width:88px;height:88px;object-fit:cover;border:1px solid #e8ecf1;border-radius:8px;background:#fff;flex:none}
+.cp-card .cp-body{min-width:0}
+.cp-card .cp-name{margin:0 0 6px;font-size:14.5px;font-weight:700;line-height:1.45;color:#12202e}
+.cp-card .cp-why{margin:0 0 10px;font-size:13px;line-height:1.6;color:#5b6672}
+.cp-card .cp-link{margin:0;font-size:0;line-height:1}
+.cp-card .cp-btn{display:inline-block;padding:8px 14px;border-radius:6px;background:#1a5f8a;color:#fff;font-size:13px;font-weight:700;line-height:1.2;text-decoration:none}
+.cp-card .cp-price{display:inline-block;margin-left:8px;font-size:12px;color:#8a95a1;vertical-align:middle;line-height:1.4}
+.cp-card .cp-disc{margin:12px 0 0;padding-top:10px;border-top:1px dashed #e3e8ee;font-size:11px;line-height:1.5;color:#9aa4af}
+@media(max-width:520px){.cp-card .cp-thumb{width:64px;height:64px}}
+</style>
+<p class="cp-kicker">🛒 이 글과 함께 보면 좋은 제품</p>
+<div class="cp-row">
+<img class="cp-thumb" src="https://ads-partners.coupang.com/image1/UGyiGAlfkSlB41g8UOh13wE5I6_wozPgDsxR3jDa1GUti95AmOjhjl8S9O8D-odHrTF6w87MJnI-BSoLKOMS2Yef1HbYcD0clvuX89R6B5jcBshOkBI2q_AcVwSapOFVBVtg9FM-zwtgtRZjNpG-G_LC4-ayQEbIboh8ZIQgHdTKtFwbLFi6yRyP0Ude_fjxYGlSIqo-HVnb9hzFB7g5bdWTcY-KLfv6HzLOqkraQkQptBAGea-aFuufMoiWgD7RAW4SyZ6ADrOAzaCHPTy-10K-L2YVAi2peoSejskjEE4pzfEV1-15v1s9-P5PEI3EWobMgPJeq2pGM06lhHABLcIScJQCmBBZgJBuyrpN9t19K3b76-M-Sdpzzb2JHFUtVLApxWXv_l3dJZb1MmaYqPNSSO6l-l18vPH8R3XrtW2Sbt2spA9Sev-srtklnlDqbAA2sC5TJHQhObsrgW19vkhPWV7_1ZNJ92-ecFimv0_QnjzOo8kOSF8XPsotpvwPc7Q73Ys038C4oHo3e0QzUJ_epjMa4zJb2KZcGxcjgNQO6b4o" alt="절세 모음.zip 1 : 개인편 2026 개정세법 반영" width="88" height="88" loading="lazy">
+<div class="cp-body">
+<p class="cp-name">절세 모음.zip 1 : 개인편 2026 개정세법 반영</p>
+<p class="cp-why">2026 개정세법 반영 — 증여·종부세·연말정산 개인 절세 정리</p>
+<p class="cp-link"><a class="cp-btn" href="https://link.coupang.com/re/AFFSDP?lptag=AF4166987&amp;subid=sangsang-taxbook&amp;pageKey=9442826236&amp;itemId=28086431369&amp;vendorItemId=95242301989&amp;traceid=V0-153-9cda0c1686816e5c&amp;requestid=20261201092507216135676546&amp;token=31850C%7CMIXED&amp;pt=0&amp;slot=4" target="_blank" rel="nofollow sponsored noopener">쿠팡에서 보기 →</a><span class="cp-price">로켓배송 · 가격·재고는 쿠팡에서 확인하세요.</span></p>
+</div>
+</div>
+<p class="cp-disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+</div>
+<!-- COUPANG:CARD:END -->
+  </div>
+<!-- HUB:RELATED:BEGIN -->
+<style>
+.hub-bc{font-size:13px;color:#5b6672;margin:0 0 18px;font-family:'Noto Sans KR',sans-serif}
+.hub-bc a{color:#5b6672;text-decoration:none}.hub-bc a:hover{text-decoration:underline}
+.hub-rel{margin:38px 0 6px;padding:20px 22px;border:1px solid #e3e8ee;border-radius:10px;
+  background:#fafbfc;font-family:'Noto Sans KR',sans-serif}
+.hub-rel h2{font-size:15px;margin:0 0 14px;font-weight:700;color:#12202e;
+  font-family:'Noto Sans KR',sans-serif;border:0;padding:0}
+.hub-rel ul{list-style:none;padding:0;margin:0}
+.hub-rel li{padding:7px 0;font-size:14.5px;line-height:1.55}
+.hub-rel li a{color:#12202e;text-decoration:none}
+.hub-rel li a:hover{color:#1a5f8a;text-decoration:underline}
+.hub-rel .hub-more{margin:14px 0 0;font-size:13.5px}
+.hub-rel .hub-more a{color:#1a5f8a;text-decoration:none;font-weight:700}
+</style>
+<aside class="hub-rel">
+  <h2>같은 분야 다른 글 — 금융·대출</h2>
+  <ul>
+    <li><a href="/2026-08-18-예금자보호-한도-1억원">예금자보호 한도 1억원 — 보호 대상 상품과 금융회사별 계산 기준 정리</a></li>
+    <li><a href="/2026-08-26-스트레스-DSR-3단계-적용-조건">스트레스 DSR 3단계 적용 조건 — 가산금리와 대출 한도 차이</a></li>
+    <li><a href="/2026-09-25-IRP-세액공제-한도-계산법">IRP 세액공제 한도 계산법 — 연금저축 합산 900만원과 공제율 차이</a></li>
+    <li><a href="/2026-10-08-연금저축-IRP-세액공제-한도-환급액">연금저축 IRP 세액공제 한도 — 900만원 공제율과 환급액 구하는 방법</a></li>
+    <li><a href="/2026-10-17-금융소득종합과세-기준-2천만원-계산방법-신고시기">금융소득종합과세 2천만원 초과 시 세액 — 비교과세 방식과 신고 시기</a></li>
+    <li><a href="/2026-10-27-근로장려금-신청-자격-소득-재산-기준-기한후-신청-방법">근로장려금 자격 — 가구별 소득 한도·재산 한도와 지급액 차이</a></li>
+    <li><a href="/2026-11-04-종합부동산세-납부기간-12월-1일-15일-납부방법-분납-한도-가산세">종합부동산세 납부기간 언제까지 — 12월 1~15일 납부 방법과 분납 한도</a></li>
+    <li><a href="/2026-11-12-증여세-면제-범위-배우자-6억-자녀-5천만원-혼인-1억-공제-10년-합산-계산법">증여세 면제 범위 — 배우자 6억·자녀 5천만원·혼인 1억 공제와 10년 합산 계산법</a></li>
+    <li><a href="/2026-11-22-신용카드-소득공제-계산법-총급여-25퍼센트-문턱-체크카드-현금영수증-공제율-비교">신용카드 소득공제 계산법 — 총급여 25% 문턱과 체크카드·현금영수증 공제율 비교</a></li>
+  </ul>
+  <p class="hub-more"><a href="/money/">금융·대출 전체 보기 →</a></p>
+</aside>
+<!-- HUB:RELATED:END -->
+</article>
+</body>
+</html>
