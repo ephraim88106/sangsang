@@ -1,0 +1,139 @@
+{
+ "_meta": {
+  "site": "sangsang.ephseed.com",
+  "purpose": "쿠팡 파트너스 카드용 상품 데이터 (coupang_cards.py 가 읽는다)",
+  "source": "ephraim/sangsang-picks.json (쿠팡 파트너스 Open API 조회 결과, 2026-12-01)",
+  "partnersId": "AF4166987",
+  "updated": "2026-12-01",
+  "note": [
+   "파트너스 API 인증키(비밀값)는 이 파일에 넣지 않는다 — 커밋 금지.",
+   "가격은 넣지 않는다 — 표시광고법 리스크. 카드에는 '가격·재고는 쿠팡에서 확인하세요'만 표기.",
+   "link.coupang.com 링크의 traceid·requestid 는 발급 세션값이라 나중에 만료될 수 있다.",
+   "링크가 죽으면 ephraim/picks_sangsang.py 로 JSON을 다시 뽑아 url 만 교체한다."
+  ]
+ },
+ "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+ "price_note": "가격·재고는 쿠팡에서 확인하세요.",
+ "products": {
+  "toothbrush": {
+   "group": "A",
+   "name": "오랄비 바이탈리티 초미세모 전동칫솔",
+   "why": "임플란트·치과 치료 뒤 집에서 챙기는 관리 — 초미세모 교체형 전동칫솔",
+   "productId": 8549496709,
+   "category": "가전디지털",
+   "rocket": true,
+   "image": "https://ads-partners.coupang.com/image1/gVc4VtxYFjqxY0D0gQKTATtuZPTaAHpCVbIIHoflpkMZyw6cQYjusXsZwchKIgu8Gq97pFffMxVWdqLTXaZPH-okXVDNiWM4p9xH7G0i5b9FRa4dHMNr6NPmXzjrUrmlOLqjfmefGD2BlnY1htYeEhEY6znfGIbzFY7kuBdg0sHkwKwpKrr-qI62vMBPdxfRFZGQZyAce-7isOL_fAxWXRde-R6krl9mUa_JFIEUC-s6ltWm17n-ebdwXiX6QNVxxcbItLgb57GqtuXUJqfgUQhXNrV_nYCAlZXsnKanEiWBC_tn44z6wpxCelD1a6fjSVlgNAKUIO62OnWW_qv22loNDZuG5b2B_R7w5MtVPKDdt-qMwoTrk3F4-ROX2KwvHh8OYlQuC9kuLX4d3otGgcdws8yIKC20wVzPf6duIb_V2bVv0Wn6RgcG3uHrT3q-RBQo-t93NE3AgtSzBugZt8ENkhOXOSQHDdLO0ZKi299Bi1GK9op9vz92GRUXZ5rgJ0pwps4r7b-B79glv7c5YFW8gfXjTQIQBgsZBE-rXwKP-6S29m3nalTGTESGu1duXee9rmN6",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=sangsang-toothbrush&pageKey=8549496709&itemId=17990327512&vendorItemId=85146911087&traceid=V0-153-1fe45ed52cdc2901&requestid=20261201092454470097259065&token=31850C%7CMIXED&pt=0&slot=6"
+  },
+  "cushion": {
+   "group": "A",
+   "name": "[34kg 탄탄한 고밀도폼] 유앤아이 자세변환용구 욕창방지 삼각쿠션 와상환자 체위변경 환자용 등받이 삼각베개",
+   "why": "요양·간병 준비물 — 와상 환자 체위변경과 욕창 방지용 삼각쿠션",
+   "productId": 9493130966,
+   "category": "생활용품",
+   "rocket": true,
+   "image": "https://ads-partners.coupang.com/image1/t_cg4JD1hqNcXcmvt-NJUUbw64bXrnSUEFqCScO4FGs5uZGmZPdlB-eGVNWVJJHMRZ45Ggw6ZukQ0KUSFwSbG9T-DkVLIecHa5vCRLV3L-cLemS7wl2nDBr_HOZH_ek3ztHnEHt4Hy0-p_gP9Wgv3oYdmX8XQ9kC5NGxmVS-kvUUrvXUdDGHHkMxOa20JvhwySQtey9BLpiBYltq99D_i-xej_-gR7plJ_YaIgs654v-owsdTggv1w_sX7NpC2KC4Ik4YR4cjklx9irB8BzsDNTMEp0FI20tFOTNR2xM8cLbuZtdFjqqh0eYcjOoHuJqx3p8wPPFF3lBS3mXhXed6DCb19utmHJSzmER7gmEFUJx9xwki757QTVQbQwJ7El4LYIdX7Wu8PmJxejcSz4UPfotwELCq7Q3a7ZdwzaxpvWawVDfDvf0SgiSqH_6Q9o21z-jlR5Q45wnOfl2A9UqRLp_7dQfiYhDp91A1a2XzP3Z8S4dmY76I9sd5h9LcXlmiihvS7zVw1eU4h1fXu8swIDpLFb9jB9Nr9qbwsU4l4KZq9mo7qS1WwWtTYK4coMLMFE=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=sangsang-cushion&pageKey=9493130966&itemId=28227374485&vendorItemId=96180671740&traceid=V0-153-e3d133db1e37a7ba&requestid=20261201092455831285705726&token=31850C%7CMIXED&pt=0&slot=1"
+  },
+  "labor_book": {
+   "group": "B",
+   "name": "고용노동부 근로기준법 급여수당관리 휴일휴가근태 인사노무관리 실무 설명서: 혼자서 따라하기 쉬운 모든 업무 6",
+   "why": "퇴직금·연차·수당 계산을 직접 확인할 때 보는 근로기준법 실무서",
+   "productId": 8498984948,
+   "category": "도서/음반",
+   "rocket": true,
+   "image": "https://ads-partners.coupang.com/image1/LtZ-xN6jC7OlGokgLtPNm49GgYoOTAEfHgKGmgg3zKP-_ZaMxQlkRhW5wSHwTCmllUzPxu7kiFuYybwOPmW19r928aaPkR-Ut1qZhqHCIgrSKVbovBAEO0w8NfBQ-9bGQVVDCibh-tQehoR4JOqWbn-SMmJhiKM0cvpJVxVGgOzcHyJcuYNtttdN3d46vGmKcUCR894mi0M-Ze0-y82jcD7IuvpcT6vzg3rUEAkQ435PKLskkJ_bHE6AaUTq6-a0U9hhasinY0-EMp8UPdkxOc7lgTjufDi65DqJKL_H_EQV7Hf0MAnStPLJnaiehEdsAVUJOd1lrOpSQNilfNB0KrkLP_U7YX4HrToELmBBx2zo3Qw5eFARxK1jS8etyw87ZLYkmTvfx70q1uiJp-BDTcNs6ftpf7Je917-HmrzgnMSWYOPT1gd9iLR6fhPrMAiQl-RfQzXTqWwZr647oxKhnvQCtkV8nkUXQJcYCsefqqwXQNcu-_SsMHg-U1Mag6B5-MuW47I69CoesTRH9NjcKAeQA36zGmwMp8Et0k0dbV__acAklU=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=sangsang-laborbook&pageKey=8498984948&itemId=24601023228&vendorItemId=91618514699&traceid=V0-153-4d0105dde4f5c784&requestid=20261201092457186030350887&token=31850C%7CGM&pt=0&slot=1"
+  },
+  "draft_tape": {
+   "group": "C",
+   "name": "코멧 국내생산 사계절 우레탄 문풍지 3M",
+   "why": "창틀 틈새 외풍 막아 난방비 줄이기 — 붙였다 떼는 우레탄 문풍지",
+   "productId": 8301704105,
+   "category": "생활용품",
+   "rocket": true,
+   "image": "https://ads-partners.coupang.com/image1/F-1sAKigPT42wTbSF5o1rvsRw1wGj6F2b15vxeGcW_y51DQW3mjcVjs2D9Gr5dqWaH_Fa7VY1nAN2H2LgbNvZu11jcKlkQFq0dRwVnf0LNr2QBoFGrLsSDqXFmNHE2bOd7tsMFdMLugjkOrfOO2v_0Q025YyMwf1ymT_wRkEmwpPhHGTIelKSHuvkYOpkootmFICnv_qrfd8WSsf5qU0hSmHniKQacpczcM-AUbCUziiQHhA2WfM5IHOjVBJJOzy9DhHPdlRE3tOeYjfSWGPdq67QJEENxfXE9ysACqQra3N36n1FSXAmwK42LFyKI7RebbolkVZ4X-S2k84RXQYvhAPJ9PdVBoPNthPNxVuPW0EiekIVD58hpC3l3jzKCz7pYihHU17o5e7q7fvYFbaaokU7l2k292Vj6zCvhDdRLSltvEv1zx_sOoWdTyiu2lv6FTDgieLcSsk1XJCE5y9E41Zhlg_y_XagiLJl9277xXoVNKIMh4Ny7tgpoR3UVy_Esa9_-knmFVec9h5gpLZV6bJxqyh3T1ByYRR5bFVFd_KL9Y=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=sangsang-drafttape&pageKey=8301704105&itemId=23949616846&vendorItemId=90971336248&traceid=V0-153-74fc51e5099fa497&requestid=20261201092459871176617897&token=31850C%7CMIXED&pt=0&slot=7"
+  },
+  "dehumidifier": {
+   "group": "C",
+   "name": "위닉스 뽀송 제습기 18L",
+   "why": "겨울 결로·곰팡이, 장마철 습기 잡는 18L 제습기",
+   "productId": 8855558837,
+   "category": "가전디지털",
+   "rocket": true,
+   "image": "https://ads-partners.coupang.com/image1/k8Z0GK01uyA7EJoDk0dbVAfmzVKDOlsn2N_bJtf-OTD_vUlAVYH5Mn_6ggC4IafwbZLBYd5ooyMgvRFRjrtZimIqvuR5_JR8jMS952OSz0yrRRUij6xVGeBI86Y3PvEDCSoc5IbHkcRVXakKnu4X2manDMVQvOL2l9n8r_au9-Yp7jx3ZPHXL3ESqQF98trWvYoyCJEg8boJjmL5dFxv5Ek3703xQdv_sqwBVJ-OoKSCcQnwLU8uXc8VZ1eWy4-FDuYOsNcPm7XlAiWebA3BVYqbhWE7DwzquDkqPrn656b7Td7kU3SE_D0pW0tmzdut3Hi-U4qIrvo40T9wTy0KI2PXCZMySZOF-hiMVjp7XpbWi6lRwLn5VWM61iyTn8Ljo6537MmSUKRz5uuv5FsIdN5eh-LXc2QwpnW5HNKQQYb9NuSDXh-kl9uFdKjSLgSzJD_2Os7c9wpC9RRZX73FMBqKbcnOrXHRESh2NOk_p3LpXoctU9VW8abAlecUipeNf9KRDHM1nallKvytqvoAapb5eDPvLfVJa13aP6en1a3MyfhVpUsT69MMge8KZFmavUp59sFhepWkQOTu3UNEpA==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=sangsang-dehumidifier&pageKey=8855558837&itemId=23271524549&vendorItemId=90303849626&traceid=V0-153-84be057dd4b6d5d8&requestid=20261201092458527014523756&token=31850C%7CMIXED&pt=0&slot=6"
+  },
+  "shredder": {
+   "group": "D",
+   "name": "카피어랜드 소형 문서세단기 12L",
+   "why": "주민등록등본·계좌 서류, 버리기 전에 파쇄하는 소형 세단기",
+   "productId": 8988589439,
+   "category": "문구/사무용품",
+   "rocket": true,
+   "image": "https://ads-partners.coupang.com/image1/ebLlO64clwYvZy_5edIR5sna39uOW2JqnB6qIhMIuxY2JCTyjHtRm6TcW1MBqB_kAfRwIGI0Gr4xtkXn7R1Xe7WVc-ds9YhqLOAUDRyb-yQtwUUS8wEwcsioXQJNXWHumD263xGieBHRGhWkJVtk4iLEjfF1rQMNirdogzrXsnDXqBaImndXt7vuJizmzt20TfzqGKOHmLClH5FJosrOU-6F31wfoScZb44t3OUTl4GyxiIA4SX8NG8OCD0aYuDTE4CjyF_PykROWaFjkzs586WnGASukShcDSMM6KzsCRN0ERmLOcpITkocrfRz3IYXE2xQijqti3ROK4aPdVg66zXYz7siTBxZNKWZG68HZ6GR6cdHkQ39-je6SrawZGWpukYpeDDf-zcL6HzKEYB1vsK17ojSXeB_iWZdR7F2BDblxEqm4Tjm-04cbXnW4NxrzzqByp-qHMB4GFvVxdgEcLYXFFwgaLS7-V2Btdhjh80B5368iR-a8gRUf6AdUUfl2nFvx71U5TBl0ykmu76DYusNWZ3grD9QFesZ7b_m3exs48nRFA==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=sangsang-shredder&pageKey=8988589439&itemId=26326592451&vendorItemId=93648672677&traceid=V0-153-bd656557ba6b3cb1&requestid=20261201092501266039441497&token=31850C%7CMIXED&pt=0&slot=8"
+  },
+  "desk_lamp": {
+   "group": "E",
+   "name": "홈플래닛 LED 안티 블루라이트 학습용 스탠드",
+   "why": "수험생 책상 조명 — 블루라이트 차단 학습용 스탠드",
+   "productId": 4705808410,
+   "category": "가구/홈인테리어",
+   "rocket": true,
+   "image": "https://ads-partners.coupang.com/image1/Tl0l6NWN7GdYvYK3Th1Ggj3b-ClMg8VJ_fnC5P6nO7w8NhHc2RcbxMtvcAVtEiTTUwlhOkWqPahEPmAj5bEeOnFjTNXwxiRAcJVt-e9Bm6YEWyWiPEqHFdz7ZUhUxhxtSql6xNPrjb4ulX5a5YRbS1iXyifwxi83hqn8SsszDaN2-W4Ladbk35ayjgvMadcQHMearr-PUl7GAopj18TGeTiQNS5jMeXAegK153BCco9Qh7mq3CT8dDm8wnM-AxZg2V9kU6YNnlr5nLGUWPRKH0NKTxCKC8uBDq7hQksTOSf5oNd9l1yl9ZovgRrb93UiUjY2mu-DExpDq5SOy--Ugn6b6KmHCTf0pEwy8QugHBxUfTwmXUWsvi-6kGQXA-ZUN09jrFzHFYSkFZs6IjEy_htWu6pcuil3_UAj7W5nfIwNyuvM6WkeqW7UVK5Vvq8bF_Mt6tCRUr03BcLurcR1HmtxjxvrbdkXs5Q_Nmtz_Mwi-jDWUK08P5phJqiXIdwpLIa3yg3N-hutQKlypDwRNgANPoOzE_Gm-pKL5pAY8B9rgQxL",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=sangsang-desklamp&pageKey=4705808410&itemId=5932707773&vendorItemId=79901717766&traceid=V0-153-8c62137ea5dca6ea&requestid=20261201092502869135675311&token=31850C%7CMIXED&pt=0&slot=6"
+  },
+  "exam_watch": {
+   "group": "E",
+   "name": "슈페르바 저소음 큰숫자 학생 수능 아날로그 손목 시계 수능시계",
+   "why": "시험장 반입 가능한 아날로그 손목시계 — 저소음·큰 숫자",
+   "productId": 8366678245,
+   "category": "패션잡화",
+   "rocket": true,
+   "image": "https://ads-partners.coupang.com/image1/JSKxZNjWe_tRum9JJd7RUXPc5AqFYMu6eJwT-l8C9FQXTO-G7OjBodI_TBuWYStGXGChWwWFzdTQg3p-8fMOZtwd80F6NvM48fAtWo46u8_pqNVy2EUvkVOXJvzXbU1HlgqpJFBKPttmUAkY5dfViMpbXEY9jRCmesoMY-sPTtWQkCKpatOlOFaUYu6f8rAJRmm1QopyZop5-4fhnJ1ymIXQfkVm1Bs4DbDpN3mCwAG1NuMORjG_MN_O9BzLbCTh1C8p3cy7kX1xV1ZjJTtak-dq_okj-JqcMJ2lbkYEKtvdTUFuKAVrArsHa1MZ8YQ8OXni6qJyVlMpKMMljdwWFBe9NSapOA9jVeDYzK-FNoqruE-uUJ5ZjCT1jZp33YzrFWX1OUr1zNjNR5cFeTPNvExej7QkuM4QW3T8AR3f0AYP0GKhAc9Fy3lxeYDNfl-a32L0sm6QYaB4Ncvwbyg4gvNZr7JwpEWN7v1a3s57lS8Nd2hiLf1GAW_honU_Ofo1emgGqMQTNnuASO8sF5WmqH-emOxUjmEBMj-M28fimdX0APifhAh2E8_Mo6W1YfcDhouVYiJA",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=sangsang-examwatch&pageKey=8366678245&itemId=24174016730&vendorItemId=91192078657&traceid=V0-153-91a1919b344f73db&requestid=20261201092504419114710775&token=31850C%7CMIXED&pt=0&slot=3"
+  },
+  "timer": {
+   "group": "E",
+   "name": "하이쉬 무소음 뽀모도로 타이머 공부 시계, 1개, 화이트",
+   "why": "25분 집중·5분 휴식 — 무소음 뽀모도로 학습 타이머",
+   "productId": 8209698565,
+   "category": "문구/오피스",
+   "rocket": true,
+   "image": "https://ads-partners.coupang.com/image1/n7EFKW6zmrUem070n62SaD7f5vze2LmZln9o5oBj4omp8n5pLWGWctUnN0nyOTse9dPk0MXzOUe9CkpVlngLSUG_FSO2z-pyR4-Y2LbRdpE0YOqL2kgH3HDw6qNDlbo1ap-ud_EYOuhgqeimeR66msP4xwhDTMbRy0Beu4kf4K6vOWe2zpKSiON-4vIrrKoogsScCBnwaxPxcMolwzt1FnBP5rOMdvDZzHjp-17NMZoLNUyPnhREWsEJpsGkm-QgMtD7nEvKeutvxA49X2vIZXDgOFOggSBb54NbtR3WaHXso3cS3FxlZaP5iGPwP6Z5wy6hwBLNx_PXMRfjBKkRCKCPwaXCg6_sFn3-Truha3mALw5a7TupIELRq3Wz-IWizzyA0rO-YJxWZN5YXXU-lr7THQOX4Sx0elT6L43M4yDfJivJRCRsggciQIl_1z7amZO0JYH29nAUcoMSVzK5SOi0JslCfLcpRa-hE7RaolGFJpb-v7CZKYANJdaDvA2AUTsV2lsrFGd8JJ2dG9roX170-BaQ-3arpovx1YFu6ea7P6uKc5w=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=sangsang-timer&pageKey=8209698565&itemId=23560151797&vendorItemId=90783514009&traceid=V0-153-e9f4910f6f3fec37&clickBeacon=a841e000-ed1d-11f1-a35c-b1f5ee682a3f%7E3&requestid=20261201092505768097252461&token=31850C%7CMIXED&pt=1&slot=3"
+  },
+  "tax_book": {
+   "group": "F",
+   "name": "절세 모음.zip 1 : 개인편 2026 개정세법 반영",
+   "why": "2026 개정세법 반영 — 증여·종부세·연말정산 개인 절세 정리",
+   "productId": 9442826236,
+   "category": "도서/음반",
+   "rocket": true,
+   "image": "https://ads-partners.coupang.com/image1/UGyiGAlfkSlB41g8UOh13wE5I6_wozPgDsxR3jDa1GUti95AmOjhjl8S9O8D-odHrTF6w87MJnI-BSoLKOMS2Yef1HbYcD0clvuX89R6B5jcBshOkBI2q_AcVwSapOFVBVtg9FM-zwtgtRZjNpG-G_LC4-ayQEbIboh8ZIQgHdTKtFwbLFi6yRyP0Ude_fjxYGlSIqo-HVnb9hzFB7g5bdWTcY-KLfv6HzLOqkraQkQptBAGea-aFuufMoiWgD7RAW4SyZ6ADrOAzaCHPTy-10K-L2YVAi2peoSejskjEE4pzfEV1-15v1s9-P5PEI3EWobMgPJeq2pGM06lhHABLcIScJQCmBBZgJBuyrpN9t19K3b76-M-Sdpzzb2JHFUtVLApxWXv_l3dJZb1MmaYqPNSSO6l-l18vPH8R3XrtW2Sbt2spA9Sev-srtklnlDqbAA2sC5TJHQhObsrgW19vkhPWV7_1ZNJ92-ecFimv0_QnjzOo8kOSF8XPsotpvwPc7Q73Ys038C4oHo3e0QzUJ_epjMa4zJb2KZcGxcjgNQO6b4o",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=sangsang-taxbook&pageKey=9442826236&itemId=28086431369&vendorItemId=95242301989&traceid=V0-153-9cda0c1686816e5c&requestid=20261201092507216135676546&token=31850C%7CMIXED&pt=0&slot=4"
+  },
+  "smart_plug": {
+   "group": "G",
+   "name": "헤이홈 원격 제어 콘센트 스마트 mini 플러그, 7.3cm, 단일 색상, 1개",
+   "why": "대기전력 차단·전기 사용량 확인 — 에너지캐시백·탄소중립포인트와 함께",
+   "productId": 8520311165,
+   "category": "생활용품",
+   "rocket": true,
+   "image": "https://ads-partners.coupang.com/image1/zKKfG-yZjrMP66YbzHnTyfFrwH1zPzH-kY5nmASkIwoRXTRijERzJU3fFvWDhyNbQp7Yeaf-yUhODAdHlRrUM3x3qFOCFogNdnRj0Lm6wmpYDvAXDlD2vnFrF9WIoMp6vIWaOEuOYKEhFfrPnmofIEv-PJ3VASBRINWrwpVW9zfahkWqXKlv-VP3MWfNddBKRtJ4RxtBjOBZhFuJ0EFiv_zPnhYRzHJeHwnezA0pHls-iH12CIXdbUl0esqE3nIkItc7jQvRZmClKEjwbQIibwmjD5F-NNZT8BsxMl5XhJpRKtIGq1EV9m2bjbvAhKnJG8ZsgJYKQLm1ULSuSweUDPz6BqIP61UGJxfsHJwi-ZuhXw894YtHv3RaSxM6E7Nk5rXaRlG4XYwBJj1IOLGFupaGGkIdhuaFFFtp6XlgFpKP-XaSkimbihiFK8LECTsHyHULJnoKSW0Z_y9bBEChGwUyz_X3ybc0el9_kJdNHAr8S8uI3qYed2N7wH57mo7L6IXruvzH6D-V4e_QEuueupjUve958A8aP5I=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=sangsang-smartplug&pageKey=8520311165&itemId=26157462767&vendorItemId=85586691678&traceid=V0-153-f867f0c5bda5fa3f&clickBeacon=a9f9f040-ed1d-11f1-89d9-69f9d502e760%7E3&requestid=20261201092508650142010508&token=31850C%7CMIXED&pt=1&slot=1"
+  },
+  "electric_mat": {
+   "group": "G",
+   "name": "HanilMedical 탄소열선 고급 전기요 HL-D205(25)",
+   "why": "한파 때 난방비 아끼는 전기요 — 전자파 인증 제품",
+   "productId": 9150828084,
+   "category": "가전디지털",
+   "rocket": true,
+   "image": "https://ads-partners.coupang.com/image1/QzD3N55npfcc8OINQ9zTQOH7dabj0AQrWIttr7XDPvdywUlsQT5Vr9IUhHmpQf4474uRb0dxNsJSNavmPpSoa7okmErXZdCDTZewWU79L5tYFU88awXeSI1LvPKMxvuIA81I_nVgBsbZWIFiRHpBBO7f2sIXvyL8WgYUm80VzfZotFavPekoQlJGEN2IxlzlUZrJo0oIVtDH3s27Xnzn74zl-MjOs43P-y-PaxXUFLf2Iaf86fdecK1PYe9WDYbNGBL1ffvHT6xaoMDZKMt8mjOoDWhfxOM-JGkfAg7ekRm3FRKSSg44JpT0CcKfWQS9-JwiWaeQCXIjHMArP1wGJwd7h6j-dR7566Wv4ME1oOPq6mLEGyW-B3aHSjina9xFWdojedt01oaANu40q7-551wrggbPq3nkiLOrnTOXwupERlAKAS1_9lUlYlmp_Bz8OarEVcsj7hHbwhmuE7imY7xcRMWxHnHHenLIfSvqUW1uFGxsNsX8qC-RbuwYIkpp7O4gb2R6SuM3c8IxXfOO8KwRni7fqO_lKyvOMB28JHCt5J-BmxQ1xx4kFD42v96NCFz71QJ2gx1TQYQlGtayzKXBOcf0h2wsuVesACVbIWreG0Hn",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=sangsang-electricmat&pageKey=9150828084&itemId=23742803694&vendorItemId=70964612078&traceid=V0-153-f97adfce32a80899&requestid=20261201092510023079503011&token=31850C%7CMIXED&pt=0&slot=7"
+  }
+ }
+}

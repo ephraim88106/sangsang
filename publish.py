@@ -6,9 +6,10 @@ publish.py — 글을 추가한 뒤 딱 한 번 실행하면 되는 마무리 �
     python3 publish.py
 
 이게 하는 일 (순서대로):
-  1) ads_fix.py  — 광고가 빠진 페이지에 애드핏 유닛 주입
-  2) seo_fix.py  — canonical·og·robots 메타 주입, sitemap.xml·robots.txt 재생성
-  3) 결과 요약 출력 (sitemap 개수 vs 실제 HTML 개수 대조)
+  1) ads_fix.py        — 광고가 빠진 페이지에 애드핏 유닛 주입
+  2) seo_fix.py        — canonical·og·robots 메타 주입, sitemap.xml·robots.txt 재생성
+  3) coupang_cards.py  — 색인 글에 쿠팡 파트너스 상품 카드 주입(멱등·글당 1개)
+  4) 결과 요약 출력 (sitemap 개수 vs 실제 HTML 개수 대조)
 
 왜 이 파일이 생겼나 (2026-08-03)
 --------------------------------
@@ -26,7 +27,9 @@ publish.py — 글을 추가한 뒤 딱 한 번 실행하면 되는 마무리 �
 
 주의
 ----
-- 두 스크립트 모두 멱등(재실행 안전)이다. 몇 번을 돌려도 결과가 같다.
+- 세 스크립트 모두 멱등(재실행 안전)이다. 몇 번을 돌려도 결과가 같다.
+- 쿠팡 카드는 제목·분야로 자동 배정된다( 규칙: coupang_cards.py / 상품: coupang-products.json).
+  카드가 필요 없는 글은 마커가 생기지 않으므로 그냥 둔다.
 - 커밋·푸시는 하지 않는다. 이 스크립트를 돌린 뒤 직접 커밋하면 된다.
 """
 
@@ -156,12 +159,15 @@ def main():
     # 문제를 놓칠 뻔했다. 실패는 반드시 문제 목록에 올린다.
     failed = []
 
-    print("[1/2] 광고 주입 — ads_fix.py")
+    print("[1/3] 광고 주입 — ads_fix.py")
     if not run("ads_fix.py"):
         failed.append("ads_fix.py")
-    print("\n[2/2] SEO 정비 — seo_fix.py")
+    print("\n[2/3] SEO 정비 — seo_fix.py")
     if not run("seo_fix.py"):
         failed.append("seo_fix.py")
+    print("\n[3/3] 쿠팡 파트너스 카드 — coupang_cards.py")
+    if not run("coupang_cards.py"):
+        failed.append("coupang_cards.py")
 
     problems = audit()
     for f in failed:
