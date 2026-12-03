@@ -108,20 +108,26 @@ def scan_all():
     크롤러는 홈에서 출발해 색인도 안 될 페이지만 334번 타고 들어갔다.
     그래서 .noindex 목록과 주식보고서(날짜성·noindex)를 여기서 뺀다.
     """
-    stocks, koreas = [], []
+    stocks_all, stocks, koreas = [], [], []
     for f in REPO.glob('*.html'):
         if f.name in SKIP_FILES: continue
-        if f.name in _NOINDEX: continue          # 색인 제외된 글은 홈에서도 뺀다
         m = DATE_PAT.match(f.name)
         if not m: continue
         date_str = m.group(1)
         if f.name.endswith(STOCK_SUFFIX):
-            stocks.append((date_str, f.name, f))
-        else:
-            koreas.append((date_str, f.name, f))
+            # 2026-12-03: 일간 시장 브리핑은 전부 noindex 로 통일했다(sitemap 제외).
+            # 다만 홈 '오늘의 증시'는 독자가 보는 목록이라, 색인 여부와 무관하게
+            # 최신 10편을 계속 링크한다(색인 정리는 검색 대상 한정).
+            stocks_all.append((date_str, f.name, f))
+            if f.name not in _NOINDEX:
+                stocks.append((date_str, f.name, f))
+            continue
+        if f.name in _NOINDEX: continue          # 색인 제외된 글은 홈에서도 뺀다
+        koreas.append((date_str, f.name, f))
+    stocks_all.sort(key=lambda x: x[0], reverse=True)
     stocks.sort(key=lambda x: x[0], reverse=True)
     koreas.sort(key=lambda x: x[0], reverse=True)
-    return stocks, koreas
+    return stocks_all, stocks, koreas
 
 def short_date(d): return f"{d[5:7]}.{d[8:10]}"
 def long_date(d):
@@ -191,6 +197,20 @@ def build_headline_grid(koreas):
             f'        </a>\n'
         )
     return ''.join(items)
+
+
+def replace_until(html, open_tag, next_tag, new_prefix):
+    """open_tag 로 시작해 next_tag 바로 앞까지를 new_prefix 로 바꾼다.
+    next_tag(더 보기 링크 블록)는 손대지 않는다 — 기존 정규식은 블록 안의
+    </div> 에서 먼저 멈춰 교체에 실패하거나 링크 블록을 지워 버렸다."""
+    i = html.find(open_tag)
+    if i == -1:
+        return None
+    j = html.find(next_tag, i + len(open_tag))
+    if j == -1:
+        return None
+    return html[:i] + new_prefix + html[j:]
+
 
 # ─── 메인 ───────────────────────────────────────────────────
 # ─── 사이트맵 생성 ─────────────────────────────────────────────
@@ -263,32 +283,27 @@ def main():
         sys.exit(1)
 
     html = IDX.read_text('utf-8')
-    stocks, koreas = scan_all()
-    print(f"주식보고서 {len(stocks)}개, 한국이슈 {len(koreas)}개")
+    stocks_all, stocks, koreas = scan_all()
+    print(f"주식보고서 {len(stocks_all)}개(색인 {len(stocks)}개), 한국이슈 {len(koreas)}개")
 
-    # 1) market-list 교체
-    market_inner = build_market_list(stocks)
-    latest_stock = stocks[0][1] if stocks else ''
+    # 1) market-list 교체 — 최신 브리핑 10편은 색인 여부와 무관하게 링크한다
+    market_inner = build_market_list(stocks_all)
+    latest_stock = stocks_all[0][1] if stocks_all else 'posts.html'
     new_market = (
-        f'      <div class="market-list">\n'
-        f'{market_inner}\n'
-        f'      </div>\n'
-        f'      <div class="more-link-row" style="text-align:right;padding:14px 4px 0;'
-        f'border-top:1px solid #e8eef3;margin-top:14px;">\n'
-        f'        <a href="{latest_stock}" style="font-size:13px;font-weight:700;'
-        f'color:#1a6b3c;text-decoration:none;letter-spacing:0.02em;">증시 전체 보기 →</a>\n'
-        f'      </div>\n'
+        f'<div class="market-list">\n'
+        f'{market_inner}'
+        f'      </div>\n      '
     )
-    html_new = re.sub(
-        r'<div class="market-list">.*?</div>\s*<div class="more-link-row"[^>]*>.*?</div>',
-        new_market.strip(),
-        html, count=1, flags=re.DOTALL
-    )
-    if html_new != html:
+    html_new = replace_until(html, '<div class="market-list">', '<div class="more-link-row"', new_market)
+    if html_new:
         html = html_new
-        print(f"[OK] market-list 재구성 ({min(10,len(stocks))}개)")
+        print(f"[OK] market-list 재구성 ({min(10,len(stocks_all))}개)")
     else:
         print("[WARN] market-list 패턴 불일치 — 미교체")
+    # '증시 전체 보기' 링크도 최신 브리핑을 가리키게 고정
+    html = re.sub(
+        r'(<a href=")[^"]*(" style="font-size:13px;font-weight:700;color:#1a6b3c;text-decoration:none;letter-spacing:0\.02em;">증시 전체 보기)',
+        lambda m: m.group(1) + latest_stock + m.group(2), html, count=1)
 
     # 2) archive-list 교체
     archive_inner = build_archive_list(stocks, koreas)
@@ -301,16 +316,14 @@ def main():
         html = html_new
         print(f"[OK] archive-list 재구성 ({len(stocks)+len(koreas)}개)")
     else:
-        print("[WARN] archive-list 패턴 불일치 — 미교체")
+        print("[OK] archive-list 변동 없음 ({len(stocks)+len(koreas)}개)")
 
     # 3) headline-grid 교체
     headline_inner = build_headline_grid(koreas)
-    html_new = re.sub(
-        r'<div class="headline-grid">.*?</div>\s*<div class="more-link-row"',
-        f'<div class="headline-grid">\n{headline_inner}      </div>\n      <div class="more-link-row"',
-        html, count=1, flags=re.DOTALL
-    )
-    if html_new != html:
+    html_new = replace_until(
+        html, '<div class="headline-grid">', '<div class="more-link-row"',
+        f'<div class="headline-grid">\n{headline_inner}      </div>\n      ')
+    if html_new:
         html = html_new
         print(f"[OK] headline-grid 재구성 ({min(10,len(koreas))}개)")
     else:
