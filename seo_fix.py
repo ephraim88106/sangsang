@@ -38,6 +38,17 @@ OG_IMAGE    = SITE + "/assets/og-default.png"
 # 두 도메인 모두 네이버 소유확인이 유지된다.
 NAVER_VERIFY = "027da35d9e3313a841db1a6e947978a8db79911d"
 DEAD_DOMAINS = ["ephraim88106.github.io/sangsang", "ephraim88106.github.io"]          # canonical 이 잘못 가리키던 죽은 도메인들
+
+# 2026-12-03: 운영자(사업자) 표기 — ephseed.com·expectant.ephseed.com 에 이미 공개된 값만 쓴다.
+#   감사에서 sangsang 에 사업자 정보가 없다고 지적됨(푸터는 '© 생생 정보통' 뿐).
+BIZ = {
+    "name": "에브라임 시드(Ephraim Seed)",
+    "ceo": "김남호",
+    "reg": "359-05-03748",
+    "addr": "인천광역시 연수구 아카데미로 446",
+    "tel": "010-5944-0714",
+    "mail": "ephraimseed88@gmail.com",
+}
 ARTICLE_RE  = re.compile(r"^\d{4}-\d{2}-\d{2}")   # 글로 취급할 파일명 패턴
 # ────────────────────────────────────────────────────────────────────
 
@@ -243,9 +254,41 @@ def fix_file(rel):
     block = build_block(rel, src)
     src = re.sub(r"[ \t\n]*</head>", "\n" + block + "\n</head>", src, count=1, flags=re.I)
 
+    src = fix_bizfooter(src)
+
     with open(path, "w", encoding="utf-8") as f:
         f.write(src)
     return "ok"
+
+
+# ── 운영자(사업자) 정보 푸터 ──────────────────────────────────────────
+# 2026-12-03: 기사 페이지에 푸터가 아예 없고 홈만 '© 생생 정보통'이었다.
+#   seo_fix.py 가 모든 페이지 </body> 직전에 같은 블록을 넣어 새 글에도 자동 적용된다.
+FOOT_BEGIN, FOOT_END = "<!-- BIZINFO:BEGIN -->", "<!-- BIZINFO:END -->"
+
+
+def bizfooter_block():
+    return (
+        FOOT_BEGIN + "\n"
+        '<div style="text-align:center;padding:16px 12px;font-size:12px;line-height:1.7;'
+        'color:#6b7280;background:#f5f5f5;border-top:1px solid #e5e7eb;">\n'
+        '  <p style="margin:0;">%s · 대표 %s · 사업자등록번호 %s</p>\n'
+        '  <p style="margin:2px 0 0;">%s · 전화 %s · 이메일 %s</p>\n'
+        '  <p style="margin:2px 0 0;">© 2026 %s All Rights Reserved</p>\n'
+        "</div>\n"
+        % (BIZ["name"], BIZ["ceo"], BIZ["reg"], BIZ["addr"], BIZ["tel"], BIZ["mail"], BIZ["name"])
+    ) + FOOT_END
+
+
+def fix_bizfooter(src):
+    # 재실행 안전: 기존 블록과 그 앞뒤 빈 줄을 함께 지운 뒤 </body> 직전에 다시 넣는다.
+    src = re.sub(r"(?:[ \t]*\n)*[ \t]*" + re.escape(FOOT_BEGIN) + r".*?" + re.escape(FOOT_END) + r"[ \t]*\n*",
+                 "", src, flags=re.S)
+    m = re.search(r"[ \t]*</body>", src, flags=re.I)
+    if not m:
+        return src
+    head = re.sub(r"\n{2,}$", "\n", src[:m.start()])
+    return head + "\n" + bizfooter_block() + "\n" + src[m.start():]
 
 
 def write_sitemap(rels):

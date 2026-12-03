@@ -128,6 +128,13 @@ HUB_TPL = """<!doctype html>
 {chips}    </div>
   </div>
 </div>
+<!-- BIZINFO:BEGIN -->
+<div style="text-align:center;padding:16px 12px;font-size:12px;line-height:1.7;color:#6b7280;background:#f5f5f5;border-top:1px solid #e5e7eb;">
+  <p style="margin:0;">에브라임 시드(Ephraim Seed) · 대표 김남호 · 사업자등록번호 359-05-03748</p>
+  <p style="margin:2px 0 0;">인천광역시 연수구 아카데미로 446 · 전화 010-5944-0714 · 이메일 ephraimseed88@gmail.com</p>
+  <p style="margin:2px 0 0;">© 2026 에브라임 시드(Ephraim Seed) All Rights Reserved</p>
+</div>
+<!-- BIZINFO:END -->
 </body>
 </html>
 """
@@ -338,6 +345,10 @@ def main():
 
     # 4) 홈페이지 블록
     inject_home(cfg, pages)
+
+    # 5) 2026-12-03: 허브 페이지는 이 스크립트가 새로 만들므로 canonical·og·robots 를 다시 입힌다.
+    import subprocess, sys as _sys
+    subprocess.run([_sys.executable, os.path.join(ROOT, "seo_fix.py")], cwd=ROOT)
 
 
 main()
