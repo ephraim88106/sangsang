@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>선택약정 25% 할인 받는 법 — 월정액 계산과 공시지원금 중 유리한 쪽, 재약정 시기 | 기술·AI</title>
+  <meta name="description" content="선택약정 25% 요금할인은 단통법이 폐지된 뒤에도 유지된다. 신청방법과 12개월·24개월 선택, 월정액 기준 할인액 계산, 알뜰폰 제외, 공시지원금과의 비교 방법, 약정이 끝난 뒤 재신청이 필요한 이유를 정리했다.">
+  <meta name="keywords" content="선택약정 25%, 선택약정 신청방법, 선택약정 할인 계산, 공시지원금 비교, 선택약정 재약정, 요금할인 12개월 24개월, 25% 요금할인 대상 조회, 단통법 폐지">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif; font-size: 17px; line-height: 1.8; color: #1a1a1a; background: #f2f4f8; }
+    .article-wrap { max-width: 800px; margin: 0 auto; background: #fff; }
+    .hero { background: linear-gradient(135deg, #0d47a1 0%, #1565c0 45%, #0277bd 100%); padding: 48px 36px 40px; position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; right: -60px; bottom: -60px; width: 220px; height: 220px; background: rgba(255,255,255,0.05); border-radius: 50%; }
+    .category-badge { display: inline-block; background: #bbdefb; color: #0d47a1; font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 20px; letter-spacing: 0.5px; margin-bottom: 20px; }
+    .hero h1 { font-size: clamp(21px, 3.8vw, 30px); font-weight: 900; color: #fff; line-height: 1.45; margin-bottom: 16px; word-break: keep-all; }
+    .hero-sub { color: rgba(255,255,255,0.80); font-size: 15px; line-height: 1.7; word-break: keep-all; }
+    .hero-meta { margin-top: 24px; font-size: 13px; color: rgba(255,255,255,0.58); display: flex; gap: 16px; flex-wrap: wrap; }
+    .body-content { padding: 40px 36px; }
+    .summary-box { background: #e3f2fd; border-left: 5px solid #1565c0; border-radius: 0 12px 12px 0; padding: 24px 28px; margin-bottom: 40px; }
+    .summary-box h2 { font-size: 14px; font-weight: 700; color: #1565c0; letter-spacing: 1px; margin-bottom: 14px; }
+    .summary-box ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .summary-box li { font-size: 15.5px; color: #0d47a1; font-weight: 500; padding-left: 22px; position: relative; word-break: keep-all; }
+    .summary-box li::before { content: '▶'; position: absolute; left: 0; color: #1565c0; font-size: 11px; top: 4px; }
+    h2.sec { font-size: 21px; font-weight: 800; color: #0d47a1; margin: 40px 0 16px; padding-bottom: 10px; border-bottom: 2px solid #e3f2fd; word-break: keep-all; }
+    h3.sub { font-size: 17px; font-weight: 700; color: #1565c0; margin: 26px 0 10px; word-break: keep-all; }
+    p { margin-bottom: 16px; word-break: keep-all; color: #333; }
+    strong { color: #0d47a1; }
+    ul.plain { margin: 0 0 18px 0; padding-left: 20px; }
+    ul.plain li { margin-bottom: 8px; word-break: keep-all; }
+    .pullquote { background: #eef5fd; border-left: 4px solid #64b5f6; padding: 20px 24px; margin: 28px 0; border-radius: 0 8px 8px 0; font-size: 16.5px; font-weight: 600; color: #0d47a1; line-height: 1.75; word-break: keep-all; }
+    .infographic-section { background: #f0f6fd; border-radius: 16px; padding: 36px 28px; margin: 40px 0; }
+    .infographic-section h3 { font-size: 16px; font-weight: 700; color: #0d47a1; margin-bottom: 28px; text-align: center; }
+    .bar-chart { display: flex; flex-direction: column; gap: 18px; }
+    .bar-item { display: flex; flex-direction: column; gap: 6px; }
+    .bar-label { font-size: 13.5px; font-weight: 600; color: #37474f; display: flex; justify-content: space-between; gap: 10px; }
+    .bar-label .val { color: #0d47a1; font-weight: 700; white-space: nowrap; }
+    .bar-track { height: 26px; background: #d6e6f7; border-radius: 6px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 6px; display: flex; align-items: center; padding-left: 10px; font-size: 12px; font-weight: 700; color: #fff; }
+    .bar-teal { background: linear-gradient(90deg, #0d47a1, #64b5f6); }
+    .bar-cyan { background: linear-gradient(90deg, #0d47a1, #90caf9); }
+    .bar-amber { background: linear-gradient(90deg, #ef6c00, #ffb300); }
+    .bar-blue { background: linear-gradient(90deg, #0d47a1, #64b5f6); }
+    .bar-grey { background: linear-gradient(90deg, #546e7a, #90a4ae); }
+    table.rate { width: 100%; border-collapse: collapse; margin: 22px 0; font-size: 14.5px; }
+    table.rate th, table.rate td { border: 1px solid #c5d9ee; padding: 10px 12px; text-align: left; word-break: keep-all; }
+    table.rate th { background: #e3f2fd; color: #0d47a1; font-weight: 700; }
+    table.rate td.up { color: #0d47a1; font-weight: 700; }
+    table.rate td.down { color: #c62828; font-weight: 700; }
+    table.rate td.new { color: #ef6c00; font-weight: 700; }
+    .steps { counter-reset: st; display: flex; flex-direction: column; gap: 14px; margin: 22px 0; }
+    .step { position: relative; padding-left: 46px; }
+    .step::before { counter-increment: st; content: counter(st); position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 50%; background: #1565c0; color: #fff; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; }
+    .step-t { font-weight: 700; color: #0d47a1; margin-bottom: 2px; }
+    .step-d { font-size: 14.5px; color: #455a64; line-height: 1.65; word-break: keep-all; }
+    .impact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; margin: 24px 0; }
+    .impact-card { background: #fff; border: 1.5px solid #bbdefb; border-radius: 12px; padding: 20px; text-align: center; }
+    .impact-num { font-size: 26px; font-weight: 900; color: #0d47a1; display: block; margin-bottom: 6px; }
+    .impact-label { font-size: 13px; color: #546e7a; line-height: 1.5; }
+    .flow { display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px; margin: 8px 0 4px; }
+    .flow-box { flex: 1 1 150px; background: #fff; border: 1.5px solid #bbdefb; border-radius: 10px; padding: 14px 16px; }
+    .flow-box .ft { font-size: 13px; font-weight: 700; color: #1565c0; margin-bottom: 4px; }
+    .flow-box .fd { font-size: 13px; color: #546e7a; line-height: 1.55; word-break: keep-all; }
+    .legend { font-size: 13.5px; color: #37474f; }
+    .legend span.key { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; vertical-align: middle; }
+    .note { font-size: 12.5px; color: #90a4ae; margin-top: 12px; margin-bottom: 0; }
+    .formula { background: #f0f6fd; border: 1.5px dashed #64b5f6; border-radius: 12px; padding: 22px 24px; margin: 24px 0; text-align: center; }
+    .formula .f-main { font-size: 16.5px; font-weight: 800; color: #0d47a1; line-height: 1.8; word-break: keep-all; }
+    .formula .f-note { font-size: 13px; color: #0277bd; margin-top: 10px; margin-bottom: 0; }
+    .warnbox { background: #fff8e1; border-left: 5px solid #f9a825; border-radius: 0 12px 12px 0; padding: 20px 24px; margin: 26px 0; }
+    .warnbox .wt { font-size: 14px; font-weight: 800; color: #ef6c00; margin-bottom: 8px; }
+    .warnbox p { font-size: 15px; color: #5d4037; margin-bottom: 0; word-break: keep-all; }
+    .case { background: #fff; border: 1.5px solid #bbdefb; border-left: 5px solid #1565c0; border-radius: 0 10px 10px 0; padding: 18px 22px; margin: 20px 0; }
+    .case .ct { font-size: 13.5px; font-weight: 800; color: #0d47a1; margin-bottom: 6px; letter-spacing: 0.3px; }
+    .case p { font-size: 14.8px; margin-bottom: 8px; }
+    .case p:last-child { margin-bottom: 0; }
+    .hashtag-wrap { margin-top: 44px; padding-top: 24px; border-top: 1px solid #e0e0e0; display: flex; flex-wrap: wrap; gap: 8px; }
+    .hashtag { background: #e3f2fd; color: #1565c0; font-size: 13px; font-weight: 600; padding: 5px 14px; border-radius: 20px; }
+    .sources { margin-top: 36px; padding: 20px 24px; background: #fafafa; border-radius: 10px; border: 1px solid #e0e0e0; }
+    .sources h4 { font-size: 13px; font-weight: 700; color: #546e7a; margin-bottom: 10px; letter-spacing: 0.5px; }
+    .sources a { display: block; font-size: 13px; color: #1565c0; text-decoration: none; margin-bottom: 5px; line-height: 1.5; word-break: break-all; }
+    .sources a:hover { text-decoration: underline; }
+    .disclaimer { margin-top: 20px; font-size: 12.5px; color: #9e9e9e; line-height: 1.7; padding: 16px 20px; background: #fafafa; border-radius: 8px; border: 1px solid #eeeeee; }
+    @media (max-width: 600px) { .hero { padding: 32px 20px 28px; } .body-content { padding: 28px 20px; } .infographic-section { padding: 24px 16px; } table.rate { font-size: 13px; } table.rate th, table.rate td { padding: 8px 7px; } }
+  </style>
+<!-- SEO:BEGIN -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://sangsang.ephseed.com/2026-12-19-%EC%84%A0%ED%83%9D%EC%95%BD%EC%A0%95-25%ED%8D%BC%EC%84%BC%ED%8A%B8-%ED%95%A0%EC%9D%B8-%EB%B0%9B%EB%8A%94-%EB%B2%95-%EC%9B%94%EC%A0%95%EC%95%A1-%EA%B3%84%EC%82%B0-%EA%B3%B5%EC%8B%9C%EC%A7%80%EC%9B%90%EA%B8%88-%EC%9C%A0%EB%A6%AC%ED%95%9C-%EC%AA%BD-%EC%9E%AC%EC%95%BD%EC%A0%95-%EC%8B%9C%EA%B8%B0">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="생생 정보통">
+<meta property="og:title" content="선택약정 25% 할인 받는 법 — 월정액 계산과 공시지원금 중 유리한 쪽, 재약정 시기 | 기술·AI">
+<meta property="og:description" content="선택약정 25% 요금할인은 단통법이 폐지된 뒤에도 유지된다. 신청방법과 12개월·24개월 선택, 월정액 기준 할인액 계산, 알뜰폰 제외, 공시지원금과의 비교 방법, 약정이 끝난 뒤 재신청이 필요한 이유를 정리했다.">
+<meta property="og:url" content="https://sangsang.ephseed.com/2026-12-19-%EC%84%A0%ED%83%9D%EC%95%BD%EC%A0%95-25%ED%8D%BC%EC%84%BC%ED%8A%B8-%ED%95%A0%EC%9D%B8-%EB%B0%9B%EB%8A%94-%EB%B2%95-%EC%9B%94%EC%A0%95%EC%95%A1-%EA%B3%84%EC%82%B0-%EA%B3%B5%EC%8B%9C%EC%A7%80%EC%9B%90%EA%B8%88-%EC%9C%A0%EB%A6%AC%ED%95%9C-%EC%AA%BD-%EC%9E%AC%EC%95%BD%EC%A0%95-%EC%8B%9C%EA%B8%B0">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://sangsang.ephseed.com/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sangsang.ephseed.com/assets/og-default.png">
+<meta property="article:published_time" content="2026-12-19T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-19T09:00:00+09:00">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N28MJLW4W9"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-N28MJLW4W9");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://sangsang.ephseed.com/#organization", "name": "생생 정보통", "url": "https://sangsang.ephseed.com/"}, {"@type": "WebSite", "@id": "https://sangsang.ephseed.com/#website", "url": "https://sangsang.ephseed.com/", "name": "생생 정보통", "description": "매일 아침 배달되는 경제·정책·생활 정보 브리핑", "inLanguage": "ko-KR", "publisher": {"@id": "https://sangsang.ephseed.com/#organization"}}, {"@type": "Article", "@id": "https://sangsang.ephseed.com/2026-12-19-%EC%84%A0%ED%83%9D%EC%95%BD%EC%A0%95-25%ED%8D%BC%EC%84%BC%ED%8A%B8-%ED%95%A0%EC%9D%B8-%EB%B0%9B%EB%8A%94-%EB%B2%95-%EC%9B%94%EC%A0%95%EC%95%A1-%EA%B3%84%EC%82%B0-%EA%B3%B5%EC%8B%9C%EC%A7%80%EC%9B%90%EA%B8%88-%EC%9C%A0%EB%A6%AC%ED%95%9C-%EC%AA%BD-%EC%9E%AC%EC%95%BD%EC%A0%95-%EC%8B%9C%EA%B8%B0#page", "url": "https://sangsang.ephseed.com/2026-12-19-%EC%84%A0%ED%83%9D%EC%95%BD%EC%A0%95-25%ED%8D%BC%EC%84%BC%ED%8A%B8-%ED%95%A0%EC%9D%B8-%EB%B0%9B%EB%8A%94-%EB%B2%95-%EC%9B%94%EC%A0%95%EC%95%A1-%EA%B3%84%EC%82%B0-%EA%B3%B5%EC%8B%9C%EC%A7%80%EC%9B%90%EA%B8%88-%EC%9C%A0%EB%A6%AC%ED%95%9C-%EC%AA%BD-%EC%9E%AC%EC%95%BD%EC%A0%95-%EC%8B%9C%EA%B8%B0", "headline": "선택약정 25% 할인 받는 법 — 월정액 계산과 공시지원금 중 유리한 쪽, 재약정 시기 | 기술·AI", "description": "선택약정 25% 요금할인은 단통법이 폐지된 뒤에도 유지된다. 신청방법과 12개월·24개월 선택, 월정액 기준 할인액 계산, 알뜰폰 제외, 공시지원금과의 비교 방법, 약정이 끝난 뒤 재신청이 필요한 이유를 정리했다.", "inLanguage": "ko-KR", "image": "https://sangsang.ephseed.com/assets/og-default.png", "isPartOf": {"@id": "https://sangsang.ephseed.com/#website"}, "datePublished": "2026-12-19", "dateModified": "2026-12-19", "author": {"@id": "https://sangsang.ephseed.com/#organization"}, "publisher": {"@id": "https://sangsang.ephseed.com/#organization"}}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+
+<!-- ============================================= -->
+<!-- 카카오 애드핏 광고 — ads_fix.py 자동 주입      -->
+<!-- 직접 지우지 말 것. 지우면 그 페이지는 무수익.   -->
+<!-- ============================================= -->
+<div style="display:flex;justify-content:center;margin:12px 0;overflow:hidden;max-width:100%;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-EVlth33UH8CTDu2u"
+data-ad-width="728"
+data-ad-height="90"></ins>
+</div>
+<div class="kakao-right-fixed" style="position:fixed;top:100px;right:10px;z-index:1000;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-KMCr4AoIjIDsi9XA"
+data-ad-width="160"
+data-ad-height="600"></ins>
+</div>
+<style>@media (max-width:1200px){.kakao-right-fixed{display:none !important;}}</style>
+<!-- 새 도메인 전용 유닛 -->
+<div class="kakao-ad-lead" style="display:flex;justify-content:center;align-items:center;margin:14px auto;max-width:100%;overflow:hidden;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-qqfX36xk8gz6faM6"
+data-ad-width="320"
+data-ad-height="50"></ins>
+</div>
+<style>
+/* 728x90 은 모바일 화면에 들어가지 않는다. 가로 넘침·미노출 방지 */
+@media (max-width:767px){
+  ins.kakao_ad_area[data-ad-width="728"]{display:none !important;}
+  .fixed-top-ad{display:none !important;}
+}
+</style>
+<script type="text/javascript" src="//t1.kakaocdn.net/kas/static/ba.min.js" async></script>
+
+<article class="article-wrap">
+<!-- HUB:BREADCRUMB:BEGIN -->
+<nav class="hub-bc"><a href="/">생생 정보통</a> &rsaquo; <a href="/life/">통신·생활지원</a></nav>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생생 정보통", "item": "https://sangsang.ephseed.com/"}, {"@type": "ListItem", "position": 2, "name": "통신·생활지원", "item": "https://sangsang.ephseed.com/life/"}]}</script>
+<!-- HUB:BREADCRUMB:END -->
+  <header class="hero">
+    <div class="category-badge">📱 기술 · AI</div>
+    <h1>선택약정 25% 할인 받는 법 —<br>월정액 계산과 공시지원금 중 유리한 쪽, 재약정 시기</h1>
+    <p class="hero-sub">단통법이 사라진 뒤에도 선택약정 25% 요금할인은 남아 있다. 어떻게 신청하는지, 할인액이 무엇을 기준으로 계산되는지, 공시지원금과 어느 쪽이 유리한지, 약정이 끝나면 왜 다시 신청해야 하는지를 순서대로 정리했다.</p>
+    <div class="hero-meta">
+      <span>📱 기술 · AI</span>
+      <span>📅 2026년 12월 19일</span>
+      <span>⏱️ 약 7분</span>
+    </div>
+  </header>
+  <div class="body-content">
+    <div class="summary-box">
+      <h2>핵심 요약</h2>
+      <ul>
+        <li>선택약정은 <b>월정액의 25%를 매달 깎아 주는 요금할인</b>이다. 2025년 7월 단통법이 폐지된 뒤에도 유지되고 있고, 기간은 <b>12개월 또는 24개월</b> 가운데 고른다.</li>
+        <li>같은 기기에 <b>공시지원금과 선택약정을 동시에</b> 받을 수는 없다. 선택약정 총 할인액(월 요금제 × 25% × 개월 수)과 해당 기종의 지원금을 나란히 놓고 큰 쪽을 고르면 된다.</li>
+        <li>할인 대상은 <b>이동통신 3사 이용자</b>이고 알뜰폰은 대상이 아니라는 생활법령 안내가 있다. 약정이 끝나도 할인이 자동으로 이어지지 않는 경우가 있어, 만료 시점에 <b>재신청 여부</b>를 확인해야 한다.</li>
+      </ul>
+    </div>
+
+    <h2 class="sec">1. 선택약정이란 — 단통법 폐지 뒤에도 남은 이유</h2>
+    <p>선택약정 요금할인은 휴대폰을 사면서 단말기 지원금을 받는 대신, <strong>일정 기간 통신요금을 25% 할인받는 제도</strong>다. 단말기 값을 깎아 주는 공시지원금과 달리 통신요금 자체를 깎아 준다는 점이 다르다. 기기를 오래 쓰거나 자급제 단말기·중고폰을 쓰는 사람에게 특히 의미가 크다.</p>
+    <p>2025년 7월 22일 단통법이 폐지되면서 통신사의 지원금 공시 의무와 유통점 추가지원금 상한(공시지원금의 15%)이 사라졌다. 하지만 지디넷코리아 보도에 따르면 <b>25% 요금할인은 폐지 뒤에도 그대로 남았다</b>. KT 안내도 할인 기간을 12개월 또는 24개월로 고를 수 있고, 요금제가 높을수록 할인액이 커진다고 설명한다. 일부 블로그 글은 선택약정의 근거를 아직도 단통법이라고 적고 있는데, 제도 설명을 읽을 때는 작성 시점을 확인하는 편이 안전하다.</p>
+
+    <h2 class="sec">2. 선택약정 신청방법 — 어디서 어떻게 하나</h2>
+    <p>신청 경로는 크게 세 가지다. 어느 쪽이든 본인 인증이 필요하고, 가입한 통신사가 처리한다.</p>
+    <div class="steps">
+      <div class="step"><div class="step-t">통신사 앱·누리집에서 직접 신청</div><div class="step-d">앱에서 '선택약정' 또는 '요금할인'을 검색해 해당 메뉴로 들어가 본인 인증을 하면 신청이 끝난다는 안내가 많다. 메뉴 이름은 통신사마다 조금씩 다르다.</div></div>
+      <div class="step"><div class="step-t">대리점·판매점에서 기기 개통과 함께 신청</div><div class="step-d">새 휴대폰을 개통하면서 공시지원금 대신 선택약정을 고르는 방식이다. 이때 12개월과 24개월 중 하나를 정한다.</div></div>
+      <div class="step"><div class="step-t">고객센터(114 등)로 문의</div><div class="step-d">앱이 어렵다면 통신사 고객센터에서 현재 가입 상태와 신청 가능 여부를 확인할 수 있다.</div></div>
+    </div>
+    <h3 class="sub">자급제·중고폰이라면 기기부터 조회</h3>
+    <p>자급제폰이나 중고폰은 기기가 25% 할인 대상인지 먼저 확인하는 것이 좋다. 통신사 누리집에서 기기 식별번호(IMEI) 15자리를 입력하면 현재 25% 요금할인에 가입할 수 있는 상태인지 조회할 수 있다는 안내가 있다. 식별번호는 휴대폰 다이얼에 *#06#을 누르면 볼 수 있다.</p>
+
+    <h2 class="sec">3. 할인액 계산 — 무엇의 25%인가</h2>
+    <p>가장 흔한 오해는 "내가 내는 청구서 금액의 25%"를 깎아 준다고 생각하는 것이다. LG유플러스 안내의 계산식은 <strong>(가입한 요금제 월정액 − 요금약정할인 금액) × 25%</strong>다. 요금약정 할인이 없는 일반 요금제라면 월정액에 25%를 곱하면 된다. 부가서비스 요금이나 단말기 할부금, 소액결제 같은 항목은 할인 대상 월정액에 들어가지 않는다.</p>
+    <div class="formula">
+      <div class="f-main">월 할인액 = 할인 대상 월정액 × 25%<br>총 할인액 = 월 할인액 × 약정 개월 수(12 또는 24)</div>
+      <p class="f-note">요금제별 할인 대상 월정액은 통신사마다 다르므로, 정확한 금액은 가입한 통신사 안내로 확인한다.</p>
+    </div>
+    <table class="rate">
+      <tr><th>월정액(예시)</th><th>월 할인액</th><th>12개월 합계</th><th>24개월 합계</th></tr>
+      <tr><td>40,000원</td><td class="up">10,000원</td><td>120,000원</td><td>240,000원</td></tr>
+      <tr><td>55,000원</td><td class="up">13,750원</td><td>165,000원</td><td>330,000원</td></tr>
+      <tr><td>69,000원</td><td class="up">17,250원</td><td>207,000원</td><td>414,000원</td></tr>
+      <tr><td>89,000원</td><td class="up">22,250원</td><td>267,000원</td><td>534,000원</td></tr>
+    </table>
+    <p class="note">위 금액은 단순 계산 예시이며 실제 요금제 월정액과 할인 대상 금액은 통신사별로 다르다.</p>
+
+    <h2 class="sec">4. 공시지원금과 비교 — 어느 쪽이 유리한가</h2>
+    <p>두 제도는 중복 적용이 되지 않는다. 기기를 새로 살 때 <b>둘 중 하나</b>를 골라야 하며, 비교 방법은 간단하다.</p>
+    <ul class="plain">
+      <li><strong>선택약정 쪽</strong>: 월 요금제 × 25% × 24개월(또는 12개월)을 계산한다.</li>
+      <li><strong>공시지원금 쪽</strong>: 통신사가 공개한 해당 기종·요금제의 지원금을 확인한다.</li>
+      <li>숫자가 큰 쪽을 고르되, <b>위약금 조건</b>까지 같이 본다. 위약금 산식은 별도이며 「휴대폰 위약금 계산법」 글에서 따로 정리했다.</li>
+    </ul>
+    <p>일반적으로 출고가가 낮거나 출시된 지 오래된 기종은 지원금이 작아 선택약정이 유리하고, 요금제가 낮은 사람도 25%가 작아지므로 지원금과의 차이를 직접 비교해야 한다. 어느 쪽이 항상 유리하다고 말할 수는 없다.</p>
+    <div class="warnbox">
+      <div class="wt">⚠ 추가지원금과 병행 가능한지는 설명이 갈린다</div>
+      <p>지디넷코리아는 단통법 폐지 이후 선택약정 가입자도 유통점 추가지원금을 함께 받을 수 있게 된다고 보도했다. 반면 KT 안내에는 선택약정을 선택하면 추가지원금이 적용되지 않는다는 조건이 함께 적혀 있다. 판매점·통신사·시점에 따라 다를 수 있으니, 개통 전에 "선택약정을 고르면 추가지원금이 어떻게 되는지"를 서면이나 견적서로 확인하는 것이 좋다.</p>
+    </div>
+
+    <h2 class="sec">5. 약정이 끝나면 — 재신청과 알뜰폰 제외</h2>
+    <p>12개월·24개월이 끝나면 할인도 끝난다. 약정이 끝난 뒤에도 같은 25%를 이어 받으려면 <b>다시 신청해야 한다</b>는 안내가 많고, 통신사에 따라 만료 후 재가입을 예약해 두는 방식도 있다. 이미 재가입을 예약했는지 앱에서 확인하는 것이 좋다. LG유플러스 안내에 따르면 재약정해서 선택약정에 가입하면 <b>재약정 당시의 기준 할인율</b>을 적용한다.</p>
+    <p>생활법령정보에 따르면 선택약정 25% 요금할인은 <b>이동통신 3사(SKT·KT·LG유플러스)</b> 이용자만 가입할 수 있고 알뜰폰 이용자는 대상에서 제외된다. 알뜰폰은 원래 요금이 낮고 자체 할인을 운영하는 경우가 많아, 갈아타기 전에 3사 요금에서 25%를 깎은 금액과 알뜰폰 요금을 비교해 보는 편이 합리적이다. 선택약정을 쓰다 알뜰폰으로 번호이동하면 남은 기간의 할인반환금이 생길 수 있다.</p>
+
+    <div class="infographic-section">
+      <h3>선택약정 25% 핵심 숫자</h3>
+      <div class="impact-grid">
+        <div class="impact-card"><span class="impact-num">25%</span><span class="impact-label">월정액 요금할인율</span></div>
+        <div class="impact-card"><span class="impact-num">12·24개월</span><span class="impact-label">선택 가능한 할인 기간</span></div>
+        <div class="impact-card"><span class="impact-num">2025.7.22</span><span class="impact-label">단통법 폐지 시점</span></div>
+        <div class="impact-card"><span class="impact-num">3사</span><span class="impact-label">가입 가능(알뜰폰 제외)</span></div>
+      </div>
+      <h3 style="margin-top:32px">24개월 총 할인액 비교 (월정액 기준)</h3>
+      <div class="bar-chart">
+        <div class="bar-item"><div class="bar-label"><span>월정액 40,000원</span><span class="val">240,000원</span></div><div class="bar-track"><div class="bar-fill bar-teal" style="width:45%"></div></div></div>
+        <div class="bar-item"><div class="bar-label"><span>월정액 55,000원</span><span class="val">330,000원</span></div><div class="bar-track"><div class="bar-fill bar-teal" style="width:62%"></div></div></div>
+        <div class="bar-item"><div class="bar-label"><span>월정액 69,000원</span><span class="val">414,000원</span></div><div class="bar-track"><div class="bar-fill bar-teal" style="width:78%"></div></div></div>
+        <div class="bar-item"><div class="bar-label"><span>월정액 89,000원</span><span class="val">534,000원</span></div><div class="bar-track"><div class="bar-fill bar-teal" style="width:100%"></div></div></div>
+      </div>
+      <p class="note">단순 계산 예시이며 실제 할인은 통신사별 할인 대상 월정액에 따라 달라진다.</p>
+    </div>
+
+    <h2 class="sec">6. 신청 전에 확인할 체크리스트</h2>
+    <ul class="plain">
+      <li>현재 <b>약정이 남아 있는지</b>, 만료일이 언제인지 앱에서 조회한다.</li>
+      <li>자급제·중고폰이면 <b>식별번호로 25% 대상 여부</b>를 먼저 조회한다.</li>
+      <li>새 기기 구매라면 <b>공시지원금 대비 총액</b>을 계산한 견적을 받는다.</li>
+      <li><b>12개월과 24개월</b> 중 어느 쪽이 맞는지 정한다. 기간이 짧으면 부담이 적고, 길면 같은 할인율을 오래 받는다.</li>
+      <li>알뜰폰·타사 이동 계획이 있다면 <b>할인반환금</b>(위약금)을 먼저 계산한다.</li>
+    </ul>
+
+    <h2 class="sec">7. 나에게 미치는 영향과 행동 제안</h2>
+    <p>월 55,000원 요금제를 쓴다면 선택약정 한 번으로 24개월에 330,000원이 줄어든다. 약정이 끝난 걸 모르고 몇 달을 정가로 내면 그만큼 놓치게 된다. 오래 쓰는 휴대폰이 있다면 <strong>지금 앱에서 약정 만료일과 할인 적용 여부를 확인</strong>하는 것이 가장 빠른 절약 방법이다. 새 기기를 살 계획이라면 매장 견적만 보지 말고 공시지원금과 선택약정 총액을 직접 계산해 비교한다.</p>
+
+    <div class="hashtag-wrap"><span class="hashtag">#선택약정</span><span class="hashtag">#25%요금할인</span><span class="hashtag">#공시지원금</span><span class="hashtag">#단통법폐지</span><span class="hashtag">#통신비절약</span><span class="hashtag">#재약정</span><span class="hashtag">#알뜰폰</span></div>
+    <div class="sources">
+      <h4>📰 참고 출처</h4>
+      <a href="https://zdnet.co.kr/view/?no=20250717171304" target="_blank" rel="noopener">지디넷코리아 — 단통법 22일 폐지…25% 요금할인 받고 보조금도 받는다(2025. 7. 17.)</a>
+      <a href="https://product.kt.com/wDic/productDetail.do?ItemCode=1655" target="_blank" rel="noopener">KT — 단통법 폐지 안내</a>
+      <a href="https://www.lguplus.com/benefit-uplus/price-discount/B400000003" target="_blank" rel="noopener">LG유플러스 — 요금할인(선택약정) 안내</a>
+      <a href="https://www.easylaw.go.kr/CSP/OnhunqueansInfoRetrieve.laf?onhunqnaAstSeq=94&amp;onhunqueSeq=5861" target="_blank" rel="noopener">생활법령정보 — 선택약정 할인제도를 이용한 휴대전화 요금 감면</a>
+      <a href="https://www.inews24.com/view/1866994" target="_blank" rel="noopener">아이뉴스24 — 선택약정도 지원금 받을 수 있나요, 단통법 폐지 Q&amp;A</a>
+    </div>
+    <p class="disclaimer">※ 본 아티클은 통신사 안내와 언론 보도를 정리한 정보성 콘텐츠이며 법률·계약 자문이 아닙니다. 할인 대상 월정액, 추가지원금 병행 여부, 재약정 방식과 할인반환금은 통신사·요금제·시점에 따라 다르므로 신청 전 해당 통신사 안내를 확인하시기 바랍니다.</p>
+  </div>
+
+<!-- HUB:RELATED:BEGIN -->
+<style>
+.hub-bc{font-size:13px;color:#5b6672;margin:0 0 18px;font-family:'Noto Sans KR',sans-serif}
+.hub-bc a{color:#5b6672;text-decoration:none}.hub-bc a:hover{text-decoration:underline}
+.hub-rel{margin:38px 0 6px;padding:20px 22px;border:1px solid #e3e8ee;border-radius:10px;
+  background:#fafbfc;font-family:'Noto Sans KR',sans-serif}
+.hub-rel h2{font-size:15px;margin:0 0 14px;font-weight:700;color:#12202e;
+  font-family:'Noto Sans KR',sans-serif;border:0;padding:0}
+.hub-rel ul{list-style:none;padding:0;margin:0}
+.hub-rel li{padding:7px 0;font-size:14.5px;line-height:1.55}
+.hub-rel li a{color:#12202e;text-decoration:none}
+.hub-rel li a:hover{color:#1a5f8a;text-decoration:underline}
+.hub-rel .hub-more{margin:14px 0 0;font-size:13.5px}
+.hub-rel .hub-more a{color:#1a5f8a;text-decoration:none;font-weight:700}
+</style>
+<aside class="hub-rel">
+  <h2>같은 분야 다른 글 — 통신·생활지원</h2>
+  <ul>
+    <li><a href="/2026-08-23-휴대폰-위약금-계산법">휴대폰 위약금 계산법 — 선택약정 할인반환금과 공시지원금 반환금 차이</a></li>
+    <li><a href="/2026-08-30-휴대폰-명의도용-확인방법">휴대폰 명의도용 확인방법 — 가입사실현황조회와 가입제한 신청 절차</a></li>
+    <li><a href="/2026-08-11-탄소중립포인트-신청방법">탄소중립포인트 신청방법 — 지급 대상과 적립 기준, 예산 소진 문제 정리</a></li>
+    <li><a href="/2026-08-28-조기폐차-지원금-신청방법">조기폐차 지원금 신청방법 — 배출가스 5등급 차량 조회와 상한액 산정</a></li>
+    <li><a href="/2026-10-03-배출권거래제-뜻-유상할당-비율">배출권거래제 뜻 — 유상할당 비율과 배출권 가격, 전기요금 영향</a></li>
+    <li><a href="/2026-10-11-전기차-보조금-신청방법-전환지원금-조건">전기차 보조금 신청방법 — 국비 상한과 가격 구간, 전환지원금 조건</a></li>
+    <li><a href="/2026-10-19-에너지바우처-대상-자격-지원금액-사용기한">에너지바우처 대상 자격 — 세대원 수별 지원금액과 사용기한 언제까지</a></li>
+    <li><a href="/2026-10-23-스미싱-문자-클릭-대처방법-악성앱-삭제-118-신고-소액결제-차단">스미싱 문자 클릭 대처방법 — 악성앱 삭제·118 신고·소액결제 차단 순서</a></li>
+    <li><a href="/2026-10-25-폐가전-무상수거-품목-종류-냉장고-소형가전-5개-조건-수거불가-확인">폐가전 무상수거 품목 종류 — 냉장고 1대·소형가전 5개 조건과 수거 불가 확인</a></li>
+    <li><a href="/2026-10-31-딥페이크-피해-신고방법-삭제-요청-순서-증거-확보-체크리스트">딥페이크 피해 신고방법 — 삭제 요청 순서와 증거 확보 체크리스트</a></li>
+    <li><a href="/2026-11-02-5등급-차량-운행제한-단속-계절관리제-과태료-제외-대상">5등급 차량 운행제한 언제까지 — 계절관리제 단속 시간·과태료 얼마·면제 대상</a></li>
+    <li><a href="/2026-11-10-에너지캐시백-지급-시기-절감률-1퍼센트-기준사용량-차감-방식-신규입주">에너지캐시백 지급 시기 — 절감률 1% 기준과 기준사용량·차감 방식·신규 입주 제외</a></li>
+    <li><a href="/2026-11-19-한파주의보-뜻-한파경보-발령-기온-비교-언제">한파주의보 뜻 — 한파경보와 발령 기온 비교, 언제 내려지나</a></li>
+    <li><a href="/2026-11-24-eSIM-개통방법-듀얼심-사용-조건-발급-비용-지원-기종">eSIM 개통방법 — 듀얼심 사용 조건과 발급 비용, 지원 기종</a></li>
+    <li><a href="/2026-11-27-음식물쓰레기-분리배출-종류-뼈-조개껍데기-양파껍질-일반쓰레기-구분-확인">음식물쓰레기 분리배출 종류 — 뼈·조개껍데기·양파껍질 일반쓰레기 구분 확인</a></li>
+    <li><a href="/2026-12-03-AI-기본법-워터마크-뜻-생성형-AI-표시-의무-범위-과태료-언제부터">AI 기본법 워터마크 뜻 — 생성형 AI 표시 의무 범위와 과태료 언제부터</a></li>
+    <li><a href="/2026-12-05-대형폐기물-수수료-소파-장롱-매트리스-품목별-금액-비교-신고-스티커-주의점">대형폐기물 수수료 — 소파·장롱·매트리스 품목별 금액 비교와 인터넷 신고·스티커 주의점</a></li>
+    <li><a href="/2026-12-11-휴대폰-개통-안면인증-대체-수단-모바일신분증-초본-조건-가입제한-해지">휴대폰 개통 안면인증 대체 수단 — 모바일 신분증·초본 조건과 가입제한 해지</a></li>
+    <li><a href="/2026-12-13-K-패스-환급-받는-법-모두의-카드-기준금액-월-15회-이용-카드-재등록-주의">K-패스 환급 받는 법 — 모두의 카드 기준금액과 월 15회 이용, 카드 재등록 주의</a></li>
+  </ul>
+  <p class="hub-more"><a href="/life/">통신·생활지원 전체 보기 →</a></p>
+</aside>
+<!-- HUB:RELATED:END -->
+</article>
+<!-- BIZINFO:BEGIN -->
+<div style="text-align:center;padding:16px 12px;font-size:12px;line-height:1.7;color:#6b7280;background:#f5f5f5;border-top:1px solid #e5e7eb;">
+  <p style="margin:0;">에브라임 시드(Ephraim Seed) · 대표 김남호 · 사업자등록번호 359-05-03748</p>
+  <p style="margin:2px 0 0;">인천광역시 연수구 아카데미로 446 · 전화 010-5944-0714 · 이메일 ephraimseed88@gmail.com</p>
+  <p style="margin:2px 0 0;">© 2026 에브라임 시드(Ephraim Seed) All Rights Reserved</p>
+</div>
+<!-- BIZINFO:END -->
+</body>
+</html>
