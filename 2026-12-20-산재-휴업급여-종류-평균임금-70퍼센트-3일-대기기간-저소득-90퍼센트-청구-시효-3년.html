@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>산재 휴업급여 종류 — 평균임금 70%, 3일 대기기간, 저소득 90%, 청구 시효 3년 | 취업·노동</title>
+  <meta name="description" content="산재 휴업급여는 요양으로 일하지 못한 기간에 평균임금의 70%를 하루 단위로 지급한다. 산업재해보상보험법 제52조는 취업하지 못한 기간이 3일 이내면 지급하지 않는다고 정하고, 이 3일은 사업주가 근로기준법에 따라 휴업보상을 해야 한다. 평균임금의 70%가 최저보상기준금액의 80% 이하인 저소득 근로자는 90%를 받는다. 평균임금 산정, 월급별 계산 예시, 부분휴업급여, 청구 시효 3년을 정리했다.">
+  <meta name="keywords" content="산재 휴업급여, 휴업급여 계산, 산재 휴업급여 70%, 평균임금 계산, 최저보상기준금액, 부분휴업급여, 산재 3일 대기기간, 휴업급여 신청, 산재보험, 근로복지공단">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif; font-size: 17px; line-height: 1.8; color: #1a1a1a; background: #f2f4f8; }
+    .article-wrap { max-width: 800px; margin: 0 auto; background: #fff; }
+    .hero { background: linear-gradient(135deg, #004d40 0%, #00695c 45%, #00838f 100%); padding: 48px 36px 40px; position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; right: -60px; bottom: -60px; width: 220px; height: 220px; background: rgba(255,255,255,0.05); border-radius: 50%; }
+    .category-badge { display: inline-block; background: #b2dfdb; color: #004d40; font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 20px; letter-spacing: 0.5px; margin-bottom: 20px; }
+    .hero h1 { font-size: clamp(21px, 3.8vw, 30px); font-weight: 900; color: #fff; line-height: 1.45; margin-bottom: 16px; word-break: keep-all; }
+    .hero-sub { color: rgba(255,255,255,0.80); font-size: 15px; line-height: 1.7; word-break: keep-all; }
+    .hero-meta { margin-top: 24px; font-size: 13px; color: rgba(255,255,255,0.58); display: flex; gap: 16px; flex-wrap: wrap; }
+    .body-content { padding: 40px 36px; }
+    .summary-box { background: #e0f2f1; border-left: 5px solid #00695c; border-radius: 0 12px 12px 0; padding: 24px 28px; margin-bottom: 40px; }
+    .summary-box h2 { font-size: 14px; font-weight: 700; color: #00695c; letter-spacing: 1px; margin-bottom: 14px; }
+    .summary-box ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .summary-box li { font-size: 15.5px; color: #004d40; font-weight: 500; padding-left: 22px; position: relative; word-break: keep-all; }
+    .summary-box li::before { content: '▶'; position: absolute; left: 0; color: #00695c; font-size: 11px; top: 4px; }
+    h2.sec { font-size: 21px; font-weight: 800; color: #004d40; margin: 40px 0 16px; padding-bottom: 10px; border-bottom: 2px solid #e0f2f1; word-break: keep-all; }
+    h3.sub { font-size: 17px; font-weight: 700; color: #00695c; margin: 26px 0 10px; word-break: keep-all; }
+    p { margin-bottom: 16px; word-break: keep-all; color: #333; }
+    strong { color: #004d40; }
+    ul.plain { margin: 0 0 18px 0; padding-left: 20px; }
+    ul.plain li { margin-bottom: 8px; word-break: keep-all; }
+    .pullquote { background: #f1f8f7; border-left: 4px solid #26a69a; padding: 20px 24px; margin: 28px 0; border-radius: 0 8px 8px 0; font-size: 16.5px; font-weight: 600; color: #004d40; line-height: 1.75; word-break: keep-all; }
+    .infographic-section { background: #f4faf9; border-radius: 16px; padding: 36px 28px; margin: 40px 0; }
+    .infographic-section h3 { font-size: 16px; font-weight: 700; color: #004d40; margin-bottom: 28px; text-align: center; }
+    .bar-chart { display: flex; flex-direction: column; gap: 18px; }
+    .bar-item { display: flex; flex-direction: column; gap: 6px; }
+    .bar-label { font-size: 13.5px; font-weight: 600; color: #37474f; display: flex; justify-content: space-between; gap: 10px; }
+    .bar-label .val { color: #004d40; font-weight: 700; white-space: nowrap; }
+    .bar-track { height: 26px; background: #d5e8e5; border-radius: 6px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 6px; display: flex; align-items: center; padding-left: 10px; font-size: 12px; font-weight: 700; color: #fff; }
+    .bar-teal { background: linear-gradient(90deg, #004d40, #26a69a); }
+    .bar-cyan { background: linear-gradient(90deg, #006064, #4dd0e1); }
+    .bar-amber { background: linear-gradient(90deg, #ef6c00, #ffb300); }
+    .bar-grey { background: linear-gradient(90deg, #546e7a, #90a4ae); }
+    table.rate { width: 100%; border-collapse: collapse; margin: 22px 0; font-size: 14.5px; }
+    table.rate th, table.rate td { border: 1px solid #c2ddd9; padding: 10px 12px; text-align: left; word-break: keep-all; }
+    table.rate th { background: #e0f2f1; color: #004d40; font-weight: 700; }
+    table.rate td.up { color: #004d40; font-weight: 700; }
+    table.rate td.down { color: #c62828; font-weight: 700; }
+    table.rate td.new { color: #ef6c00; font-weight: 700; }
+    .steps { counter-reset: st; display: flex; flex-direction: column; gap: 14px; margin: 22px 0; }
+    .step { position: relative; padding-left: 46px; }
+    .step::before { counter-increment: st; content: counter(st); position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 50%; background: #00695c; color: #fff; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; }
+    .step-t { font-weight: 700; color: #004d40; margin-bottom: 2px; }
+    .step-d { font-size: 14.5px; color: #455a64; line-height: 1.65; word-break: keep-all; }
+    .impact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; margin: 24px 0; }
+    .impact-card { background: #fff; border: 1.5px solid #b2dfdb; border-radius: 12px; padding: 20px; text-align: center; }
+    .impact-num { font-size: 26px; font-weight: 900; color: #004d40; display: block; margin-bottom: 6px; }
+    .impact-label { font-size: 13px; color: #546e7a; line-height: 1.5; }
+    .flow { display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px; margin: 8px 0 4px; }
+    .flow-box { flex: 1 1 150px; background: #fff; border: 1.5px solid #b2dfdb; border-radius: 10px; padding: 14px 16px; }
+    .flow-box .ft { font-size: 13px; font-weight: 700; color: #00695c; margin-bottom: 4px; }
+    .flow-box .fd { font-size: 13px; color: #546e7a; line-height: 1.55; word-break: keep-all; }
+    .legend { font-size: 13.5px; color: #37474f; }
+    .legend span.key { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; vertical-align: middle; }
+    .note { font-size: 12.5px; color: #90a4ae; margin-top: 12px; margin-bottom: 0; }
+    .formula { background: #f4faf9; border: 1.5px dashed #26a69a; border-radius: 12px; padding: 22px 24px; margin: 24px 0; text-align: center; }
+    .formula .f-main { font-size: 16.5px; font-weight: 800; color: #004d40; line-height: 1.8; word-break: keep-all; }
+    .formula .f-note { font-size: 13px; color: #00838f; margin-top: 10px; margin-bottom: 0; }
+    .warnbox { background: #fff8e1; border-left: 5px solid #f9a825; border-radius: 0 12px 12px 0; padding: 20px 24px; margin: 26px 0; }
+    .warnbox .wt { font-size: 14px; font-weight: 800; color: #ef6c00; margin-bottom: 8px; }
+    .warnbox p { font-size: 15px; color: #5d4037; margin-bottom: 0; word-break: keep-all; }
+    .case { background: #fff; border: 1.5px solid #b2dfdb; border-left: 5px solid #00695c; border-radius: 0 10px 10px 0; padding: 18px 22px; margin: 20px 0; }
+    .case .ct { font-size: 13.5px; font-weight: 800; color: #004d40; margin-bottom: 6px; letter-spacing: 0.3px; }
+    .case p { font-size: 14.8px; margin-bottom: 8px; }
+    .case p:last-child { margin-bottom: 0; }
+    .hashtag-wrap { margin-top: 44px; padding-top: 24px; border-top: 1px solid #e0e0e0; display: flex; flex-wrap: wrap; gap: 8px; }
+    .hashtag { background: #e0f2f1; color: #00695c; font-size: 13px; font-weight: 600; padding: 5px 14px; border-radius: 20px; }
+    .sources { margin-top: 36px; padding: 20px 24px; background: #fafafa; border-radius: 10px; border: 1px solid #e0e0e0; }
+    .sources h4 { font-size: 13px; font-weight: 700; color: #546e7a; margin-bottom: 10px; letter-spacing: 0.5px; }
+    .sources a { display: block; font-size: 13px; color: #00695c; text-decoration: none; margin-bottom: 5px; line-height: 1.5; word-break: break-all; }
+    .sources a:hover { text-decoration: underline; }
+    .disclaimer { margin-top: 20px; font-size: 12.5px; color: #9e9e9e; line-height: 1.7; padding: 16px 20px; background: #fafafa; border-radius: 8px; border: 1px solid #eeeeee; }
+    @media (max-width: 600px) { .hero { padding: 32px 20px 28px; } .body-content { padding: 28px 20px; } .infographic-section { padding: 24px 16px; } table.rate { font-size: 13px; } table.rate th, table.rate td { padding: 8px 7px; } }
+  </style>
+<!-- SEO:AUTO BEGIN -->
+<meta property="article:published_time" content="2026-12-20T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-20T09:00:00+09:00">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "산재 휴업급여 종류 — 평균임금 70%, 3일 대기기간, 저소득 90%, 청구 시효 3년",
+  "description": "산재 휴업급여는 요양으로 일하지 못한 기간에 평균임금의 70%를 하루 단위로 지급한다. 산업재해보상보험법 제52조는 취업하지 못한 기간이 3일 이내면 지급하지 않는다고 정하고, 이 3일은 사업주가 근로기준법에 따라 휴업보상을 해야 한다. 평균임금의 70%가 최저보상기준금액의 80% 이하인 저소득 근로자는 90%를 받는다. 평균임금 산정, 월급별 계산 예시, 부분휴업급여, 청구 시효 3년을 정리했다.",
+  "url": "https://sangsang.ephseed.com/2026-12-20-%EC%82%B0%EC%9E%AC-%ED%9C%B4%EC%97%85%EA%B8%89%EC%97%AC-%EC%A2%85%EB%A5%98-%ED%8F%89%EA%B7%A0%EC%9E%84%EA%B8%88-70%ED%8D%BC%EC%84%BC%ED%8A%B8-3%EC%9D%BC-%EB%8C%80%EA%B8%B0%EA%B8%B0%EA%B0%84-%EC%A0%80%EC%86%8C%EB%93%9D-90%ED%8D%BC%EC%84%BC%ED%8A%B8-%EC%B2%AD%EA%B5%AC-%EC%8B%9C%ED%9A%A8-3%EB%85%84",
+  "datePublished": "2026-12-20T09:00:00+09:00",
+  "dateModified": "2026-12-20T09:00:00+09:00",
+  "inLanguage": "ko-KR",
+  "publisher": {"@type":"Organization","name":"생생 정보통","url":"https://sangsang.ephseed.com",
+    "logo":{"@type":"ImageObject","url":"https://sangsang.ephseed.com/assets/og-default.png","width":1200,"height":630}},
+  "image": {"@type":"ImageObject","url":"https://sangsang.ephseed.com/assets/og-default.png","width":1200,"height":630}
+}</script>
+<!-- SEO:AUTO END -->
+<!-- SEO:BEGIN -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://sangsang.ephseed.com/2026-12-20-%EC%82%B0%EC%9E%AC-%ED%9C%B4%EC%97%85%EA%B8%89%EC%97%AC-%EC%A2%85%EB%A5%98-%ED%8F%89%EA%B7%A0%EC%9E%84%EA%B8%88-70%ED%8D%BC%EC%84%BC%ED%8A%B8-3%EC%9D%BC-%EB%8C%80%EA%B8%B0%EA%B8%B0%EA%B0%84-%EC%A0%80%EC%86%8C%EB%93%9D-90%ED%8D%BC%EC%84%BC%ED%8A%B8-%EC%B2%AD%EA%B5%AC-%EC%8B%9C%ED%9A%A8-3%EB%85%84">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="생생 정보통">
+<meta property="og:title" content="산재 휴업급여 종류 — 평균임금 70%, 3일 대기기간, 저소득 90%, 청구 시효 3년 | 취업·노동">
+<meta property="og:description" content="산재 휴업급여는 요양으로 일하지 못한 기간에 평균임금의 70%를 하루 단위로 지급한다. 산업재해보상보험법 제52조는 취업하지 못한 기간이 3일 이내면 지급하지 않는다고 정하고, 이 3일은 사업주가 근로기준법에 따라 휴업보상을 해야 한다. 평균임금의 70%가 최저보상기준금액의 80% 이하인 저소득 근로자는 90%를 받는다. 평균임금 산정, 월급별 계산 예시, 부분휴업급여, 청구 시효 3년을 정리했다.">
+<meta property="og:url" content="https://sangsang.ephseed.com/2026-12-20-%EC%82%B0%EC%9E%AC-%ED%9C%B4%EC%97%85%EA%B8%89%EC%97%AC-%EC%A2%85%EB%A5%98-%ED%8F%89%EA%B7%A0%EC%9E%84%EA%B8%88-70%ED%8D%BC%EC%84%BC%ED%8A%B8-3%EC%9D%BC-%EB%8C%80%EA%B8%B0%EA%B8%B0%EA%B0%84-%EC%A0%80%EC%86%8C%EB%93%9D-90%ED%8D%BC%EC%84%BC%ED%8A%B8-%EC%B2%AD%EA%B5%AC-%EC%8B%9C%ED%9A%A8-3%EB%85%84">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://sangsang.ephseed.com/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sangsang.ephseed.com/assets/og-default.png">
+<meta property="article:published_time" content="2026-12-20T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-20T09:00:00+09:00">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N28MJLW4W9"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-N28MJLW4W9");</script>
+<!-- SEO:END -->
+</head>
+<body>
+<!-- ============================================= -->
+<!-- 카카오 애드핏 광고 — ads_fix.py 자동 주입      -->
+<!-- 직접 지우지 말 것. 지우면 그 페이지는 무수익.   -->
+<!-- ============================================= -->
+<div style="display:flex;justify-content:center;margin:12px 0;overflow:hidden;max-width:100%;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-EVlth33UH8CTDu2u"
+data-ad-width="728"
+data-ad-height="90"></ins>
+</div>
+<div class="kakao-right-fixed" style="position:fixed;top:100px;right:10px;z-index:1000;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-KMCr4AoIjIDsi9XA"
+data-ad-width="160"
+data-ad-height="600"></ins>
+</div>
+<style>@media (max-width:1200px){.kakao-right-fixed{display:none !important;}}</style>
+<!-- 새 도메인 전용 유닛 -->
+<div class="kakao-ad-lead" style="display:flex;justify-content:center;align-items:center;margin:14px auto;max-width:100%;overflow:hidden;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-qqfX36xk8gz6faM6"
+data-ad-width="320"
+data-ad-height="50"></ins>
+</div>
+<style>
+/* 728x90 은 모바일 화면에 들어가지 않는다. 가로 넘침·미노출 방지 */
+@media (max-width:767px){
+  ins.kakao_ad_area[data-ad-width="728"]{display:none !important;}
+  .fixed-top-ad{display:none !important;}
+}
+</style>
+<script type="text/javascript" src="//t1.kakaocdn.net/kas/static/ba.min.js" async></script>
+
+<article class="article-wrap">
+<!-- HUB:BREADCRUMB:BEGIN -->
+<nav class="hub-bc"><a href="/">생생 정보통</a> &rsaquo; <a href="/labor/">노동·급여</a></nav>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생생 정보통", "item": "https://sangsang.ephseed.com/"}, {"@type": "ListItem", "position": 2, "name": "노동·급여", "item": "https://sangsang.ephseed.com/labor/"}]}</script>
+<!-- HUB:BREADCRUMB:END -->
+  <header class="hero">
+    <div class="category-badge">💼 취업 · 노동</div>
+    <h1>산재 휴업급여 종류 — 평균임금 70%, 3일 대기기간, 저소득 90%, 청구 시효 3년</h1>
+    <p class="hero-sub">산재로 일하지 못하는 동안 월급 대신 얼마를 받는가. <b>휴업급여 70% 계산, 3일 대기기간, 저소득 90% 특례, 부분휴업급여, 청구 시효</b>를 예시와 함께 정리했다.</p>
+    <div class="hero-meta">
+      <span>💼 취업 · 노동</span>
+      <span>📅 2026년 12월 20일</span>
+      <span>⏱️ 약 8분</span>
+    </div>
+  </header>
+
+  <div class="body-content">
+
+    <div class="summary-box">
+      <h2>핵심 요약</h2>
+      <ul>
+        <li>산재 휴업급여는 요양 때문에 일하지 못한 날마다 <strong>평균임금의 70%</strong>를 지급한다(산업재해보상보험법 제52조). 취업하지 못한 기간이 <strong>3일 이내</strong>면 휴업급여가 나오지 않고, 이 기간은 사업주가 근로기준법에 따라 휴업보상을 한다.</li>
+        <li>평균임금의 70%가 <strong>최저보상기준금액의 80% 이하</strong>인 저소득 근로자는 70%가 아니라 <strong>평균임금의 90%</strong>를 받는다. 반대로 하루 상한(최고보상기준금액)도 있어 고소득자는 70%를 다 받지 못할 수 있다.</li>
+        <li>요양 중 일부 시간이라도 일했다면 <strong>부분휴업급여</strong> 대상이 될 수 있다. 청구권은 휴업한 날의 다음 날부터 <strong>3년</strong>이 지나면 시효로 사라진다.</li>
+      </ul>
+    </div>
+
+    <p>일하다 다쳐 병원에 누워 있으면 치료비는 요양급여로 해결되지만, 그동안 끊긴 월급은 누가 채워 주는지 막막해진다. 그 빈자리를 메우는 것이 <strong>휴업급여</strong>다. 문제는 금액이 "월급의 70%"처럼 단순하지 않다는 점이다. 평균임금을 어떻게 구하는지, 처음 3일은 왜 빠지는지, 월급이 낮으면 왜 90%가 되는지에 따라 실제 통장에 들어오는 돈이 달라진다. 이 글은 산업재해보상보험법 조문과 공개 안내 자료를 바탕으로 휴업급여 계산 순서를 처음부터 끝까지 짚는다.</p>
+
+    <h2 class="sec">휴업급여란 — 누가 언제부터 받나</h2>
+    <p>휴업급여는 업무상 재해로 부상을 당하거나 질병에 걸린 근로자가 <strong>요양 때문에 취업하지 못한 기간</strong>에 대해 지급하는 산재보험 급여다. 산업재해보상보험법 제52조는 1일당 지급액을 평균임금의 100분의 70으로 정하고, 취업하지 못한 기간이 3일 이내이면 지급하지 않는다고 규정한다. 요양급여가 치료비를 보전한다면 휴업급여는 <strong>일하지 못해 줄어든 소득</strong>을 보전하는 급여라고 보면 된다.</p>
+    <p>요건은 세 가지로 요약된다. 첫째, 산재로 요양 승인을 받았을 것. 둘째, 그 요양 때문에 실제로 일하지 못했을 것. 셋째, 일하지 못한 기간이 4일 이상일 것. 출근은 했지만 업무를 전혀 하지 못했는지, 일부 시간은 근무했는지에 따라 휴업급여와 부분휴업급여로 갈린다.</p>
+    <div class="flow">
+      <div class="flow-box"><div class="ft">1~3일차</div><div class="fd">산재보험 휴업급여 없음. 사업주가 근로기준법에 따라 평균임금의 60%를 휴업보상하는 구간으로 안내된다.</div></div>
+      <div class="flow-box"><div class="ft">4일차부터</div><div class="fd">근로복지공단이 평균임금의 70%를 하루 단위로 지급. 일하지 못한 날마다 계산한다.</div></div>
+      <div class="flow-box"><div class="ft">저소득 구간</div><div class="fd">70%가 최저보상기준금액의 80% 이하이면 평균임금의 90%로 올려 지급한다.</div></div>
+    </div>
+    <p class="note">※ 3일 이내 구간의 사업주 휴업보상 60%는 공개 해설 자료에서 널리 안내되는 내용으로, 구체적 적용은 근로기준법 조문과 사업장 사정에 따라 확인이 필요하다.</p>
+
+    <h2 class="sec">평균임금 구하는 방법 — 모든 계산의 출발점</h2>
+    <p>휴업급여 계산에서 가장 먼저 필요한 숫자는 <strong>1일 평균임금</strong>이다. 기본 공식은 재해가 발생한 날(질병이면 진단이 확정된 날) 이전 <strong>3개월 동안 받은 임금 총액을 그 기간의 총 일수로 나눈 값</strong>이다. 여기서 나누는 숫자는 근무일수가 아니라 <strong>달력상의 날수</strong>라서, 보통 90~92일 안팎이 된다.</p>
+    <div class="formula">
+      <div class="f-main">1일 평균임금 = 재해 전 3개월 임금 총액 ÷ 그 3개월의 총 일수<br>1일 휴업급여 = 1일 평균임금 × 70% (저소득이면 × 90%)</div>
+      <p class="f-note">임금 총액에는 기본급뿐 아니라 연장·야간수당, 정기적으로 받은 상여금 일부 등이 들어간다. 항목별 포함 여부는 통상임금과 다르다.</p>
+    </div>
+    <p>평균임금과 통상임금은 이름이 비슷하지만 쓰임이 다르다. 통상임금은 연장수당 같은 가산수당의 기준시급을 만드는 데 쓰고, 평균임금은 퇴직금·휴업급여처럼 <strong>실제로 받던 소득 수준</strong>을 반영해야 하는 급여에 쓴다. 두 개념의 차이는 <a href="/2026-08-17-통상임금-계산법">통상임금 계산법</a> 글에, 같은 평균임금을 쓰는 <a href="/2026-09-22-퇴직금-계산법">퇴직금 계산법</a>은 별도 글에 정리했다. 일용직이나 입사한 지 3개월이 안 된 근로자, 육아휴직·병가처럼 임금이 줄어든 기간이 끼어 있는 경우에는 평균임금을 산정하는 별도 규정이 적용되므로 공단이 정한 방식으로 계산된다.</p>
+
+    <h2 class="sec">월급별 휴업급여 계산 예시</h2>
+    <p>구체적인 감을 잡기 위해 두 가지 경우를 계산해 본다. 재해 직전 3개월이 91일(예: 9월~11월)이고, 월급이 매달 같았다고 가정한 <strong>단순 근사치</strong>다.</p>
+    <div class="case">
+      <div class="ct">예시 A — 월 300만 원 근로자</div>
+      <p>3개월 임금 900만 원 ÷ 91일 ≈ <strong>1일 평균임금 98,901원</strong>. 70%는 약 <strong>69,231원</strong>이다. 이 금액은 최저보상기준금액의 80%(2026년 기준 약 59,600원, 아래 설명)를 넘으므로 저소득 특례 없이 70%가 적용된다.</p>
+      <p>30일간 일하지 못했다면 69,231원 × 30일 ≈ <strong>약 207만 7천 원</strong>이다. 월급의 약 69% 수준이다.</p>
+    </div>
+    <div class="case">
+      <div class="ct">예시 B — 월 200만 원 근로자</div>
+      <p>3개월 임금 600만 원 ÷ 91일 ≈ <strong>1일 평균임금 65,934원</strong>. 70%는 약 46,154원으로 최저보상기준금액의 80%보다 낮다. 이 경우 70%가 아니라 <strong>평균임금의 90%, 약 59,341원</strong>이 기준이 된다.</p>
+      <p>다만 저소득 구간에는 1일 지급액이 최저임금 일액보다 적지 않도록 하는 하한 규정도 함께 적용되는 것으로 안내되므로, 실제 지급액은 공단의 산정 결과를 확인해야 한다.</p>
+    </div>
+    <table class="rate">
+      <tr><th>구분</th><th>적용 비율</th><th>판단 기준</th></tr>
+      <tr><td>일반 근로자</td><td class="up">평균임금의 70%</td><td>70%가 최저보상기준금액의 80%를 넘는 경우</td></tr>
+      <tr><td>저소득 근로자</td><td class="new">평균임금의 90%</td><td>70%가 최저보상기준금액의 80% 이하인 경우</td></tr>
+      <tr><td>고소득 근로자</td><td class="down">상한 적용</td><td>하루 금액이 최고보상기준금액을 넘는 경우 상한까지만 인정</td></tr>
+    </table>
+    <p>최저보상기준금액과 최고보상기준금액은 고용노동부가 매년 고시한다. 공개 해설 자료에는 2026년 최저보상기준금액이 1일 <strong>74,527원</strong>, 최고보상기준금액이 약 <strong>26만 8천 원</strong>으로 소개돼 있다. 이를 바탕으로 환산하면 평균임금이 대략 <strong>하루 85,000원 안팎(월 250만 원대 중반) 이하</strong>일 때 90%가 적용되는 셈이다. 다만 이 수치는 고시 원문이 아니라 2차 자료에서 확인한 값이므로 근로복지공단 안내로 다시 확인하는 것이 안전하다.</p>
+
+    <div class="infographic-section">
+      <h3>월급 300만 원 근로자 30일 휴업 시 지급 구조 (예시)</h3>
+      <div class="bar-chart">
+        <div class="bar-item"><div class="bar-label"><span>휴업 전 월급(평균임금 30일분)</span><span class="val">약 297만 원</span></div><div class="bar-track"><div class="bar-fill bar-grey" style="width:100%">100%</div></div></div>
+        <div class="bar-item"><div class="bar-label"><span>휴업급여(평균임금 70%)</span><span class="val">약 208만 원</span></div><div class="bar-track"><div class="bar-fill bar-teal" style="width:70%">70%</div></div></div>
+        <div class="bar-item"><div class="bar-label"><span>줄어드는 소득</span><span class="val">약 89만 원</span></div><div class="bar-track"><div class="bar-fill bar-amber" style="width:30%">30%</div></div></div>
+      </div>
+      <p class="note">※ 평균임금 98,901원 × 30일 ≈ 297만 원, 휴업급여 69,231원 × 30일 ≈ 208만 원으로 계산한 단순 근사치. 실제 지급액은 평균임금 산정 결과에 따라 달라진다.</p>
+    </div>
+
+    <h2 class="sec">부분휴업급여 — 요양 중 일부 일했다면</h2>
+    <p>요양 중이라도 완전히 쉬는 것이 아니라 시간을 줄여 복귀하거나 가벼운 업무만 맡는 경우가 있다. 이때는 <strong>부분휴업급여</strong>가 적용된다. 산업재해보상보험법 제53조는 요양 중 일정 기간 또는 단시간 취업하는 근로자에게 <strong>그 취업한 날의 평균임금에서 취업한 날의 임금을 뺀 금액의 일정 비율</strong>을 지급할 수 있다고 정한다. 법 조문에는 100분의 80으로 되어 있으나, 공단 안내 자료 중에는 90%로 적힌 곳도 있어 비율은 현행 법령과 공단 안내로 직접 확인해야 한다.</p>
+    <ul class="plain">
+      <li><strong>취업 조건</strong> — 요양 중 일할 사업장, 업무, 근로시간이 정해져 있어야 한다.</li>
+      <li><strong>의사 소견</strong> — 일을 해도 치유가 늦어지거나 상태가 나빠지지 않는다는 의사의 의견이 필요하다.</li>
+      <li><strong>제출 서류</strong> — 부분휴업급여 청구서에 사업장별 부분취업내역신고서와 취업능력 평가 소견서를 붙여 낸다.</li>
+    </ul>
+    <div class="warnbox">
+      <div class="wt">일하고 있다는 사실을 숨기면 안 된다</div>
+      <p>요양 중에 일을 했는데 이를 알리지 않고 휴업급여를 그대로 받으면 부당하게 받은 보험급여로 환수되거나 추가 징수될 수 있다. 일부라도 일했다면 반드시 신고하고 부분휴업급여로 전환해야 한다.</p>
+    </div>
+
+    <h2 class="sec">신청 순서와 청구 시효</h2>
+    <div class="steps">
+      <div class="step"><div class="step-t">요양급여 신청과 승인</div><div class="step-d">재해 발생 후 근로복지공단에 요양급여를 신청해 업무상 재해로 승인받는다. 승인이 나야 휴업급여를 받을 수 있다.</div></div>
+      <div class="step"><div class="step-t">휴업급여 청구서 제출</div><div class="step-d">일하지 못한 기간을 적은 휴업급여 청구서를 공단에 낸다. 입원·통원 확인이 필요하므로 요양 중인 병원의 확인을 받는다.</div></div>
+      <div class="step"><div class="step-t">평균임금 확인 서류 준비</div><div class="step-d">재해 전 3개월 임금대장, 급여명세서 등으로 평균임금이 산정된다. 사업주가 협조하지 않아도 공단이 조사해 산정한다.</div></div>
+      <div class="step"><div class="step-t">지급액 통지 확인</div><div class="step-d">산정된 평균임금과 지급 비율(70% 또는 90%)을 통지서에서 확인하고, 이상이 있으면 이의를 제기한다.</div></div>
+    </div>
+    <p>휴업급여 청구권은 <strong>휴업한 날의 다음 날부터 3년</strong> 동안 행사하지 않으면 시효로 소멸한다. 당장 신청을 못 했더라도 3년 이내라면 소급해서 청구할 수 있지만, 오래될수록 입증 자료를 모으기 어려워진다. 평균임금 산정에 이의가 있거나 공단이 급여를 주지 않았다면 심사청구 절차를 밟을 수 있다.</p>
+
+    <h2 class="sec">휴업급여와 함께 확인할 것</h2>
+    <ul class="plain">
+      <li><strong>사업주가 산재를 막는 경우</strong> — 산재 처리를 하지 말고 공상으로 하자고 권하는 일이 있다. 산재 신청은 근로자 본인이 직접 할 수 있고, 사업주 확인이 없어도 신청이 가능하다.</li>
+      <li><strong>임금과의 관계</strong> — 요양 기간에 사업주가 임금을 일부 계속 지급했다면 그만큼은 공단 급여와 조정될 수 있다.</li>
+      <li><strong>요양 종료 뒤 장해</strong> — 치료가 끝났는데 신체 장해가 남으면 휴업급여와 별도로 장해급여를 청구한다.</li>
+      <li><strong>해고 제한</strong> — 업무상 부상·질병으로 요양하는 기간과 그 후 30일간은 해고가 제한된다(근로기준법 제23조). 해고 관련 수당은 <a href="/2026-10-30-해고예고수당-얼마-30일분-통상임금-지급-제외-사유">해고예고수당</a> 글에 정리했다.</li>
+      <li><strong>사업주가 임금을 안 준 경우</strong> — 휴업보상이나 임금이 체불됐다면 <a href="/2026-11-08-임금체불-진정서-어디에-접수처-처리-기간-체당금-청구-순서">임금체불 진정서</a> 절차를 함께 확인한다.</li>
+    </ul>
+
+    <h2 class="sec">정리 — 산재 휴업급여 계산에서 꼭 확인할 것</h2>
+    <p>휴업급여 계산은 <strong>평균임금 → 3일 대기기간 → 70% 또는 90% → 상한·하한</strong> 순서로 따라가면 된다. 틀리기 쉬운 지점은 세 곳이다. 평균임금을 달력 일수로 나누는지, 처음 3일을 산재보험이 아니라 사업주 보상으로 구분하는지, 월급이 낮을 때 90% 특례가 적용되는지다. 일부라도 일했다면 부분휴업급여로 신고하고, 청구 시효 3년을 넘기지 않도록 일찍 청구하는 것이 좋다. 금액이 예상과 다르면 공단 통지서의 평균임금과 지급 비율부터 확인해 보자.</p>
+
+    <div class="hashtag-wrap">
+      <span class="hashtag">#산재휴업급여</span><span class="hashtag">#휴업급여계산</span><span class="hashtag">#평균임금</span><span class="hashtag">#최저보상기준금액</span><span class="hashtag">#부분휴업급여</span><span class="hashtag">#산재보험</span><span class="hashtag">#근로복지공단</span><span class="hashtag">#노동상식</span>
+    </div>
+
+    <div class="sources">
+      <h4>📰 참고 출처</h4>
+      <a href="https://www.law.go.kr/법령/산업재해보상보험법" target="_blank" rel="noopener">국가법령정보센터 — 산업재해보상보험법(제52조 휴업급여, 제53조 부분휴업급여, 제54조 최저보상기준)</a>
+      <a href="https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&amp;csmSeq=575&amp;ccfNo=3&amp;cciNo=1&amp;cnpClsNo=2" target="_blank" rel="noopener">찾기쉬운 생활법령정보 — 산업재해보상보험(보험급여) 부분휴업급여</a>
+      <a href="https://www.comwel.or.kr" target="_blank" rel="noopener">근로복지공단 — 산재보험 급여 안내</a>
+      <a href="https://www.law.go.kr/법령/근로기준법" target="_blank" rel="noopener">국가법령정보센터 — 근로기준법(휴업보상, 해고 제한)</a>
+    </div>
+
+    <p class="disclaimer">
+      ※ 본 아티클은 공개 자료를 정리한 정보성 콘텐츠이며 개별 사안에 대한 법률·노무 상담이 아닙니다. 평균임금 산정, 최저·최고보상기준금액, 부분휴업급여 비율은 고시와 법령 개정, 개별 사정에 따라 달라질 수 있고 계산 예시는 가정에 따른 단순 근사치입니다. 정확한 내용은 근로복지공단(1588-0075)·고용노동부(1350)·노무사에게 확인하시기 바랍니다.
+    </p>
+
+  </div>
+<!-- HUB:RELATED:BEGIN -->
+<style>
+.hub-bc{font-size:13px;color:#5b6672;margin:0 0 18px;font-family:'Noto Sans KR',sans-serif}
+.hub-bc a{color:#5b6672;text-decoration:none}.hub-bc a:hover{text-decoration:underline}
+.hub-rel{margin:38px 0 6px;padding:20px 22px;border:1px solid #e3e8ee;border-radius:10px;
+  background:#fafbfc;font-family:'Noto Sans KR',sans-serif}
+.hub-rel h2{font-size:15px;margin:0 0 14px;font-weight:700;color:#12202e;
+  font-family:'Noto Sans KR',sans-serif;border:0;padding:0}
+.hub-rel ul{list-style:none;padding:0;margin:0}
+.hub-rel li{padding:7px 0;font-size:14.5px;line-height:1.55}
+.hub-rel li a{color:#12202e;text-decoration:none}
+.hub-rel li a:hover{color:#1a5f8a;text-decoration:underline}
+.hub-rel .hub-more{margin:14px 0 0;font-size:13.5px}
+.hub-rel .hub-more a{color:#1a5f8a;text-decoration:none;font-weight:700}
+</style>
+<aside class="hub-rel">
+  <h2>같은 분야 다른 글 — 노동·급여</h2>
+  <ul>
+    <li><a href="/2026-08-17-통상임금-계산법">통상임금 계산법 — 포함 항목과 평균임금 차이, 시간급 산정 기준</a></li>
+    <li><a href="/2026-09-02-육아휴직-급여-계산법">육아휴직 급여 계산법 — 월별 상한액과 사후지급금 폐지 시기</a></li>
+    <li><a href="/2026-09-22-퇴직금-계산법">퇴직금 계산법 — 평균임금 산정 기준과 지급기한, 미지급 시 대처법</a></li>
+    <li><a href="/2026-09-23-최저임금-산입범위">최저임금 산입범위란 — 상여금·복리후생비 포함 기준과 실수령액 차이</a></li>
+    <li><a href="/2026-09-28-실업급여-소정급여일수-계산법">실업급여 소정급여일수 계산법 — 연령과 가입기간별 지급일수</a></li>
+    <li><a href="/2026-09-29-주휴수당-지급조건-계산방법">주휴수당 지급 조건 — 주 15시간 기준과 결근 시 계산 방법</a></li>
+    <li><a href="/2026-10-06-퇴직금-계산-방법-평균임금-지급-기한">퇴직금 계산 방법 — 평균임금 산정과 지급 기한·IRP 입금 절차</a></li>
+    <li><a href="/2026-10-14-연차휴가-발생-기준-연차수당-계산방법">연차휴가 며칠 생기나 — 1년 미만 11일·근속 가산 25일과 연차수당 얼마</a></li>
+    <li><a href="/2026-10-22-실업급여-수급조건-180일-비자발적-이직-하루-지급액-계산방법">실업급여 수급조건 — 180일 요건·비자발적 이직 사유와 하루 지급액 계산방법</a></li>
+    <li><a href="/2026-10-30-해고예고수당-얼마-30일분-통상임금-지급-제외-사유">해고예고수당 얼마 — 30일분 통상임금과 예고 의무 제외 사유</a></li>
+    <li><a href="/2026-11-08-임금체불-진정서-어디에-접수처-처리-기간-체당금-청구-순서">임금체불 진정서 어디에 내나 — 접수처와 처리 기간, 체당금 청구 순서</a></li>
+    <li><a href="/2026-11-17-직장-내-괴롭힘-신고방법-인정-기준-3요소-노동청-진정-순서-사업주-조치-의무-과태료">직장 내 괴롭힘 신고방법 — 인정 기준과 사업주 조치 의무, 과태료</a></li>
+    <li><a href="/2026-11-26-4대보험-요율-2026-근로자-부담-비율-월급-공제액-계산방법">4대보험 요율 2026 — 근로자 부담 비율과 월급 공제액 계산방법</a></li>
+    <li><a href="/2026-12-04-배우자-출산휴가-20일-사용기한-120일-급여-상한액-대상-기업-확인">배우자 출산휴가 20일 — 사용기한 120일과 급여 상한액, 대상 기업 확인</a></li>
+    <li><a href="/2026-12-12-연장근로수당-가산율-야간-겹치면-200퍼센트-휴일-8시간-초과-100퍼센트-5인-미만-제외-확인">연장근로수당 가산율 — 야간 겹치면 200%, 휴일 8시간 초과 100%, 5인 미만 제외 확인</a></li>
+  </ul>
+  <p class="hub-more"><a href="/labor/">노동·급여 전체 보기 →</a></p>
+</aside>
+<!-- HUB:RELATED:END -->
+</article>
+<!-- BIZINFO:BEGIN -->
+<div style="text-align:center;padding:16px 12px;font-size:12px;line-height:1.7;color:#6b7280;background:#f5f5f5;border-top:1px solid #e5e7eb;">
+  <p style="margin:0;">에브라임 시드(Ephraim Seed) · 대표 김남호 · 사업자등록번호 359-05-03748</p>
+  <p style="margin:2px 0 0;">인천광역시 연수구 아카데미로 446 · 전화 010-5944-0714 · 이메일 ephraimseed88@gmail.com</p>
+  <p style="margin:2px 0 0;">© 2026 에브라임 시드(Ephraim Seed) All Rights Reserved</p>
+</div>
+<!-- BIZINFO:END -->
+</body>
+</html>
