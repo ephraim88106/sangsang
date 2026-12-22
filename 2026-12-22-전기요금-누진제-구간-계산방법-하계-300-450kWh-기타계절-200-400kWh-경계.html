@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>전기요금 누진제 구간 계산방법 — 하계 300·450kWh와 기타계절 200·400kWh 경계 | 환경·기후</title>
+  <meta name="description" content="주택용 전기요금은 월 사용량에 따라 3단계 누진 구간이 적용된다. 기타계절은 200·400kWh, 7~8월 하계는 300·450kWh가 경계다. 구간별 기본요금 910·1,600·7,300원과 전력량요금 120·214.6·307.3원으로 계산하는 방법, 400kWh·450kWh 경계 비교, 알림 서비스를 정리했다.">
+  <meta name="keywords" content="전기요금 누진제, 전기요금 계산방법, 누진 구간, 하계 누진 300kWh 450kWh, 기타계절 200kWh 400kWh, 주택용 전기요금, 전기 기본요금, 전력량요금 단가, 에어컨 전기세">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif; font-size: 17px; line-height: 1.8; color: #1a1a1a; background: #f2f4f8; }
+    .article-wrap { max-width: 800px; margin: 0 auto; background: #fff; }
+    .hero { background: linear-gradient(135deg, #1b5e20 0%, #2e7d32 45%, #388e3c 100%); padding: 48px 36px 40px; position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; right: -60px; bottom: -60px; width: 220px; height: 220px; background: rgba(255,255,255,0.05); border-radius: 50%; }
+    .category-badge { display: inline-block; background: #c8e6c9; color: #1b5e20; font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 20px; letter-spacing: 0.5px; margin-bottom: 20px; }
+    .hero h1 { font-size: clamp(21px, 3.8vw, 30px); font-weight: 900; color: #fff; line-height: 1.45; margin-bottom: 16px; word-break: keep-all; }
+    .hero-sub { color: rgba(255,255,255,0.80); font-size: 15px; line-height: 1.7; word-break: keep-all; }
+    .hero-meta { margin-top: 24px; font-size: 13px; color: rgba(255,255,255,0.58); display: flex; gap: 16px; flex-wrap: wrap; }
+    .body-content { padding: 40px 36px; }
+    .summary-box { background: #e8f5e9; border-left: 5px solid #2e7d32; border-radius: 0 12px 12px 0; padding: 24px 28px; margin-bottom: 40px; }
+    .summary-box h2 { font-size: 14px; font-weight: 700; color: #2e7d32; letter-spacing: 1px; margin-bottom: 14px; }
+    .summary-box ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .summary-box li { font-size: 15.5px; color: #1b5e20; font-weight: 500; padding-left: 22px; position: relative; word-break: keep-all; }
+    .summary-box li::before { content: '▶'; position: absolute; left: 0; color: #2e7d32; font-size: 11px; top: 4px; }
+    h2.sec { font-size: 21px; font-weight: 800; color: #1b5e20; margin: 40px 0 16px; padding-bottom: 10px; border-bottom: 2px solid #e8f5e9; word-break: keep-all; }
+    h3.sub { font-size: 17px; font-weight: 700; color: #2e7d32; margin: 26px 0 10px; word-break: keep-all; }
+    p { margin-bottom: 16px; word-break: keep-all; color: #333; }
+    strong { color: #1b5e20; }
+    ul.plain { margin: 0 0 18px 0; padding-left: 20px; }
+    ul.plain li { margin-bottom: 8px; word-break: keep-all; }
+    .pullquote { background: #f1f8f2; border-left: 4px solid #66bb6a; padding: 20px 24px; margin: 28px 0; border-radius: 0 8px 8px 0; font-size: 16.5px; font-weight: 600; color: #1b5e20; line-height: 1.75; word-break: keep-all; }
+    .infographic-section { background: #f1f8f2; border-radius: 16px; padding: 36px 28px; margin: 40px 0; }
+    .infographic-section h3 { font-size: 16px; font-weight: 700; color: #1b5e20; margin-bottom: 28px; text-align: center; }
+    .bar-chart { display: flex; flex-direction: column; gap: 18px; }
+    .bar-item { display: flex; flex-direction: column; gap: 6px; }
+    .bar-label { font-size: 13.5px; font-weight: 600; color: #37474f; display: flex; justify-content: space-between; gap: 10px; }
+    .bar-label .val { color: #1b5e20; font-weight: 700; white-space: nowrap; }
+    .bar-track { height: 26px; background: #d5e8d6; border-radius: 6px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 6px; display: flex; align-items: center; padding-left: 10px; font-size: 12px; font-weight: 700; color: #fff; }
+    .bar-teal { background: linear-gradient(90deg, #1b5e20, #66bb6a); }
+    .bar-cyan { background: linear-gradient(90deg, #1b5e20, #81c784); }
+    .bar-amber { background: linear-gradient(90deg, #ef6c00, #ffb300); }
+    .bar-blue { background: linear-gradient(90deg, #1b5e20, #66bb6a); }
+    .bar-grey { background: linear-gradient(90deg, #546e7a, #90a4ae); }
+    table.rate { width: 100%; border-collapse: collapse; margin: 22px 0; font-size: 14.5px; }
+    table.rate th, table.rate td { border: 1px solid #c5e1c7; padding: 10px 12px; text-align: left; word-break: keep-all; }
+    table.rate th { background: #e8f5e9; color: #1b5e20; font-weight: 700; }
+    table.rate td.up { color: #1b5e20; font-weight: 700; }
+    table.rate td.down { color: #c62828; font-weight: 700; }
+    table.rate td.new { color: #ef6c00; font-weight: 700; }
+    .steps { counter-reset: st; display: flex; flex-direction: column; gap: 14px; margin: 22px 0; }
+    .step { position: relative; padding-left: 46px; }
+    .step::before { counter-increment: st; content: counter(st); position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 50%; background: #2e7d32; color: #fff; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; }
+    .step-t { font-weight: 700; color: #1b5e20; margin-bottom: 2px; }
+    .step-d { font-size: 14.5px; color: #455a64; line-height: 1.65; word-break: keep-all; }
+    .impact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; margin: 24px 0; }
+    .impact-card { background: #fff; border: 1.5px solid #c8e6c9; border-radius: 12px; padding: 20px; text-align: center; }
+    .impact-num { font-size: 26px; font-weight: 900; color: #1b5e20; display: block; margin-bottom: 6px; }
+    .impact-label { font-size: 13px; color: #546e7a; line-height: 1.5; }
+    .flow { display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px; margin: 8px 0 4px; }
+    .flow-box { flex: 1 1 150px; background: #fff; border: 1.5px solid #c8e6c9; border-radius: 10px; padding: 14px 16px; }
+    .flow-box .ft { font-size: 13px; font-weight: 700; color: #2e7d32; margin-bottom: 4px; }
+    .flow-box .fd { font-size: 13px; color: #546e7a; line-height: 1.55; word-break: keep-all; }
+    .legend { font-size: 13.5px; color: #37474f; }
+    .legend span.key { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; vertical-align: middle; }
+    .note { font-size: 12.5px; color: #90a4ae; margin-top: 12px; margin-bottom: 0; }
+    .formula { background: #f1f8f2; border: 1.5px dashed #66bb6a; border-radius: 12px; padding: 22px 24px; margin: 24px 0; text-align: center; }
+    .formula .f-main { font-size: 16.5px; font-weight: 800; color: #1b5e20; line-height: 1.8; word-break: keep-all; }
+    .formula .f-note { font-size: 13px; color: #388e3c; margin-top: 10px; margin-bottom: 0; }
+    .warnbox { background: #fff8e1; border-left: 5px solid #f9a825; border-radius: 0 12px 12px 0; padding: 20px 24px; margin: 26px 0; }
+    .warnbox .wt { font-size: 14px; font-weight: 800; color: #ef6c00; margin-bottom: 8px; }
+    .warnbox p { font-size: 15px; color: #5d4037; margin-bottom: 0; word-break: keep-all; }
+    .case { background: #fff; border: 1.5px solid #c8e6c9; border-left: 5px solid #2e7d32; border-radius: 0 10px 10px 0; padding: 18px 22px; margin: 20px 0; }
+    .case .ct { font-size: 13.5px; font-weight: 800; color: #1b5e20; margin-bottom: 6px; letter-spacing: 0.3px; }
+    .case p { font-size: 14.8px; margin-bottom: 8px; }
+    .case p:last-child { margin-bottom: 0; }
+    .hashtag-wrap { margin-top: 44px; padding-top: 24px; border-top: 1px solid #e0e0e0; display: flex; flex-wrap: wrap; gap: 8px; }
+    .hashtag { background: #e8f5e9; color: #2e7d32; font-size: 13px; font-weight: 600; padding: 5px 14px; border-radius: 20px; }
+    .sources { margin-top: 36px; padding: 20px 24px; background: #fafafa; border-radius: 10px; border: 1px solid #e0e0e0; }
+    .sources h4 { font-size: 13px; font-weight: 700; color: #546e7a; margin-bottom: 10px; letter-spacing: 0.5px; }
+    .sources a { display: block; font-size: 13px; color: #2e7d32; text-decoration: none; margin-bottom: 5px; line-height: 1.5; word-break: break-all; }
+    .sources a:hover { text-decoration: underline; }
+    .disclaimer { margin-top: 20px; font-size: 12.5px; color: #9e9e9e; line-height: 1.7; padding: 16px 20px; background: #fafafa; border-radius: 8px; border: 1px solid #eeeeee; }
+    @media (max-width: 600px) { .hero { padding: 32px 20px 28px; } .body-content { padding: 28px 20px; } .infographic-section { padding: 24px 16px; } table.rate { font-size: 13px; } table.rate th, table.rate td { padding: 8px 7px; } }
+  </style>
+<!-- SEO:AUTO BEGIN -->
+<meta property="article:published_time" content="2026-12-22T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-22T09:00:00+09:00">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "전기요금 누진제 구간 계산방법 — 하계 300·450kWh와 기타계절 200·400kWh 경계",
+  "description": "주택용 전기요금은 월 사용량에 따라 3단계 누진 구간이 적용된다. 기타계절은 200·400kWh, 7~8월 하계는 300·450kWh가 경계다. 구간별 기본요금 910·1,600·7,300원과 전력량요금 120·214.6·307.3원으로 계산하는 방법, 400kWh·450kWh 경계 비교, 알림 서비스를 정리했다.",
+  "url": "https://sangsang.ephseed.com/2026-12-22-%EC%A0%84%EA%B8%B0%EC%9A%94%EA%B8%88-%EB%88%84%EC%A7%84%EC%A0%9C-%EA%B5%AC%EA%B0%84-%EA%B3%84%EC%82%B0%EB%B0%A9%EB%B2%95-%ED%95%98%EA%B3%84-300-450kWh-%EA%B8%B0%ED%83%80%EA%B3%84%EC%A0%88-200-400kWh-%EA%B2%BD%EA%B3%84",
+  "datePublished": "2026-12-22T09:00:00+09:00",
+  "dateModified": "2026-12-22T09:00:00+09:00",
+  "inLanguage": "ko-KR",
+  "publisher": {"@type":"Organization","name":"생생 정보통","url":"https://sangsang.ephseed.com",
+    "logo":{"@type":"ImageObject","url":"https://sangsang.ephseed.com/assets/og-default.png","width":1200,"height":630}},
+  "image": {"@type":"ImageObject","url":"https://sangsang.ephseed.com/assets/og-default.png","width":1200,"height":630}
+}</script>
+<!-- SEO:AUTO END -->
+<!-- SEO:BEGIN -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://sangsang.ephseed.com/2026-12-22-%EC%A0%84%EA%B8%B0%EC%9A%94%EA%B8%88-%EB%88%84%EC%A7%84%EC%A0%9C-%EA%B5%AC%EA%B0%84-%EA%B3%84%EC%82%B0%EB%B0%A9%EB%B2%95-%ED%95%98%EA%B3%84-300-450kWh-%EA%B8%B0%ED%83%80%EA%B3%84%EC%A0%88-200-400kWh-%EA%B2%BD%EA%B3%84">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="생생 정보통">
+<meta property="og:title" content="전기요금 누진제 구간 계산방법 — 하계 300·450kWh와 기타계절 200·400kWh 경계 | 환경·기후">
+<meta property="og:description" content="주택용 전기요금은 월 사용량에 따라 3단계 누진 구간이 적용된다. 기타계절은 200·400kWh, 7~8월 하계는 300·450kWh가 경계다. 구간별 기본요금 910·1,600·7,300원과 전력량요금 120·214.6·307.3원으로 계산하는 방법, 400kWh·450kWh 경계 비교, 알림 서비스를 정리했다.">
+<meta property="og:url" content="https://sangsang.ephseed.com/2026-12-22-%EC%A0%84%EA%B8%B0%EC%9A%94%EA%B8%88-%EB%88%84%EC%A7%84%EC%A0%9C-%EA%B5%AC%EA%B0%84-%EA%B3%84%EC%82%B0%EB%B0%A9%EB%B2%95-%ED%95%98%EA%B3%84-300-450kWh-%EA%B8%B0%ED%83%80%EA%B3%84%EC%A0%88-200-400kWh-%EA%B2%BD%EA%B3%84">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://sangsang.ephseed.com/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sangsang.ephseed.com/assets/og-default.png">
+<meta property="article:published_time" content="2026-12-22T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-22T09:00:00+09:00">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N28MJLW4W9"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-N28MJLW4W9");</script>
+<!-- SEO:END -->
+</head>
+<body>
+<!-- ============================================= -->
+<!-- 카카오 애드핏 광고 — ads_fix.py 자동 주입      -->
+<!-- 직접 지우지 말 것. 지우면 그 페이지는 무수익.   -->
+<!-- ============================================= -->
+<div style="display:flex;justify-content:center;margin:12px 0;overflow:hidden;max-width:100%;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-EVlth33UH8CTDu2u"
+data-ad-width="728"
+data-ad-height="90"></ins>
+</div>
+<div class="kakao-right-fixed" style="position:fixed;top:100px;right:10px;z-index:1000;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-KMCr4AoIjIDsi9XA"
+data-ad-width="160"
+data-ad-height="600"></ins>
+</div>
+<style>@media (max-width:1200px){.kakao-right-fixed{display:none !important;}}</style>
+<!-- 새 도메인 전용 유닛 -->
+<div class="kakao-ad-lead" style="display:flex;justify-content:center;align-items:center;margin:14px auto;max-width:100%;overflow:hidden;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-qqfX36xk8gz6faM6"
+data-ad-width="320"
+data-ad-height="50"></ins>
+</div>
+<style>
+/* 728x90 은 모바일 화면에 들어가지 않는다. 가로 넘침·미노출 방지 */
+@media (max-width:767px){
+  ins.kakao_ad_area[data-ad-width="728"]{display:none !important;}
+  .fixed-top-ad{display:none !important;}
+}
+</style>
+<script type="text/javascript" src="//t1.kakaocdn.net/kas/static/ba.min.js" async></script>
+
+<article class="article-wrap">
+<!-- HUB:BREADCRUMB:BEGIN -->
+<nav class="hub-bc"><a href="/">생생 정보통</a> &rsaquo; <a href="/life/">통신·생활지원</a></nav>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생생 정보통", "item": "https://sangsang.ephseed.com/"}, {"@type": "ListItem", "position": 2, "name": "통신·생활지원", "item": "https://sangsang.ephseed.com/life/"}]}</script>
+<!-- HUB:BREADCRUMB:END -->
+  <header class="hero">
+    <div class="category-badge">🌱 환경 · 기후</div>
+    <h1>전기요금 누진제 구간 계산방법 — 하계 300·450kWh와 기타계절 200·400kWh 경계</h1>
+    <p class="hero-sub">누진제는 <b>사용량 전체가 아니라 구간을 넘은 만큼에만</b> 비싼 단가가 붙는다. 다만 3단계에 들어서면 기본요금이 한꺼번에 뛴다. 기타계절은 <b>200·400kWh</b>, 7~8월은 <b>300·450kWh</b>가 경계다. 계산 순서와 경계선 비교를 정리했다.</p>
+    <div class="hero-meta">
+      <span>🌱 환경 · 기후</span>
+      <span>📅 2026년 12월 22일</span>
+      <span>⏱️ 약 6분</span>
+    </div>
+  </header>
+
+  <div class="body-content">
+    <div class="summary-box">
+      <h2>핵심 요약</h2>
+      <ul>
+        <li>주택용(저압) 전기요금은 월 사용량에 따라 <strong>3단계 누진</strong>이다. 기타계절은 <strong>200kWh·400kWh</strong>, 7~8월 하계는 <strong>300kWh·450kWh</strong>가 경계다.</li>
+        <li>구간을 넘은 <strong>초과분에만</strong> 높은 전력량 단가가 붙는다. 단가는 1단계 <strong>120원</strong>, 2단계 <strong>214.6원</strong>, 3단계 <strong>307.3원</strong>/kWh다.</li>
+        <li>기본요금은 구간마다 <strong>910원·1,600원·7,300원</strong>이다. 3단계에 들어서는 순간 기본요금이 5,700원 뛰므로 경계 직전과 직후의 차이가 크다.</li>
+        <li>청구서에는 여기에 기후환경요금·연료비조정요금·부가가치세·전력산업기반기금이 더해진다. 아래 금액은 <strong>기본요금+전력량요금</strong> 기준이다.</li>
+      </ul>
+    </div>
+
+    <h2 class="sec">1. 누진제란 — 구간별로 단가가 달라지는 구조</h2>
+    <p>누진제는 전기를 많이 쓸수록 <strong>kWh당 단가가 올라가는</strong> 주택용 요금 체계다. 흔한 오해는 "450kWh를 넘으면 전체 사용량에 비싼 단가가 붙는다"는 것인데, 실제로는 <strong>구간을 넘은 그 kWh부터만</strong> 해당 단계 단가가 적용된다. 보도에서도 450kWh 초과분 1kWh에만 3단계 단가가 붙고 전체가 비싸지는 것은 아니라고 설명한다.</p>
+    <p>다만 기본요금은 사정이 다르다. <strong>기본요금은 사용량이 속한 최고 구간 기준으로 한 번에</strong> 정해진다. 그래서 3단계에 진입하면 초과분 단가뿐 아니라 기본요금까지 오른다. 이 때문에 경계선을 단 1kWh만 넘어도 청구액이 6천 원 안팎 뛰는 현상이 생긴다.</p>
+
+    <h2 class="sec">2. 구간 기준 — 기타계절과 하계(7~8월)</h2>
+    <p>주택용 저압 요금은 계절에 따라 구간 폭이 다르다. 냉방 수요가 몰리는 7~8월에는 1·2단계 구간을 넓혀 적용한다. 아래는 2023년 5월 16일 시행 요금표로 확인되는 수치다.</p>
+    <table class="rate">
+      <tr><th>구분</th><th>1단계</th><th>2단계</th><th>3단계</th></tr>
+      <tr><td>기타계절 (9~6월) 구간</td><td>200kWh 이하</td><td>201~400kWh</td><td class="down">400kWh 초과</td></tr>
+      <tr><td>하계 (7~8월) 구간</td><td>300kWh 이하</td><td>301~450kWh</td><td class="down">450kWh 초과</td></tr>
+      <tr><td>기본요금 (원/호)</td><td>910원</td><td>1,600원</td><td class="new">7,300원</td></tr>
+      <tr><td>전력량요금 (원/kWh)</td><td>120원</td><td>214.6원</td><td class="new">307.3원</td></tr>
+    </table>
+    <p class="note">※ 일부 블로그는 하계에 구간이 각각 100kWh씩 넓어진다고 쓰지만, 요금표 기준으로 1단계는 +100kWh(200→300), 2단계 상한은 +50kWh(400→450)다. 2021년 이전 자료의 93.3원·187.9원·280.6원 단가는 현재와 다르다. 현재 적용 단가는 한전ON·한국전력 요금표에서 다시 확인한다.</p>
+
+    <h2 class="sec">3. 계산 순서 — 4단계로 끝내는 방법</h2>
+    <div class="steps">
+      <div class="step"><div class="step-t">1단계 — 검침월 사용량(kWh) 확인</div><div class="step-d">고지서 또는 한전ON 앱의 월 사용량을 본다. 7~8월이면 하계 구간, 그 외는 기타계절 구간을 쓴다.</div></div>
+      <div class="step"><div class="step-t">2단계 — 속한 최고 구간의 기본요금 적용</div><div class="step-d">사용량이 어느 구간에 들어가는지 보고 기본요금(910·1,600·7,300원)을 하나만 고른다.</div></div>
+      <div class="step"><div class="step-t">3단계 — 구간별로 나눠 전력량요금 계산</div><div class="step-d">1단계 구간까지는 120원, 그다음 구간은 214.6원, 초과분은 307.3원을 곱해 더한다.</div></div>
+      <div class="step"><div class="step-t">4단계 — 부가 요금과 세금 가산</div><div class="step-d">기후환경요금·연료비조정요금을 더하고, 부가가치세와 전력산업기반기금이 붙어 최종 청구액이 된다.</div></div>
+    </div>
+    <div class="formula">
+      <div class="f-main">전력량요금 = (1단계 사용분 × 120원) + (2단계 사용분 × 214.6원) + (3단계 초과분 × 307.3원)</div>
+      <p class="f-note">기본요금은 속한 구간 하나만 더한다. 구간별 사용분이 아니라 최고 구간 기준이다.</p>
+    </div>
+
+    <h2 class="sec">4. 계산 예 — 기타계절 350kWh와 하계 450kWh</h2>
+    <div class="case">
+      <div class="ct">예 1 — 기타계절, 월 350kWh (기본요금+전력량요금)</div>
+      <p>기본요금: 2단계 구간이므로 <strong>1,600원</strong></p>
+      <p>전력량요금: 200kWh × 120원 = 24,000원, 150kWh × 214.6원 = 32,190원 → <strong>56,190원</strong></p>
+      <p>합계: <strong>57,790원</strong> (이후 기후환경요금 등이 추가된다)</p>
+    </div>
+    <div class="case">
+      <div class="ct">예 2 — 하계(7~8월), 월 450kWh</div>
+      <p>기본요금: 2단계 구간이므로 <strong>1,600원</strong></p>
+      <p>전력량요금: 300kWh × 120원 = 36,000원, 150kWh × 214.6원 = 32,190원 → <strong>68,190원</strong></p>
+      <p>합계: <strong>69,790원</strong>. 같은 450kWh라도 기타계절이라면 3단계에 들어가 89,585원이 된다.</p>
+    </div>
+
+    <div class="infographic-section">
+      <h3>경계선 직전과 직후 — 1kWh 차이로 얼마나 뛰나 (기본요금+전력량요금)</h3>
+      <div class="bar-chart">
+        <div class="bar-item"><div class="bar-label"><span>기타계절 400kWh</span><span class="val">68,520원</span></div><div class="bar-track"><div class="bar-fill bar-cyan" style="width:75%"></div></div></div>
+        <div class="bar-item"><div class="bar-label"><span>기타계절 401kWh</span><span class="val">74,527원 (+6,007원)</span></div><div class="bar-track"><div class="bar-fill bar-amber" style="width:82%"></div></div></div>
+        <div class="bar-item"><div class="bar-label"><span>하계 450kWh</span><span class="val">69,790원</span></div><div class="bar-track"><div class="bar-fill bar-cyan" style="width:77%"></div></div></div>
+        <div class="bar-item"><div class="bar-label"><span>하계 451kWh</span><span class="val">75,797원 (+6,007원)</span></div><div class="bar-track"><div class="bar-fill bar-amber" style="width:83%"></div></div></div>
+        <div class="bar-item"><div class="bar-label"><span>하계 500kWh</span><span class="val">90,855원</span></div><div class="bar-track"><div class="bar-fill bar-teal" style="width:100%"></div></div></div>
+      </div>
+      <p class="note">※ 위 요금표 단가로 계산한 단순 예시다. 증가분 6,007원은 기본요금 차액 5,700원과 초과 1kWh의 3단계 단가 307.3원의 합이다. 부가 요금·세금은 포함하지 않았다.</p>
+    </div>
+
+    <h2 class="sec">5. 청구서에 더해지는 항목</h2>
+    <p>실제 청구금액은 기본요금과 전력량요금을 먼저 계산한 뒤 <strong>기후환경요금, 연료비조정요금, 부가가치세, 전력산업기반기금</strong>이 더해지는 구조다. 기후환경요금과 연료비조정단가는 kWh당 금액이라 사용량이 많을수록 같이 늘어난다. 이 글에서는 현재 단가를 확인하지 못했으므로 위 계산 예에는 넣지 않았다. 정확한 최종 금액은 한전ON 요금 계산기로 확인하는 것이 안전하다.</p>
+
+    <h2 class="sec">6. 경계선 관리 — 알림 서비스와 에너지캐시백</h2>
+    <h3 class="sub">누진 3단계 진입 전 알림</h3>
+    <p>한국전력은 폭염 때 요금이 급증하는 것을 막으려고 <strong>누진 3단계 진입 80% 시점에 카카오톡이나 앱으로 알려주는 서비스</strong>를 시행한다고 밝혔다. 한전ON 가입 230만 호에 우선 시행했고 12월까지 1,100만 호로 확대한다는 계획이 보도됐다. 알림을 받으면 그달 남은 기간의 사용량을 조절할 수 있다.</p>
+    <h3 class="sub">에너지캐시백</h3>
+    <p>2026년 7월부터 12월 검침분까지는 직전 2개년 같은 달 평균 대비 <strong>1% 이상만 줄여도</strong> 캐시백 대상이 되도록 기준이 낮아졌다. 지급 단가는 절감률에 따라 달라지며 최대 120원/kWh다. 자세한 지급 시기와 차감 방식은 <a href="/2026-11-10-에너지캐시백-지급-시기-절감률-1퍼센트-기준사용량-차감-방식-신규입주">에너지캐시백 지급 시기</a> 글에 정리했다.</p>
+    <div class="warnbox">
+      <div class="wt">⚠️ 이 글의 수치는 시점을 확인한다</div>
+      <p>구간과 단가는 2023년 5월 16일 시행 요금표 기준으로 확인했고, 이후 변경 여부는 이번 조사에서 한전 공식 문서로 직접 검증하지 못했다. 주택용은 시간대별 요금 개편 대상이 아니며 구체안은 2026년 하반기에 나올 예정이라는 보도가 있어 제도가 바뀔 수 있다. 계산 전 한국전력 요금표를 확인한다.</p>
+    </div>
+
+    <h2 class="sec">7. 체크리스트</h2>
+    <ul class="plain">
+      <li>이번 달이 <strong>7~8월(하계)</strong>인지 기타계절인지 먼저 확인했는가.</li>
+      <li>월 사용량이 <strong>400kWh(하계 450kWh)</strong>에 가까우면 알림 서비스를 켰는가.</li>
+      <li>경계선을 넘기면 <strong>기본요금이 5,700원 뛴다</strong>는 점을 알고 있는가.</li>
+      <li>청구액은 계산값에 <strong>부가 요금과 세금</strong>이 더해진 금액임을 감안했는가.</li>
+      <li>에너지캐시백 대상 기간인지 한전ON에서 확인했는가.</li>
+    </ul>
+    <div class="pullquote">누진제는 전체가 아니라 넘은 만큼에만 비싸지지만, 3단계 문턱에서는 기본요금이 한꺼번에 뛴다. 문턱 바로 아래에서 멈추는 것이 가장 큰 절약이다.</div>
+
+    <div class="hashtag-wrap">
+      <span class="hashtag">#전기요금누진제</span><span class="hashtag">#전기요금계산</span><span class="hashtag">#누진구간</span><span class="hashtag">#하계누진</span><span class="hashtag">#전기세</span><span class="hashtag">#에너지캐시백</span>
+    </div>
+
+    <div class="sources">
+      <h4>📰 참고 출처</h4>
+      <a href="https://v.daum.net/v/VUeUYqu5Tb" target="_blank" rel="noopener">다음뉴스 — "450kWh 넘자 전기료 6790원↑"…여름 누진제 '경계선'</a>
+      <a href="https://biz.sbs.co.kr/amp/article/20000323574" target="_blank" rel="noopener">SBS Biz — 한전, 전기요금 누진 3단계 진입 전 알림</a>
+      <a href="https://www.newsis.com/view/NISX20260708_0003700240" target="_blank" rel="noopener">뉴시스 — 1인당 전기사용량 2000년 대비 2배</a>
+      <a href="https://mediahub.seoul.go.kr/archives/1020291" target="_blank" rel="noopener">서울시 미디어허브 — 누진제 전기요금 관련 해설</a>
+      <a href="https://online.kepco.co.kr" target="_blank" rel="noopener">한전ON — 전기요금 조회·계산</a>
+    </div>
+
+    <p class="disclaimer">※ 본 아티클은 공개 자료를 정리한 정보성 콘텐츠이며 요금 자문이 아닙니다. 단가·구간·부가 요금은 제도 개편에 따라 달라질 수 있으므로, 실제 청구액은 한국전력 안내와 고지서를 기준으로 확인하시기 바랍니다.</p>
+
+  </div>
+<!-- HUB:RELATED:BEGIN -->
+<style>
+.hub-bc{font-size:13px;color:#5b6672;margin:0 0 18px;font-family:'Noto Sans KR',sans-serif}
+.hub-bc a{color:#5b6672;text-decoration:none}.hub-bc a:hover{text-decoration:underline}
+.hub-rel{margin:38px 0 6px;padding:20px 22px;border:1px solid #e3e8ee;border-radius:10px;
+  background:#fafbfc;font-family:'Noto Sans KR',sans-serif}
+.hub-rel h2{font-size:15px;margin:0 0 14px;font-weight:700;color:#12202e;
+  font-family:'Noto Sans KR',sans-serif;border:0;padding:0}
+.hub-rel ul{list-style:none;padding:0;margin:0}
+.hub-rel li{padding:7px 0;font-size:14.5px;line-height:1.55}
+.hub-rel li a{color:#12202e;text-decoration:none}
+.hub-rel li a:hover{color:#1a5f8a;text-decoration:underline}
+.hub-rel .hub-more{margin:14px 0 0;font-size:13.5px}
+.hub-rel .hub-more a{color:#1a5f8a;text-decoration:none;font-weight:700}
+</style>
+<aside class="hub-rel">
+  <h2>같은 분야 다른 글 — 통신·생활지원</h2>
+  <ul>
+    <li><a href="/2026-08-23-휴대폰-위약금-계산법">휴대폰 위약금 계산법 — 선택약정 할인반환금과 공시지원금 반환금 차이</a></li>
+    <li><a href="/2026-08-30-휴대폰-명의도용-확인방법">휴대폰 명의도용 확인방법 — 가입사실현황조회와 가입제한 신청 절차</a></li>
+    <li><a href="/2026-08-11-탄소중립포인트-신청방법">탄소중립포인트 신청방법 — 지급 대상과 적립 기준, 예산 소진 문제 정리</a></li>
+    <li><a href="/2026-08-28-조기폐차-지원금-신청방법">조기폐차 지원금 신청방법 — 배출가스 5등급 차량 조회와 상한액 산정</a></li>
+    <li><a href="/2026-10-03-배출권거래제-뜻-유상할당-비율">배출권거래제 뜻 — 유상할당 비율과 배출권 가격, 전기요금 영향</a></li>
+    <li><a href="/2026-10-11-전기차-보조금-신청방법-전환지원금-조건">전기차 보조금 신청방법 — 국비 상한과 가격 구간, 전환지원금 조건</a></li>
+    <li><a href="/2026-10-19-에너지바우처-대상-자격-지원금액-사용기한">에너지바우처 대상 자격 — 세대원 수별 지원금액과 사용기한 언제까지</a></li>
+    <li><a href="/2026-10-23-스미싱-문자-클릭-대처방법-악성앱-삭제-118-신고-소액결제-차단">스미싱 문자 클릭 대처방법 — 악성앱 삭제·118 신고·소액결제 차단 순서</a></li>
+    <li><a href="/2026-10-25-폐가전-무상수거-품목-종류-냉장고-소형가전-5개-조건-수거불가-확인">폐가전 무상수거 품목 종류 — 냉장고 1대·소형가전 5개 조건과 수거 불가 확인</a></li>
+    <li><a href="/2026-10-31-딥페이크-피해-신고방법-삭제-요청-순서-증거-확보-체크리스트">딥페이크 피해 신고방법 — 삭제 요청 순서와 증거 확보 체크리스트</a></li>
+    <li><a href="/2026-11-02-5등급-차량-운행제한-단속-계절관리제-과태료-제외-대상">5등급 차량 운행제한 언제까지 — 계절관리제 단속 시간·과태료 얼마·면제 대상</a></li>
+    <li><a href="/2026-11-10-에너지캐시백-지급-시기-절감률-1퍼센트-기준사용량-차감-방식-신규입주">에너지캐시백 지급 시기 — 절감률 1% 기준과 기준사용량·차감 방식·신규 입주 제외</a></li>
+    <li><a href="/2026-11-19-한파주의보-뜻-한파경보-발령-기온-비교-언제">한파주의보 뜻 — 한파경보와 발령 기온 비교, 언제 내려지나</a></li>
+    <li><a href="/2026-11-24-eSIM-개통방법-듀얼심-사용-조건-발급-비용-지원-기종">eSIM 개통방법 — 듀얼심 사용 조건과 발급 비용, 지원 기종</a></li>
+    <li><a href="/2026-11-27-음식물쓰레기-분리배출-종류-뼈-조개껍데기-양파껍질-일반쓰레기-구분-확인">음식물쓰레기 분리배출 종류 — 뼈·조개껍데기·양파껍질 일반쓰레기 구분 확인</a></li>
+    <li><a href="/2026-12-03-AI-기본법-워터마크-뜻-생성형-AI-표시-의무-범위-과태료-언제부터">AI 기본법 워터마크 뜻 — 생성형 AI 표시 의무 범위와 과태료 언제부터</a></li>
+    <li><a href="/2026-12-05-대형폐기물-수수료-소파-장롱-매트리스-품목별-금액-비교-신고-스티커-주의점">대형폐기물 수수료 — 소파·장롱·매트리스 품목별 금액 비교와 인터넷 신고·스티커 주의점</a></li>
+    <li><a href="/2026-12-11-휴대폰-개통-안면인증-대체-수단-모바일신분증-초본-조건-가입제한-해지">휴대폰 개통 안면인증 대체 수단 — 모바일 신분증·초본 조건과 가입제한 해지</a></li>
+    <li><a href="/2026-12-19-선택약정-25퍼센트-할인-받는-법-월정액-계산-공시지원금-유리한-쪽-재약정-시기">선택약정 25% 할인 받는 법 — 월정액 계산과 공시지원금 중 유리한 쪽, 재약정 시기</a></li>
+    <li><a href="/2026-12-13-K-패스-환급-받는-법-모두의-카드-기준금액-월-15회-이용-카드-재등록-주의">K-패스 환급 받는 법 — 모두의 카드 기준금액과 월 15회 이용, 카드 재등록 주의</a></li>
+  </ul>
+  <p class="hub-more"><a href="/life/">통신·생활지원 전체 보기 →</a></p>
+</aside>
+<!-- HUB:RELATED:END -->
+</article>
+<!-- BIZINFO:BEGIN -->
+<div style="text-align:center;padding:16px 12px;font-size:12px;line-height:1.7;color:#6b7280;background:#f5f5f5;border-top:1px solid #e5e7eb;">
+  <p style="margin:0;">에브라임 시드(Ephraim Seed) · 대표 김남호 · 사업자등록번호 359-05-03748</p>
+  <p style="margin:2px 0 0;">인천광역시 연수구 아카데미로 446 · 전화 010-5944-0714 · 이메일 ephraimseed88@gmail.com</p>
+  <p style="margin:2px 0 0;">© 2026 에브라임 시드(Ephraim Seed) All Rights Reserved</p>
+</div>
+<!-- BIZINFO:END -->
+</body>
+</html>
