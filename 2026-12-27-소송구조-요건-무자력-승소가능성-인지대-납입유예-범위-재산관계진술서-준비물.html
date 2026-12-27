@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>소송구조 요건 — 무자력·승소가능성과 인지대 납입유예 범위, 재산관계진술서 준비물 | 정치·사법</title>
+  <meta name="description" content="소송구조는 소송비용을 낼 돈이 없는 사람이 법원에 신청해 인지대·송달료 등의 납입을 미루는 제도다. 무자력과 승소가능성 요건, 신청서·재산관계진술서와 인지 1,000원·송달료 2회분, 구조 범위, 즉시항고 1주, 법률구조공단과의 차이를 정리했다.">
+  <meta name="keywords" content="소송구조 요건, 소송구조 신청방법, 소송구조 재산관계진술서, 인지대 납입유예, 소송구조 인지, 소송구조 법률구조공단 차이, 민사소송법 제128조, 소송구조 즉시항고, 무료 소송">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif; font-size: 17px; line-height: 1.8; color: #1a1a1a; background: #f2f4f8; }
+    .article-wrap { max-width: 800px; margin: 0 auto; background: #fff; }
+    .hero { background: linear-gradient(135deg, #311b92 0%, #4527a0 45%, #5e35b1 100%); padding: 48px 36px 40px; position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; right: -60px; bottom: -60px; width: 220px; height: 220px; background: rgba(255,255,255,0.05); border-radius: 50%; }
+    .category-badge { display: inline-block; background: #d1c4e9; color: #311b92; font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 20px; letter-spacing: 0.5px; margin-bottom: 20px; }
+    .hero h1 { font-size: clamp(21px, 3.8vw, 30px); font-weight: 900; color: #fff; line-height: 1.45; margin-bottom: 16px; word-break: keep-all; }
+    .hero-sub { color: rgba(255,255,255,0.80); font-size: 15px; line-height: 1.7; word-break: keep-all; }
+    .hero-meta { margin-top: 24px; font-size: 13px; color: rgba(255,255,255,0.58); display: flex; gap: 16px; flex-wrap: wrap; }
+    .body-content { padding: 40px 36px; }
+    .summary-box { background: #ede7f6; border-left: 5px solid #4527a0; border-radius: 0 12px 12px 0; padding: 24px 28px; margin-bottom: 40px; }
+    .summary-box h2 { font-size: 14px; font-weight: 700; color: #4527a0; letter-spacing: 1px; margin-bottom: 14px; }
+    .summary-box ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .summary-box li { font-size: 15.5px; color: #311b92; font-weight: 500; padding-left: 22px; position: relative; word-break: keep-all; }
+    .summary-box li::before { content: '▶'; position: absolute; left: 0; color: #4527a0; font-size: 11px; top: 4px; }
+    h2.sec { font-size: 21px; font-weight: 800; color: #311b92; margin: 40px 0 16px; padding-bottom: 10px; border-bottom: 2px solid #ede7f6; word-break: keep-all; }
+    h3.sub { font-size: 17px; font-weight: 700; color: #4527a0; margin: 26px 0 10px; word-break: keep-all; }
+    p { margin-bottom: 16px; word-break: keep-all; color: #333; }
+    strong { color: #311b92; }
+    ul.plain { margin: 0 0 18px 0; padding-left: 20px; }
+    ul.plain li { margin-bottom: 8px; word-break: keep-all; }
+    .pullquote { background: #f3eefb; border-left: 4px solid #9575cd; padding: 20px 24px; margin: 28px 0; border-radius: 0 8px 8px 0; font-size: 16.5px; font-weight: 600; color: #311b92; line-height: 1.75; word-break: keep-all; }
+    .infographic-section { background: #f5f1fc; border-radius: 16px; padding: 36px 28px; margin: 40px 0; }
+    .infographic-section h3 { font-size: 16px; font-weight: 700; color: #311b92; margin-bottom: 28px; text-align: center; }
+    .bar-chart { display: flex; flex-direction: column; gap: 18px; }
+    .bar-item { display: flex; flex-direction: column; gap: 6px; }
+    .bar-label { font-size: 13.5px; font-weight: 600; color: #37474f; display: flex; justify-content: space-between; gap: 10px; }
+    .bar-label .val { color: #311b92; font-weight: 700; white-space: nowrap; }
+    .bar-track { height: 26px; background: #e0d7f0; border-radius: 6px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 6px; display: flex; align-items: center; padding-left: 10px; font-size: 12px; font-weight: 700; color: #fff; }
+    .bar-teal { background: linear-gradient(90deg, #311b92, #9575cd); }
+    .bar-cyan { background: linear-gradient(90deg, #311b92, #b39ddb); }
+    .bar-amber { background: linear-gradient(90deg, #ef6c00, #ffb300); }
+    .bar-blue { background: linear-gradient(90deg, #311b92, #9575cd); }
+    .bar-grey { background: linear-gradient(90deg, #546e7a, #90a4ae); }
+    table.rate { width: 100%; border-collapse: collapse; margin: 22px 0; font-size: 14.5px; }
+    table.rate th, table.rate td { border: 1px solid #d5cbe8; padding: 10px 12px; text-align: left; word-break: keep-all; }
+    table.rate th { background: #ede7f6; color: #311b92; font-weight: 700; }
+    table.rate td.up { color: #311b92; font-weight: 700; }
+    table.rate td.down { color: #c62828; font-weight: 700; }
+    table.rate td.new { color: #ef6c00; font-weight: 700; }
+    .steps { counter-reset: st; display: flex; flex-direction: column; gap: 14px; margin: 22px 0; }
+    .step { position: relative; padding-left: 46px; }
+    .step::before { counter-increment: st; content: counter(st); position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 50%; background: #4527a0; color: #fff; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; }
+    .step-t { font-weight: 700; color: #311b92; margin-bottom: 2px; }
+    .step-d { font-size: 14.5px; color: #455a64; line-height: 1.65; word-break: keep-all; }
+    .impact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; margin: 24px 0; }
+    .impact-card { background: #fff; border: 1.5px solid #d1c4e9; border-radius: 12px; padding: 20px; text-align: center; }
+    .impact-num { font-size: 26px; font-weight: 900; color: #311b92; display: block; margin-bottom: 6px; }
+    .impact-label { font-size: 13px; color: #546e7a; line-height: 1.5; }
+    .flow { display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px; margin: 8px 0 4px; }
+    .flow-box { flex: 1 1 150px; background: #fff; border: 1.5px solid #d1c4e9; border-radius: 10px; padding: 14px 16px; }
+    .flow-box .ft { font-size: 13px; font-weight: 700; color: #4527a0; margin-bottom: 4px; }
+    .flow-box .fd { font-size: 13px; color: #546e7a; line-height: 1.55; word-break: keep-all; }
+    .legend { font-size: 13.5px; color: #37474f; }
+    .legend span.key { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; vertical-align: middle; }
+    .note { font-size: 12.5px; color: #90a4ae; margin-top: 12px; margin-bottom: 0; }
+    .formula { background: #f5f1fc; border: 1.5px dashed #9575cd; border-radius: 12px; padding: 22px 24px; margin: 24px 0; text-align: center; }
+    .formula .f-main { font-size: 16.5px; font-weight: 800; color: #311b92; line-height: 1.8; word-break: keep-all; }
+    .formula .f-note { font-size: 13px; color: #5e35b1; margin-top: 10px; margin-bottom: 0; }
+    .warnbox { background: #fff8e1; border-left: 5px solid #f9a825; border-radius: 0 12px 12px 0; padding: 20px 24px; margin: 26px 0; }
+    .warnbox .wt { font-size: 14px; font-weight: 800; color: #ef6c00; margin-bottom: 8px; }
+    .warnbox p { font-size: 15px; color: #5d4037; margin-bottom: 0; word-break: keep-all; }
+    .case { background: #fff; border: 1.5px solid #d1c4e9; border-left: 5px solid #4527a0; border-radius: 0 10px 10px 0; padding: 18px 22px; margin: 20px 0; }
+    .case .ct { font-size: 13.5px; font-weight: 800; color: #311b92; margin-bottom: 6px; letter-spacing: 0.3px; }
+    .case p { font-size: 14.8px; margin-bottom: 8px; }
+    .case p:last-child { margin-bottom: 0; }
+    .hashtag-wrap { margin-top: 44px; padding-top: 24px; border-top: 1px solid #e0e0e0; display: flex; flex-wrap: wrap; gap: 8px; }
+    .hashtag { background: #ede7f6; color: #4527a0; font-size: 13px; font-weight: 600; padding: 5px 14px; border-radius: 20px; }
+    .sources { margin-top: 36px; padding: 20px 24px; background: #fafafa; border-radius: 10px; border: 1px solid #e0e0e0; }
+    .sources h4 { font-size: 13px; font-weight: 700; color: #546e7a; margin-bottom: 10px; letter-spacing: 0.5px; }
+    .sources a { display: block; font-size: 13px; color: #4527a0; text-decoration: none; margin-bottom: 5px; line-height: 1.5; word-break: break-all; }
+    .sources a:hover { text-decoration: underline; }
+    .disclaimer { margin-top: 20px; font-size: 12.5px; color: #9e9e9e; line-height: 1.7; padding: 16px 20px; background: #fafafa; border-radius: 8px; border: 1px solid #eeeeee; }
+    @media (max-width: 600px) { .hero { padding: 32px 20px 28px; } .body-content { padding: 28px 20px; } .infographic-section { padding: 24px 16px; } table.rate { font-size: 13px; } table.rate th, table.rate td { padding: 8px 7px; } }
+  </style>
+<!-- SEO:BEGIN -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://sangsang.ephseed.com/2026-12-27-%EC%86%8C%EC%86%A1%EA%B5%AC%EC%A1%B0-%EC%9A%94%EA%B1%B4-%EB%AC%B4%EC%9E%90%EB%A0%A5-%EC%8A%B9%EC%86%8C%EA%B0%80%EB%8A%A5%EC%84%B1-%EC%9D%B8%EC%A7%80%EB%8C%80-%EB%82%A9%EC%9E%85%EC%9C%A0%EC%98%88-%EB%B2%94%EC%9C%84-%EC%9E%AC%EC%82%B0%EA%B4%80%EA%B3%84%EC%A7%84%EC%88%A0%EC%84%9C-%EC%A4%80%EB%B9%84%EB%AC%BC">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="생생 정보통">
+<meta property="og:title" content="소송구조 요건 — 무자력·승소가능성과 인지대 납입유예 범위, 재산관계진술서 준비물 | 정치·사법">
+<meta property="og:description" content="소송구조는 소송비용을 낼 돈이 없는 사람이 법원에 신청해 인지대·송달료 등의 납입을 미루는 제도다. 무자력과 승소가능성 요건, 신청서·재산관계진술서와 인지 1,000원·송달료 2회분, 구조 범위, 즉시항고 1주, 법률구조공단과의 차이를 정리했다.">
+<meta property="og:url" content="https://sangsang.ephseed.com/2026-12-27-%EC%86%8C%EC%86%A1%EA%B5%AC%EC%A1%B0-%EC%9A%94%EA%B1%B4-%EB%AC%B4%EC%9E%90%EB%A0%A5-%EC%8A%B9%EC%86%8C%EA%B0%80%EB%8A%A5%EC%84%B1-%EC%9D%B8%EC%A7%80%EB%8C%80-%EB%82%A9%EC%9E%85%EC%9C%A0%EC%98%88-%EB%B2%94%EC%9C%84-%EC%9E%AC%EC%82%B0%EA%B4%80%EA%B3%84%EC%A7%84%EC%88%A0%EC%84%9C-%EC%A4%80%EB%B9%84%EB%AC%BC">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://sangsang.ephseed.com/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sangsang.ephseed.com/assets/og-default.png">
+<meta property="article:published_time" content="2026-12-27T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-27T09:00:00+09:00">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N28MJLW4W9"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-N28MJLW4W9");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://sangsang.ephseed.com/#organization", "name": "생생 정보통", "url": "https://sangsang.ephseed.com/"}, {"@type": "WebSite", "@id": "https://sangsang.ephseed.com/#website", "url": "https://sangsang.ephseed.com/", "name": "생생 정보통", "description": "매일 아침 배달되는 경제·정책·생활 정보 브리핑", "inLanguage": "ko-KR", "publisher": {"@id": "https://sangsang.ephseed.com/#organization"}}, {"@type": "Article", "@id": "https://sangsang.ephseed.com/2026-12-27-%EC%86%8C%EC%86%A1%EA%B5%AC%EC%A1%B0-%EC%9A%94%EA%B1%B4-%EB%AC%B4%EC%9E%90%EB%A0%A5-%EC%8A%B9%EC%86%8C%EA%B0%80%EB%8A%A5%EC%84%B1-%EC%9D%B8%EC%A7%80%EB%8C%80-%EB%82%A9%EC%9E%85%EC%9C%A0%EC%98%88-%EB%B2%94%EC%9C%84-%EC%9E%AC%EC%82%B0%EA%B4%80%EA%B3%84%EC%A7%84%EC%88%A0%EC%84%9C-%EC%A4%80%EB%B9%84%EB%AC%BC#page", "url": "https://sangsang.ephseed.com/2026-12-27-%EC%86%8C%EC%86%A1%EA%B5%AC%EC%A1%B0-%EC%9A%94%EA%B1%B4-%EB%AC%B4%EC%9E%90%EB%A0%A5-%EC%8A%B9%EC%86%8C%EA%B0%80%EB%8A%A5%EC%84%B1-%EC%9D%B8%EC%A7%80%EB%8C%80-%EB%82%A9%EC%9E%85%EC%9C%A0%EC%98%88-%EB%B2%94%EC%9C%84-%EC%9E%AC%EC%82%B0%EA%B4%80%EA%B3%84%EC%A7%84%EC%88%A0%EC%84%9C-%EC%A4%80%EB%B9%84%EB%AC%BC", "headline": "소송구조 요건 — 무자력·승소가능성과 인지대 납입유예 범위, 재산관계진술서 준비물 | 정치·사법", "description": "소송구조는 소송비용을 낼 돈이 없는 사람이 법원에 신청해 인지대·송달료 등의 납입을 미루는 제도다. 무자력과 승소가능성 요건, 신청서·재산관계진술서와 인지 1,000원·송달료 2회분, 구조 범위, 즉시항고 1주, 법률구조공단과의 차이를 정리했다.", "inLanguage": "ko-KR", "image": "https://sangsang.ephseed.com/assets/og-default.png", "isPartOf": {"@id": "https://sangsang.ephseed.com/#website"}, "datePublished": "2026-12-27", "dateModified": "2026-12-27", "author": {"@id": "https://sangsang.ephseed.com/#organization"}, "publisher": {"@id": "https://sangsang.ephseed.com/#organization"}}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+
+<!-- ============================================= -->
+<!-- 카카오 애드핏 광고 — ads_fix.py 자동 주입      -->
+<!-- 직접 지우지 말 것. 지우면 그 페이지는 무수익.   -->
+<!-- ============================================= -->
+<div style="display:flex;justify-content:center;margin:12px 0;overflow:hidden;max-width:100%;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-EVlth33UH8CTDu2u"
+data-ad-width="728"
+data-ad-height="90"></ins>
+</div>
+<div class="kakao-right-fixed" style="position:fixed;top:100px;right:10px;z-index:1000;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-KMCr4AoIjIDsi9XA"
+data-ad-width="160"
+data-ad-height="600"></ins>
+</div>
+<style>@media (max-width:1200px){.kakao-right-fixed{display:none !important;}}</style>
+<!-- 새 도메인 전용 유닛 -->
+<div class="kakao-ad-lead" style="display:flex;justify-content:center;align-items:center;margin:14px auto;max-width:100%;overflow:hidden;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-qqfX36xk8gz6faM6"
+data-ad-width="320"
+data-ad-height="50"></ins>
+</div>
+<style>
+/* 728x90 은 모바일 화면에 들어가지 않는다. 가로 넘침·미노출 방지 */
+@media (max-width:767px){
+  ins.kakao_ad_area[data-ad-width="728"]{display:none !important;}
+  .fixed-top-ad{display:none !important;}
+}
+</style>
+<script type="text/javascript" src="//t1.kakaocdn.net/kas/static/ba.min.js" async></script>
+
+<article class="article-wrap">
+<!-- HUB:BREADCRUMB:BEGIN -->
+<nav class="hub-bc"><a href="/">생생 정보통</a> &rsaquo; <a href="/law/">법률·행정</a></nav>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생생 정보통", "item": "https://sangsang.ephseed.com/"}, {"@type": "ListItem", "position": 2, "name": "법률·행정", "item": "https://sangsang.ephseed.com/law/"}]}</script>
+<!-- HUB:BREADCRUMB:END -->
+  <header class="hero">
+    <div class="category-badge">🏛️ 정치 · 사법</div>
+    <h1>소송구조 요건 —<br>무자력·승소가능성과 인지대 납입유예 범위, 재산관계진술서 준비물</h1>
+    <p class="hero-sub">소송을 하고 싶어도 인지대와 송달료, 변호사 보수가 부담돼 망설이는 사람을 위한 제도가 <b>소송구조</b>다. 법원이 비용 납부를 <b>미뤄 주는</b> 제도이지 비용이 사라지는 것이 아니다. 요건과 신청 순서, 대한법률구조공단과의 차이를 정리했다.</p>
+    <div class="hero-meta">
+      <span>🏛️ 정치 · 사법</span>
+      <span>📅 2026년 12월 27일</span>
+      <span>⏱️ 약 8분</span>
+    </div>
+  </header>
+  <div class="body-content">
+    <div class="summary-box">
+      <h2>핵심 요약</h2>
+      <ul>
+        <li>소송구조는 <b>소송비용을 낼 자금능력이 부족한</b> 사람이 법원에 신청하는 제도다. 요건은 <b>무자력</b>과 <b>패소가 분명하지 않을 것(승소가능성)</b> 두 가지다(민사소송법 제128조).</li>
+        <li>신청은 <b>서면</b>으로 하고, 소송구조 신청서와 <b>소송구조 재산관계진술서</b>를 낸다. 법원 전자민원센터 안내 기준으로 신청서에 <b>인지 1,000원과 송달료 2회분</b>을 붙인다.</li>
+        <li>구조되는 것은 인지대·송달료 등 <b>재판비용의 납입유예</b>, 변호사 보수의 <b>지급유예</b> 등이다(제129조). 소송에서 지면 <b>상대방 비용 부담</b>은 따로 질 수 있고, 나중에 자력이 생기면 유예된 비용을 내야 할 수 있다.</li>
+        <li>법원의 <b>소송구조</b>와 대한법률구조공단의 <b>법률구조</b>는 다른 제도다. 공단은 기준 중위소득 125% 이하 등 대상자에게 소송대리를 지원한다.</li>
+      </ul>
+    </div>
+
+    <h2 class="sec">1. 소송구조란 — 비용을 "면제"가 아니라 "유예"해 주는 제도</h2>
+    <p>민사소송을 시작하려면 소장에 <b>인지</b>를 붙이고 <b>송달료</b>를 내야 한다. 청구 금액이 커질수록 인지대도 올라가고, 변호사를 선임하면 보수까지 더해진다. 돈이 없다는 이유로 재판받을 권리를 포기하게 두지 않으려고 만든 것이 소송구조다.</p>
+    <p>법원은 소송비용을 지출할 <b>자금능력이 부족한 사람</b>의 신청이나 직권으로 소송구조를 할 수 있다. 다만 <b>패소할 것이 분명한 경우</b>에는 구조하지 않는다. 구조 재판은 소송기록을 보관하는 법원이 한다.</p>
+    <div class="pullquote">소송구조는 "공짜 소송"이 아니라 "지금 내지 않아도 되게 미뤄 주는 제도"다. 결정문에 어떤 비용이 어느 범위까지 구조됐는지부터 확인해야 한다.</div>
+    <p>비슷한 이름의 제도가 둘 있어 먼저 구분한다. <b>소송구조</b>는 법원이 비용 납입을 미뤄 주는 것이고, <b>법률구조</b>는 대한법률구조공단 같은 기관이 변호사를 통해 상담·소송대리를 해 주는 것이다. 두 제도는 함께 쓰기도 한다.</p>
+
+    <h2 class="sec">2. 요건 — 무자력과 승소가능성 두 가지</h2>
+    <h3 class="sub">① 무자력: 생활을 해치지 않고는 비용을 낼 수 없는 상태</h3>
+    <p>자연인 기준으로 <b>자기와 가족의 필요한 생활을 해치지 않고서는</b> 소송비용을 낼 수 없는 경제 상태를 뜻한다. 이를 <b>소명</b>해야 하며, 법원은 소송구조 재산관계진술서를 기본 자료로 본다. 재산관계진술서만 인정되는 것은 아니어서 소득·재산·부채를 보여 주는 서류를 함께 내면 소명에 도움이 된다. 법률구조공단의 구조결정서 사본도 무자력 소명자료로 인정된다고 법원은 안내한다.</p>
+    <h3 class="sub">② 승소가능성: "패소가 분명하지 않을 것"</h3>
+    <p>승소를 장담하라는 뜻이 아니다. 청구가 <b>명백히 이유 없는 경우가 아니면</b> 요건을 충족한다고 본다. 반대로 같은 사실을 계속 다투는 반복 소송처럼 패소가 분명한 사건은 구조를 받기 어렵다.</p>
+    <div class="warnbox">
+      <div class="wt">⚠ 진술서는 사실대로</div>
+      <p>재산관계진술서에는 소유 부동산, 예금, 자동차, 소득, 부양가족을 적는다. 숨기거나 줄여 적은 사실이 나중에 드러나면 구조가 취소되고 유예된 비용을 내야 할 수 있다.</p>
+    </div>
+
+    <h2 class="sec">3. 신청 순서 — 어디에, 무엇을 내나</h2>
+    <div class="steps">
+      <div class="step"><div class="step-t">신청할 법원 정하기</div><div class="step-d">소를 제기하기 <b>전</b>이면 소를 제기하려는 법원에, 소를 제기한 <b>후</b>이면 소송기록을 보관하는 법원에 신청한다.</div></div>
+      <div class="step"><div class="step-t">서식 내려받기</div><div class="step-d">법원 전자민원센터에서 <b>소송구조 신청서</b>와 <b>소송구조 재산관계진술서</b> 서식을 받는다.</div></div>
+      <div class="step"><div class="step-t">소명자료 모으기</div><div class="step-d">건강보험료 납부확인서, 소득금액 증명, 기초생활수급자·차상위 확인서, 임대차계약서, 통장 사본 등 본인의 형편을 보여 주는 서류를 준비한다.</div></div>
+      <div class="step"><div class="step-t">인지·송달료 붙여 제출</div><div class="step-d">법원 전자민원센터 안내 기준으로 신청서에 <b>인지 1,000원</b>과 <b>송달료 2회분</b>을 첨부한다. 금액은 바뀔 수 있어 접수 창구에서 확인한다.</div></div>
+      <div class="step"><div class="step-t">결정 확인</div><div class="step-d">법원이 구조 여부와 범위를 정해 결정한다. 소장을 낼 때 구조가 미리 필요하면 접수 때 신청 사실을 함께 알린다.</div></div>
+    </div>
+
+    <h2 class="sec">4. 구조되는 범위 — 무엇이 미뤄지나</h2>
+    <p>민사소송법 제129조가 정한 구조 범위는 다음과 같다.</p>
+    <table class="rate">
+      <thead><tr><th>구조 내용</th><th>의미</th></tr></thead>
+      <tbody>
+        <tr><td>재판비용 납입유예</td><td class="up">소장·항소장에 붙일 <b>인지대</b>, <b>송달료</b> 등을 일단 내지 않아도 된다</td></tr>
+        <tr><td>변호사·집행관 보수 지급유예</td><td>법원이 선임한 변호사의 보수 등을 나중에 내도록 미룬다</td></tr>
+        <tr><td>소송비용 담보 면제</td><td>외국 거주 등으로 담보제공이 필요한 경우 면제한다</td></tr>
+        <tr><td>그 밖의 비용 유예·면제</td><td>대법원규칙이 정한 비용</td></tr>
+      </tbody>
+    </table>
+    <p>일부만 구조하는 것도 가능하다. 예를 들어 인지대 일부만 납입을 미루는 결정이 나올 수 있다. 구조의 <b>효력은 결정을 받은 사람에게만</b> 미친다. 공동원고 중 한 사람만 구조를 받았다면 나머지 사람의 비용은 그대로다.</p>
+    <p>미뤄 둔 비용은 <b>소송에서 지면 상대방이 부담하는 비용</b>에서 정리되기도 한다. 법은 납입을 미룬 비용을 소송비용 부담 재판을 받은 상대방으로부터 직접 받을 수 있게 정한다(제132조). 반대로 구조받은 사람이 패소하면 <b>상대방이 쓴 소송비용을 물어줘야</b> 할 수 있다. 이 부분은 구조로 사라지지 않는다.</p>
+
+    <div class="infographic-section">
+      <h3>소송구조 신청에서 기억할 숫자</h3>
+      <div class="impact-grid">
+        <div class="impact-card"><span class="impact-num">2가지</span><div class="impact-label">요건<br>무자력 · 승소가능성</div></div>
+        <div class="impact-card"><span class="impact-num">1,000원</span><div class="impact-label">신청서에 붙이는 인지<br>(전자민원센터 안내)</div></div>
+        <div class="impact-card"><span class="impact-num">2회분</span><div class="impact-label">신청서에 붙이는 송달료</div></div>
+        <div class="impact-card"><span class="impact-num">1주</span><div class="impact-label">구조 재판에 대한<br>즉시항고 기간</div></div>
+      </div>
+      <p class="note">법원 전자민원센터 안내와 민사소송법 기준. 인지·송달료 금액과 서식은 접수 법원에서 최종 확인한다.</p>
+    </div>
+
+    <h2 class="sec">5. 기각되면 — 즉시항고와 대안</h2>
+    <p>구조 신청이 기각돼도 끝이 아니다. 구조에 관한 재판에는 <b>즉시항고</b>가 가능하며, 고지받은 날부터 <b>1주 안에</b> 해야 하고 이 기간은 <b>불변기간</b>이다. 상대방은 구조를 받은 사실 자체를 다투기 어렵고, 담보면제 같은 일부 사항만 예외로 본다.</p>
+    <p>기각 사유가 <b>소명 부족</b>이었다면 서류를 보강해 다시 신청하는 방법도 있다. 이때 본안 소송의 기한(항소 기간 등)은 구조 신청과 별개로 흘러간다는 점에 주의한다. 신청 중이라는 이유로 소송 기한이 멈추지 않는다.</p>
+    <div class="case">
+      <div class="ct">대안 ① 인지액 자체가 부담일 때</div>
+      <p>청구가 소액이라면 소액사건 절차가 비용이 낮다. 인지대와 송달료가 어느 정도 드는지는 <a href="/2026-11-06-소액사건심판-비용-인지대-송달료-이행권고결정-이의-2주">소액사건심판 비용</a>을, 금전 청구를 서면으로 먼저 진행하는 방법은 <a href="/2026-10-12-지급명령-신청방법-인지대-이의신청-2주">지급명령 신청방법</a>을 참고한다.</p>
+    </div>
+
+    <h2 class="sec">6. 소송구조와 법률구조공단은 무엇이 다른가</h2>
+    <table class="rate">
+      <thead><tr><th>구분</th><th>소송구조</th><th>법률구조(공단)</th></tr></thead>
+      <tbody>
+        <tr><td>운영 주체</td><td class="up">법원</td><td>대한법률구조공단 등</td></tr>
+        <tr><td>지원 내용</td><td>인지대·송달료·변호사 보수 등 <b>납입·지급 유예</b></td><td>상담·소송대리 등 <b>법률 서비스</b></td></tr>
+        <tr><td>신청 시점</td><td>소 제기 전 또는 소송 중</td><td>소송 제기 여부를 판단하는 단계부터</td></tr>
+        <tr><td>문의처</td><td>해당 법원 민원실</td><td>전화 132, 공단 전자접수</td></tr>
+      </tbody>
+    </table>
+    <p>공단은 기준 중위소득 125% 이하 국민 등을 지원 대상으로 안내한다. 법률상담은 소득 기준 없이 이용할 수 있고, 소송대리는 상담 뒤 구조 대상 여부, 승소가능성 등을 검토해 사건으로 접수한다. 대상자 유형에 따라 변호사 보수 일부를 부담할 수 있고, 소득 기준 금액은 해마다 달라지므로 <b>132번 또는 공단 누리집</b>에서 확인해야 한다.</p>
+    <p>두 제도는 이어서 쓸 수 있다. 공단의 구조결정서는 법원이 무자력을 소명하는 자료로 인정한다. 소송을 직접 하기보다 변호사의 도움이 필요하다면 형사사건의 경우 <a href="/2026-10-28-국선변호인-선정-자격-직권-선정-6가지-사유-빈곤-청구-비용">국선변호인 선정 자격</a>도 함께 확인한다.</p>
+
+    <h2 class="sec">7. 신청 전 체크리스트</h2>
+    <ul class="plain">
+      <li>소송 종류와 청구금액을 정하고, 인지대·송달료가 얼마인지 계산해 둔다.</li>
+      <li>소득·재산·부채·가족 현황을 정리해 <b>재산관계진술서</b>를 있는 그대로 쓴다.</li>
+      <li>기초생활수급자·차상위 확인서, 건강보험료 납부확인서 등 <b>객관 서류</b>를 붙인다.</li>
+      <li>청구 이유를 간단히 정리해 <b>패소가 분명하지 않다</b>는 점을 설명한다.</li>
+      <li>소송 기한(답변서·항소 등)은 구조 신청과 별개로 지킨다.</li>
+      <li>결정문에서 <b>구조된 비용의 범위</b>를 확인한다. 기각이면 1주 안에 즉시항고 여부를 정한다.</li>
+    </ul>
+    <p>이 글은 일반적인 민사 소송구조 절차를 정리한 것이며, 행정소송·가사소송 등은 법원별 안내가 다를 수 있다. 사건 종류와 개별 사정에 따라 결과가 달라지므로 구체적인 판단은 관할 법원 민원실이나 법률구조 기관에서 확인한다.</p>
+
+    <div class="hashtag-wrap"><span class="hashtag">#소송구조</span><span class="hashtag">#소송구조신청</span><span class="hashtag">#재산관계진술서</span><span class="hashtag">#인지대</span><span class="hashtag">#법률구조공단</span><span class="hashtag">#민사소송</span></div>
+    <div class="sources">
+      <h4>📰 참고 출처</h4>
+      <a href="https://www.law.go.kr/법령/민사소송법" target="_blank" rel="noopener">국가법령정보센터 — 민사소송법 제128조(소송구조의 요건), 제129조(구조의 범위), 제132조(소송비용의 추심), 제133조(불복)</a>
+      <a href="https://help.scourt.go.kr/nm/min_1/min_1_1/min_1_1_3/index.html" target="_blank" rel="noopener">법원 전자민원센터 — 소송구조(소 제기)</a>
+      <a href="https://help.scourt.go.kr/nm/min_16/min_16_1/index.html" target="_blank" rel="noopener">법원 전자민원센터 — 소송구조제도</a>
+      <a href="https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&amp;csmSeq=568&amp;ccfNo=2&amp;cciNo=2&amp;cnpClsNo=1" target="_blank" rel="noopener">찾기쉬운 생활법령정보 — 나홀로 민사소송, 법률구조제도</a>
+    </div>
+    <p class="disclaimer">※ 본 아티클은 법령과 공개 자료를 정리한 정보성 콘텐츠이며 법률 자문이 아닙니다. 인지·송달료 금액, 서식, 법률구조공단 대상 기준은 개정될 수 있으니 접수 전 관할 법원과 대한법률구조공단(132)에서 확인하시기 바랍니다.</p>
+  </div>
+<!-- HUB:RELATED:BEGIN -->
+<style>
+.hub-bc{font-size:13px;color:#5b6672;margin:0 0 18px;font-family:'Noto Sans KR',sans-serif}
+.hub-bc a{color:#5b6672;text-decoration:none}.hub-bc a:hover{text-decoration:underline}
+.hub-rel{margin:38px 0 6px;padding:20px 22px;border:1px solid #e3e8ee;border-radius:10px;
+  background:#fafbfc;font-family:'Noto Sans KR',sans-serif}
+.hub-rel h2{font-size:15px;margin:0 0 14px;font-weight:700;color:#12202e;
+  font-family:'Noto Sans KR',sans-serif;border:0;padding:0}
+.hub-rel ul{list-style:none;padding:0;margin:0}
+.hub-rel li{padding:7px 0;font-size:14.5px;line-height:1.55}
+.hub-rel li a{color:#12202e;text-decoration:none}
+.hub-rel li a:hover{color:#1a5f8a;text-decoration:underline}
+.hub-rel .hub-more{margin:14px 0 0;font-size:13.5px}
+.hub-rel .hub-more a{color:#1a5f8a;text-decoration:none;font-weight:700}
+</style>
+<aside class="hub-rel">
+  <h2>같은 분야 다른 글 — 법률·행정</h2>
+  <ul>
+    <li><a href="/2026-08-14-공소시효-계산법">공소시효 계산법 — 죄목별 기간과 정지·폐지 기준 정리</a></li>
+    <li><a href="/2026-08-22-약식명령-정식재판-청구방법">약식명령 정식재판 청구 방법 — 7일 기간과 벌금 인상 가능 여부 정리</a></li>
+    <li><a href="/2026-08-31-기소유예-전과-기록-여부">기소유예 뜻 — 불기소 처분 종류와 전과 기록 남는지 여부</a></li>
+    <li><a href="/2026-08-15-모바일-주민등록증-발급방법">모바일 주민등록증 발급방법 — 신청 절차와 사용처, 재발급 기준 정리</a></li>
+    <li><a href="/2026-10-01-개인정보-분쟁조정-신청방법">개인정보 분쟁조정 신청방법 — 집단분쟁조정 참여 절차와 조정 효력</a></li>
+    <li><a href="/2026-10-04-국민참여재판-절차-의사확인서-평결효력">국민참여재판 절차 — 7일 의사확인서와 배제결정 사유, 평결 효력</a></li>
+    <li><a href="/2026-10-09-보이스피싱-피해금-환급-순서-지급정지-기한">보이스피싱 피해금 환급 순서 — 지급정지 요청 후 서류 제출 기한 확인</a></li>
+    <li><a href="/2026-10-12-지급명령-신청방법-인지대-이의신청-2주">지급명령 신청방법 — 인지대·송달료 계산과 이의신청 2주, 확정 후 강제집행 순서</a></li>
+    <li><a href="/2026-10-20-행정심판-청구방법-청구기간-90일-180일-재결절차">행정심판 청구방법 — 청구기간 90일·180일 계산과 재결 60일, 집행정지와 비용</a></li>
+    <li><a href="/2026-10-16-중고거래-사기-신고방법-고소-배상명령-순서">중고거래 사기 신고방법 — 지급정지 안 되는 이유와 고소·배상명령 순서</a></li>
+    <li><a href="/2026-10-28-국선변호인-선정-자격-직권-선정-6가지-사유-빈곤-청구-비용">국선변호인 선정 자격 — 구속·미성년자·70세 이상 직권 선정 사유와 빈곤 청구</a></li>
+    <li><a href="/2026-11-06-소액사건심판-비용-인지대-송달료-이행권고결정-이의-2주">소액사건심판 비용 — 인지대·송달료와 이행권고결정 이의 2주</a></li>
+    <li><a href="/2026-11-07-개인정보-열람-요구-어디에-기업-공공기관-요구-절차-수수료-거절-사유">개인정보 열람 요구 어디에 — 기업·공공기관 요구 절차와 수수료, 거절 사유</a></li>
+    <li><a href="/2026-11-14-상속포기-한정승인-비교-3개월-기한-비용-준비물-선택-이유">상속포기 한정승인 비교 — 3개월 기한과 비용·준비물, 선택 이유</a></li>
+    <li><a href="/2026-11-15-공동인증서-금융인증서-비교-유효기간-저장-위치-발급-비용-갱신-시기-사용처">공동인증서 금융인증서 비교 — 유효기간과 저장 위치, 발급 비용·갱신 시기, 사용처</a></li>
+    <li><a href="/2026-11-23-집행유예-선고유예-비교-뜻-요건-유예기간-전과-기록-실효">집행유예 선고유예 비교 — 뜻·요건·유예기간·전과 기록·실효</a></li>
+    <li><a href="/2026-12-02-내용증명-효력-작성-요령-준비물-시효-6개월-주의사항">내용증명 효력 — 작성 요령·준비물·시효 6개월 주의사항</a></li>
+    <li><a href="/2026-12-10-모욕죄-고소-어디에-접수처-고소기간-6개월-주의사항-명예훼손-법정형-구분">모욕죄 고소 어디에 — 접수처·고소기간 6개월·주의사항, 명예훼손 법정형 구분</a></li>
+    <li><a href="/2026-12-18-과태료-이의제기-어디에-60일-기간-자진납부-감경-20퍼센트-미납-가산금-얼마까지">과태료 이의제기 어디에 — 60일 기간과 자진납부 감경 20%, 미납 가산금 얼마까지</a></li>
+  </ul>
+  <p class="hub-more"><a href="/law/">법률·행정 전체 보기 →</a></p>
+</aside>
+<!-- HUB:RELATED:END -->
+</article>
+<!-- BIZINFO:BEGIN -->
+<div style="text-align:center;padding:16px 12px;font-size:12px;line-height:1.7;color:#6b7280;background:#f5f5f5;border-top:1px solid #e5e7eb;">
+  <p style="margin:0;">에브라임 시드(Ephraim Seed) · 대표 김남호 · 사업자등록번호 359-05-03748</p>
+  <p style="margin:2px 0 0;">인천광역시 연수구 아카데미로 446 · 전화 010-5944-0714 · 이메일 ephraimseed88@gmail.com</p>
+  <p style="margin:2px 0 0;">© 2026 에브라임 시드(Ephraim Seed) All Rights Reserved</p>
+</div>
+<!-- BIZINFO:END -->
+</body>
+</html>
