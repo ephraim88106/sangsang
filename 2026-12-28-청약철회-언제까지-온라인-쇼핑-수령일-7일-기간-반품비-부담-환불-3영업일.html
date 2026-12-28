@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>청약철회 언제까지 — 온라인 쇼핑 수령일 7일 기간과 반품비 부담, 환불 3영업일 | 기술·AI</title>
+  <meta name="description" content="온라인 쇼핑 청약철회는 상품을 받은 날부터 7일 이내에 의사를 밝히면 된다. 기산일, 광고와 다를 때의 30일·3개월 기간, 단순변심 반품비 부담 주체, 철회가 제한되는 상품, 환불 3영업일과 지연배상금, 신청 순서를 정리했다.">
+  <meta name="keywords" content="청약철회 기간, 청약철회 7일, 온라인 쇼핑 반품, 단순변심 반품비, 환불 3영업일, 청약철회 제한 상품, 전자상거래법 청약철회, 청약철회 방법">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif; font-size: 17px; line-height: 1.8; color: #1a1a1a; background: #f2f4f8; }
+    .article-wrap { max-width: 800px; margin: 0 auto; background: #fff; }
+    .hero { background: linear-gradient(135deg, #0d47a1 0%, #1565c0 45%, #0277bd 100%); padding: 48px 36px 40px; position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; right: -60px; bottom: -60px; width: 220px; height: 220px; background: rgba(255,255,255,0.05); border-radius: 50%; }
+    .category-badge { display: inline-block; background: #bbdefb; color: #0d47a1; font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 20px; letter-spacing: 0.5px; margin-bottom: 20px; }
+    .hero h1 { font-size: clamp(21px, 3.8vw, 30px); font-weight: 900; color: #fff; line-height: 1.45; margin-bottom: 16px; word-break: keep-all; }
+    .hero-sub { color: rgba(255,255,255,0.80); font-size: 15px; line-height: 1.7; word-break: keep-all; }
+    .hero-meta { margin-top: 24px; font-size: 13px; color: rgba(255,255,255,0.58); display: flex; gap: 16px; flex-wrap: wrap; }
+    .body-content { padding: 40px 36px; }
+    .summary-box { background: #e3f2fd; border-left: 5px solid #1565c0; border-radius: 0 12px 12px 0; padding: 24px 28px; margin-bottom: 40px; }
+    .summary-box h2 { font-size: 14px; font-weight: 700; color: #1565c0; letter-spacing: 1px; margin-bottom: 14px; }
+    .summary-box ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .summary-box li { font-size: 15.5px; color: #0d47a1; font-weight: 500; padding-left: 22px; position: relative; word-break: keep-all; }
+    .summary-box li::before { content: '▶'; position: absolute; left: 0; color: #1565c0; font-size: 11px; top: 4px; }
+    h2.sec { font-size: 21px; font-weight: 800; color: #0d47a1; margin: 40px 0 16px; padding-bottom: 10px; border-bottom: 2px solid #e3f2fd; word-break: keep-all; }
+    h3.sub { font-size: 17px; font-weight: 700; color: #1565c0; margin: 26px 0 10px; word-break: keep-all; }
+    p { margin-bottom: 16px; word-break: keep-all; color: #333; }
+    strong { color: #0d47a1; }
+    ul.plain { margin: 0 0 18px 0; padding-left: 20px; }
+    ul.plain li { margin-bottom: 8px; word-break: keep-all; }
+    .pullquote { background: #eef5fd; border-left: 4px solid #64b5f6; padding: 20px 24px; margin: 28px 0; border-radius: 0 8px 8px 0; font-size: 16.5px; font-weight: 600; color: #0d47a1; line-height: 1.75; word-break: keep-all; }
+    .infographic-section { background: #f0f6fd; border-radius: 16px; padding: 36px 28px; margin: 40px 0; }
+    .infographic-section h3 { font-size: 16px; font-weight: 700; color: #0d47a1; margin-bottom: 28px; text-align: center; }
+    .bar-chart { display: flex; flex-direction: column; gap: 18px; }
+    .bar-item { display: flex; flex-direction: column; gap: 6px; }
+    .bar-label { font-size: 13.5px; font-weight: 600; color: #37474f; display: flex; justify-content: space-between; gap: 10px; }
+    .bar-label .val { color: #0d47a1; font-weight: 700; white-space: nowrap; }
+    .bar-track { height: 26px; background: #d6e6f7; border-radius: 6px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 6px; display: flex; align-items: center; padding-left: 10px; font-size: 12px; font-weight: 700; color: #fff; }
+    .bar-teal { background: linear-gradient(90deg, #0d47a1, #64b5f6); }
+    .bar-cyan { background: linear-gradient(90deg, #0d47a1, #90caf9); }
+    .bar-amber { background: linear-gradient(90deg, #ef6c00, #ffb300); }
+    .bar-blue { background: linear-gradient(90deg, #0d47a1, #64b5f6); }
+    .bar-grey { background: linear-gradient(90deg, #546e7a, #90a4ae); }
+    table.rate { width: 100%; border-collapse: collapse; margin: 22px 0; font-size: 14.5px; }
+    table.rate th, table.rate td { border: 1px solid #c5d9ee; padding: 10px 12px; text-align: left; word-break: keep-all; }
+    table.rate th { background: #e3f2fd; color: #0d47a1; font-weight: 700; }
+    table.rate td.up { color: #0d47a1; font-weight: 700; }
+    table.rate td.down { color: #c62828; font-weight: 700; }
+    table.rate td.new { color: #ef6c00; font-weight: 700; }
+    .steps { counter-reset: st; display: flex; flex-direction: column; gap: 14px; margin: 22px 0; }
+    .step { position: relative; padding-left: 46px; }
+    .step::before { counter-increment: st; content: counter(st); position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 50%; background: #1565c0; color: #fff; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; }
+    .step-t { font-weight: 700; color: #0d47a1; margin-bottom: 2px; }
+    .step-d { font-size: 14.5px; color: #455a64; line-height: 1.65; word-break: keep-all; }
+    .impact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; margin: 24px 0; }
+    .impact-card { background: #fff; border: 1.5px solid #bbdefb; border-radius: 12px; padding: 20px; text-align: center; }
+    .impact-num { font-size: 26px; font-weight: 900; color: #0d47a1; display: block; margin-bottom: 6px; }
+    .impact-label { font-size: 13px; color: #546e7a; line-height: 1.5; }
+    .flow { display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px; margin: 8px 0 4px; }
+    .flow-box { flex: 1 1 150px; background: #fff; border: 1.5px solid #bbdefb; border-radius: 10px; padding: 14px 16px; }
+    .flow-box .ft { font-size: 13px; font-weight: 700; color: #1565c0; margin-bottom: 4px; }
+    .flow-box .fd { font-size: 13px; color: #546e7a; line-height: 1.55; word-break: keep-all; }
+    .legend { font-size: 13.5px; color: #37474f; }
+    .legend span.key { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; vertical-align: middle; }
+    .note { font-size: 12.5px; color: #90a4ae; margin-top: 12px; margin-bottom: 0; }
+    .formula { background: #f0f6fd; border: 1.5px dashed #64b5f6; border-radius: 12px; padding: 22px 24px; margin: 24px 0; text-align: center; }
+    .formula .f-main { font-size: 16.5px; font-weight: 800; color: #0d47a1; line-height: 1.8; word-break: keep-all; }
+    .formula .f-note { font-size: 13px; color: #0277bd; margin-top: 10px; margin-bottom: 0; }
+    .warnbox { background: #fff8e1; border-left: 5px solid #f9a825; border-radius: 0 12px 12px 0; padding: 20px 24px; margin: 26px 0; }
+    .warnbox .wt { font-size: 14px; font-weight: 800; color: #ef6c00; margin-bottom: 8px; }
+    .warnbox p { font-size: 15px; color: #5d4037; margin-bottom: 0; word-break: keep-all; }
+    .case { background: #fff; border: 1.5px solid #bbdefb; border-left: 5px solid #1565c0; border-radius: 0 10px 10px 0; padding: 18px 22px; margin: 20px 0; }
+    .case .ct { font-size: 13.5px; font-weight: 800; color: #0d47a1; margin-bottom: 6px; letter-spacing: 0.3px; }
+    .case p { font-size: 14.8px; margin-bottom: 8px; }
+    .case p:last-child { margin-bottom: 0; }
+    .hashtag-wrap { margin-top: 44px; padding-top: 24px; border-top: 1px solid #e0e0e0; display: flex; flex-wrap: wrap; gap: 8px; }
+    .hashtag { background: #e3f2fd; color: #1565c0; font-size: 13px; font-weight: 600; padding: 5px 14px; border-radius: 20px; }
+    .sources { margin-top: 36px; padding: 20px 24px; background: #fafafa; border-radius: 10px; border: 1px solid #e0e0e0; }
+    .sources h4 { font-size: 13px; font-weight: 700; color: #546e7a; margin-bottom: 10px; letter-spacing: 0.5px; }
+    .sources a { display: block; font-size: 13px; color: #1565c0; text-decoration: none; margin-bottom: 5px; line-height: 1.5; word-break: break-all; }
+    .sources a:hover { text-decoration: underline; }
+    .disclaimer { margin-top: 20px; font-size: 12.5px; color: #9e9e9e; line-height: 1.7; padding: 16px 20px; background: #fafafa; border-radius: 8px; border: 1px solid #eeeeee; }
+    @media (max-width: 600px) { .hero { padding: 32px 20px 28px; } .body-content { padding: 28px 20px; } .infographic-section { padding: 24px 16px; } table.rate { font-size: 13px; } table.rate th, table.rate td { padding: 8px 7px; } }
+  </style>
+<!-- SEO:BEGIN -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://sangsang.ephseed.com/2026-12-28-%EC%B2%AD%EC%95%BD%EC%B2%A0%ED%9A%8C-%EC%96%B8%EC%A0%9C%EA%B9%8C%EC%A7%80-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EC%87%BC%ED%95%91-%EC%88%98%EB%A0%B9%EC%9D%BC-7%EC%9D%BC-%EA%B8%B0%EA%B0%84-%EB%B0%98%ED%92%88%EB%B9%84-%EB%B6%80%EB%8B%B4-%ED%99%98%EB%B6%88-3%EC%98%81%EC%97%85%EC%9D%BC">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="생생 정보통">
+<meta property="og:title" content="청약철회 언제까지 — 온라인 쇼핑 수령일 7일 기간과 반품비 부담, 환불 3영업일 | 기술·AI">
+<meta property="og:description" content="온라인 쇼핑 청약철회는 상품을 받은 날부터 7일 이내에 의사를 밝히면 된다. 기산일, 광고와 다를 때의 30일·3개월 기간, 단순변심 반품비 부담 주체, 철회가 제한되는 상품, 환불 3영업일과 지연배상금, 신청 순서를 정리했다.">
+<meta property="og:url" content="https://sangsang.ephseed.com/2026-12-28-%EC%B2%AD%EC%95%BD%EC%B2%A0%ED%9A%8C-%EC%96%B8%EC%A0%9C%EA%B9%8C%EC%A7%80-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EC%87%BC%ED%95%91-%EC%88%98%EB%A0%B9%EC%9D%BC-7%EC%9D%BC-%EA%B8%B0%EA%B0%84-%EB%B0%98%ED%92%88%EB%B9%84-%EB%B6%80%EB%8B%B4-%ED%99%98%EB%B6%88-3%EC%98%81%EC%97%85%EC%9D%BC">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://sangsang.ephseed.com/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sangsang.ephseed.com/assets/og-default.png">
+<meta property="article:published_time" content="2026-12-28T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-28T09:00:00+09:00">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N28MJLW4W9"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-N28MJLW4W9");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://sangsang.ephseed.com/#organization", "name": "생생 정보통", "url": "https://sangsang.ephseed.com/"}, {"@type": "WebSite", "@id": "https://sangsang.ephseed.com/#website", "url": "https://sangsang.ephseed.com/", "name": "생생 정보통", "description": "매일 아침 배달되는 경제·정책·생활 정보 브리핑", "inLanguage": "ko-KR", "publisher": {"@id": "https://sangsang.ephseed.com/#organization"}}, {"@type": "Article", "@id": "https://sangsang.ephseed.com/2026-12-28-%EC%B2%AD%EC%95%BD%EC%B2%A0%ED%9A%8C-%EC%96%B8%EC%A0%9C%EA%B9%8C%EC%A7%80-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EC%87%BC%ED%95%91-%EC%88%98%EB%A0%B9%EC%9D%BC-7%EC%9D%BC-%EA%B8%B0%EA%B0%84-%EB%B0%98%ED%92%88%EB%B9%84-%EB%B6%80%EB%8B%B4-%ED%99%98%EB%B6%88-3%EC%98%81%EC%97%85%EC%9D%BC#page", "url": "https://sangsang.ephseed.com/2026-12-28-%EC%B2%AD%EC%95%BD%EC%B2%A0%ED%9A%8C-%EC%96%B8%EC%A0%9C%EA%B9%8C%EC%A7%80-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EC%87%BC%ED%95%91-%EC%88%98%EB%A0%B9%EC%9D%BC-7%EC%9D%BC-%EA%B8%B0%EA%B0%84-%EB%B0%98%ED%92%88%EB%B9%84-%EB%B6%80%EB%8B%B4-%ED%99%98%EB%B6%88-3%EC%98%81%EC%97%85%EC%9D%BC", "headline": "청약철회 언제까지 — 온라인 쇼핑 수령일 7일 기간과 반품비 부담, 환불 3영업일 | 기술·AI", "description": "온라인 쇼핑 청약철회는 상품을 받은 날부터 7일 이내에 의사를 밝히면 된다. 기산일, 광고와 다를 때의 30일·3개월 기간, 단순변심 반품비 부담 주체, 철회가 제한되는 상품, 환불 3영업일과 지연배상금, 신청 순서를 정리했다.", "inLanguage": "ko-KR", "image": "https://sangsang.ephseed.com/assets/og-default.png", "isPartOf": {"@id": "https://sangsang.ephseed.com/#website"}, "datePublished": "2026-12-28", "dateModified": "2026-12-28", "author": {"@id": "https://sangsang.ephseed.com/#organization"}, "publisher": {"@id": "https://sangsang.ephseed.com/#organization"}}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+
+<!-- ============================================= -->
+<!-- 카카오 애드핏 광고 — ads_fix.py 자동 주입      -->
+<!-- 직접 지우지 말 것. 지우면 그 페이지는 무수익.   -->
+<!-- ============================================= -->
+<div style="display:flex;justify-content:center;margin:12px 0;overflow:hidden;max-width:100%;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-EVlth33UH8CTDu2u"
+data-ad-width="728"
+data-ad-height="90"></ins>
+</div>
+<div class="kakao-right-fixed" style="position:fixed;top:100px;right:10px;z-index:1000;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-KMCr4AoIjIDsi9XA"
+data-ad-width="160"
+data-ad-height="600"></ins>
+</div>
+<style>@media (max-width:1200px){.kakao-right-fixed{display:none !important;}}</style>
+<!-- 새 도메인 전용 유닛 -->
+<div class="kakao-ad-lead" style="display:flex;justify-content:center;align-items:center;margin:14px auto;max-width:100%;overflow:hidden;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-qqfX36xk8gz6faM6"
+data-ad-width="320"
+data-ad-height="50"></ins>
+</div>
+<style>
+/* 728x90 은 모바일 화면에 들어가지 않는다. 가로 넘침·미노출 방지 */
+@media (max-width:767px){
+  ins.kakao_ad_area[data-ad-width="728"]{display:none !important;}
+  .fixed-top-ad{display:none !important;}
+}
+</style>
+<script type="text/javascript" src="//t1.kakaocdn.net/kas/static/ba.min.js" async></script>
+
+<article class="article-wrap">
+<!-- HUB:BREADCRUMB:BEGIN -->
+<nav class="hub-bc"><a href="/">생생 정보통</a> &rsaquo; <a href="/life/">통신·생활지원</a></nav>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생생 정보통", "item": "https://sangsang.ephseed.com/"}, {"@type": "ListItem", "position": 2, "name": "통신·생활지원", "item": "https://sangsang.ephseed.com/life/"}]}</script>
+<!-- HUB:BREADCRUMB:END -->
+  <header class="hero">
+    <div class="category-badge">📱 기술 · AI</div>
+    <h1>청약철회 언제까지 —<br>온라인 쇼핑 수령일 7일 기간과 반품비 부담, 환불 3영업일</h1>
+    <p class="hero-sub">온라인 쇼핑몰, 앱, 해외직구 사이트에서 산 물건이 마음에 안 들 때 법이 정한 철회 기간은 얼마인지, 기간은 언제부터 세는지, 반품 배송비는 누가 내는지, 환불은 언제까지 받아야 하는지를 순서대로 정리했다.</p>
+    <div class="hero-meta">
+      <span>📱 기술 · AI</span>
+      <span>📅 2026년 12월 28일</span>
+      <span>⏱️ 약 7분</span>
+    </div>
+  </header>
+  <div class="body-content">
+    <div class="summary-box">
+      <h2>핵심 요약</h2>
+      <ul>
+        <li>온라인·모바일 구매의 단순변심 청약철회는 <b>상품을 받은 날부터 7일 이내</b>에 철회 의사를 밝히면 된다. 기산일은 결제일이 아니라 <b>수령일</b>이다.</li>
+        <li>상품이 <b>광고와 다르거나 계약과 다르게 이행</b>된 경우에는 받은 날부터 3개월, 그 사실을 안 날부터 30일 이내로 길어지고, 반품 배송비도 판매자가 낸다. 단순변심의 반품비는 소비자 부담이 원칙이다.</li>
+        <li>포장 훼손 복제 상품, 소비자 책임으로 훼손된 상품 등은 철회가 제한될 수 있다. 환불은 <b>반품 상품을 돌려받은 날부터 3영업일 이내</b>이고, 늦으면 지연배상금이 붙는다.</li>
+      </ul>
+    </div>
+
+    <h2 class="sec">1. 청약철회란 — 온라인 구매에만 있는 철회권</h2>
+    <p>청약철회는 계약을 맺은 뒤에도 일정 기간 안에 <strong>이유를 묻지 않고 구매를 없던 일로 돌리는 권리</strong>다. 「전자상거래 등에서의 소비자보호에 관한 법률」(전자상거래법)이 인터넷 쇼핑몰, 모바일 앱, 홈쇼핑, 방문판매 등 비대면 거래의 소비자에게 보장한다. 매장에서 직접 보고 산 물건에는 이 규정이 적용되지 않고, 환불 여부는 매장 정책이나 민법에 따라 달라진다.</p>
+    <p>이 권리를 막는 약관은 힘이 없다. 법 제35조는 전자상거래법을 위반한 약관 조항을 무효로 본다. 그래서 쇼핑몰에 "단순변심 환불 불가"라고 적혀 있어도, 법이 정한 제한 사유에 해당하지 않는다면 그 문구만으로 철회를 막을 수 없다는 것이 공정거래위원회와 법률 해설의 공통된 설명이다.</p>
+
+    <h2 class="sec">2. 청약철회 기간 — 언제부터 7일을 세나</h2>
+    <p>가장 흔한 오해는 "결제한 날부터 7일"이라는 생각이다. 안내문 기준으로는 <strong>계약 내용을 적은 서면(전자문서 포함)을 받은 날과 상품을 실제로 공급받은 날 중 늦은 날</strong>부터 7일이다. 택배로 받는 일반 상품이라면 사실상 수령일이 기산일이다. 연말 주문이 배송 지연으로 늦게 도착했다면 그만큼 철회 가능 기간도 뒤로 밀린다.</p>
+    <div class="formula">
+      <div class="f-main">단순변심 철회 기한 = 상품 수령일 + 7일<br>광고와 다른 상품 = 수령일 + 3개월 (또는 안 날 + 30일)</div>
+      <p class="f-note">두 기간은 서로 다른 사유에 적용되므로 섞어서 계산하지 않는다.</p>
+    </div>
+    <h3 class="sub">반품 상품이 7일 안에 도착해야 하나</h3>
+    <p>그렇지 않다. 공정위는 7일 이내에 취소·환불하겠다는 <b>의사표시를 하면 되고</b>, 반품한 상품이 7일 안에 쇼핑몰에 도착해야 한다고 소비자에게 의무를 지우지 않는다고 밝혔다. 일부 의류 쇼핑몰이 "수령 후 3일 이내 접수, 7일 이내 도착" 같은 식으로 기간을 임의로 줄여 표시하다 시정조치를 받은 사례도 있다. 쇼핑몰 안내가 법정 기간보다 짧다면 법정 기간이 우선이다.</p>
+
+    <h2 class="sec">3. 광고와 다른 상품 — 3개월·30일과 비용 부담</h2>
+    <p>받은 상품이 광고·표시 내용과 다르거나 계약 내용과 다르게 이행된 경우는 단순변심과 완전히 다른 규정이 적용된다. 상품을 공급받은 날부터 <strong>3개월 이내</strong>, 그 사실을 알았거나 알 수 있었던 날부터 <strong>30일 이내</strong>에 철회할 수 있다. 이 기간은 앞서 말한 7일 기간이 이미 지났거나 철회가 제한되는 상품이어도 적용된다.</p>
+    <table class="rate">
+      <tr><th>구분</th><th>철회 기간</th><th>반품 배송비</th></tr>
+      <tr><td>단순변심(마음이 바뀜)</td><td class="up">수령일부터 7일 이내</td><td>소비자 부담 원칙</td></tr>
+      <tr><td>상품 하자·오배송</td><td class="up">받은 날부터 3개월, 안 날부터 30일</td><td class="down">판매자 부담</td></tr>
+      <tr><td>광고·표시와 다른 상품</td><td class="up">받은 날부터 3개월, 안 날부터 30일</td><td class="down">판매자 부담</td></tr>
+    </table>
+    <p>단순변심의 반품 배송비는 법률 칼럼들이 편도 2,500~3,500원 안팎이라고 소개하지만 법정 금액은 아니며, 쇼핑몰과 상품 크기에 따라 다르다. 판매자 귀책이라면 법 제18조에 따라 반환 비용을 판매자가 부담하고, 소비자에게 위약금이나 손해배상을 청구할 수 없다.</p>
+    <div class="warnbox">
+      <div class="wt">⚠ 교환은 청약철회에 들어가지 않는다</div>
+      <p>법제처는 전자상거래법상 청약철회에 상품 교환이 포함되지 않는다고 해석한 적이 있다. 사이즈 교환이나 색상 교환은 법정 권리라기보다 쇼핑몰 정책에 따르는 서비스에 가깝다. 교환이 막히면 철회(환불)를 먼저 요구하는 방법을 생각해 볼 수 있다.</p>
+    </div>
+
+    <h2 class="sec">4. 철회가 제한되는 상품 — 어디까지 막히나</h2>
+    <p>법은 청약철회가 어려운 경우를 제한적으로 열거한다. 해설을 종합하면 대표적으로 아래와 같다.</p>
+    <ul class="plain">
+      <li><strong>소비자 책임으로 상품이 멸실·훼손된 경우</strong>: 다만 내용물을 확인하려고 포장을 뜯은 정도는 훼손으로 보지 않는다.</li>
+      <li><strong>사용 또는 일부 소비로 가치가 현저히 줄어든 경우</strong></li>
+      <li><strong>시간이 지나 다시 팔기 곤란할 만큼 가치가 떨어진 경우</strong>: 신선식품, 생화 등.</li>
+      <li><strong>복제가 가능한 상품의 포장을 훼손한 경우</strong>: 음반, 영상물, 소프트웨어 패키지 등.</li>
+      <li><strong>디지털콘텐츠·용역의 제공이 이미 시작된 경우</strong></li>
+      <li><strong>소비자 주문에 따라 개별 생산되는 상품</strong>: 주문제작 상품 등.</li>
+    </ul>
+    <p>핵심은 <b>사업자가 사전에 알렸는지</b>다. 위 사유에 해당하더라도 판매자가 포장 등 소비자가 쉽게 알 수 있는 곳에 철회가 제한된다는 사실을 표시하거나 시험용 상품을 제공하는 등의 조치를 하지 않았다면 철회가 가능하다는 것이 법 제17조의 구조다. 주문제작 상품도 "주문제작이라서 환불 불가"라는 한 줄로 끝나지 않는다. 별도로 고지하고 소비자의 서면 동의를 얻어야 하며, 기성품에 이름만 새긴 정도는 개별 생산으로 보기 어렵다는 해설이 있다. 상품 훼손의 책임이 누구에게 있는지 다툼이 생기면 입증 책임은 사업자 쪽에 있다.</p>
+
+    <h2 class="sec">5. 환불은 언제까지 — 3영업일과 지연배상금</h2>
+    <p>철회가 접수되고 상품을 돌려받으면 판매자는 <strong>반품 상품을 받은 날부터 3영업일 이내</strong>에 대금을 환급해야 한다. 기한을 넘기면 초과한 기간에 대해 <b>연 15%의 지연배상금</b>을 지급해야 한다는 것이 법률 해설들의 설명이다. 3영업일의 기산점은 상황에 따라 세부 조문이 다르므로 분쟁이 생기면 국가법령정보센터의 제18조를 직접 확인하는 것이 안전하다.</p>
+    <p>신용카드 결제라면 판매자가 환급을 미루는 동안 카드사에 대금 청구 중단을 요청할 수 있다. 대금을 실제로 받은 결제대행업체가 있을 때는 거래 당사자가 아니어도 대금 반환에 연대책임을 지도록 규정돼 있다는 판례 요지도 있다.</p>
+
+    <div class="infographic-section">
+      <h3>청약철회 핵심 숫자</h3>
+      <div class="impact-grid">
+        <div class="impact-card"><span class="impact-num">7일</span><span class="impact-label">단순변심 철회 기간(수령일 기준)</span></div>
+        <div class="impact-card"><span class="impact-num">30일</span><span class="impact-label">하자·광고와 다를 때 안 날부터</span></div>
+        <div class="impact-card"><span class="impact-num">3개월</span><span class="impact-label">받은 날부터 최대 기간</span></div>
+        <div class="impact-card"><span class="impact-num">3영업일</span><span class="impact-label">반품 수령 후 환급 기한</span></div>
+      </div>
+      <h3 style="margin-top:32px">철회 가능 기간 비교 (일 환산, 3개월=90일)</h3>
+      <div class="bar-chart">
+        <div class="bar-item"><div class="bar-label"><span>단순변심</span><span class="val">7일</span></div><div class="bar-track"><div class="bar-fill bar-blue" style="width:8%"></div></div></div>
+        <div class="bar-item"><div class="bar-label"><span>하자 인지 후 철회</span><span class="val">30일</span></div><div class="bar-track"><div class="bar-fill bar-teal" style="width:33%"></div></div></div>
+        <div class="bar-item"><div class="bar-label"><span>광고와 다른 상품(수령일 기준 한도)</span><span class="val">3개월</span></div><div class="bar-track"><div class="bar-fill bar-teal" style="width:100%"></div></div></div>
+      </div>
+      <p class="note">막대 길이는 비교를 위해 3개월을 90일로 환산한 것이며 법정 일수가 아니다.</p>
+    </div>
+
+    <h2 class="sec">6. 청약철회 방법 — 신청 순서</h2>
+    <div class="steps">
+      <div class="step"><div class="step-t">수령일과 기한부터 확인한다</div><div class="step-d">택배 완료 시각과 주문 상세의 '반품·취소' 메뉴를 확인한다. 수령일 포함 7일 이내라면 의사표시가 우선이다.</div></div>
+      <div class="step"><div class="step-t">쇼핑몰 앱·고객센터에서 철회 의사를 남긴다</div><div class="step-d">앱의 반품 신청 화면이나 문의 게시판처럼 <b>기록이 남는 경로</b>를 쓴다. 전화만 했다면 통화 시각을 메모해 둔다.</div></div>
+      <div class="step"><div class="step-t">상품 상태를 보존해 반품한다</div><div class="step-d">포장과 구성품을 되도록 원상태로 두고, 사진을 찍어 둔다. 훼손 책임 다툼에 대비하는 기본 증거다.</div></div>
+      <div class="step"><div class="step-t">3영업일 안에 환급되는지 확인한다</div><div class="step-d">환급이 늦으면 서면(내용증명 포함)으로 독촉하고, 해결되지 않으면 한국소비자원 상담(국번 없이 1372)이나 소비자분쟁조정을 신청한다.</div></div>
+    </div>
+
+    <h2 class="sec">7. 나에게 미치는 영향과 행동 제안</h2>
+    <p>5만 원 상품을 사서 반품비 3,000원을 내고 돌려보내면 실질 손실은 3,000원이다. 반대로 상품 설명과 다른 물건이 왔다면 판매자가 전부 부담해야 하므로 <b>어느 사유로 철회하는지</b>가 비용을 갈라 놓는다. 광고 화면, 결제 내역, 상품 사진, 판매자와 나눈 대화를 캡처해 두면 "단순변심"으로 분류되는 것을 막는 근거가 된다.</p>
+    <ul class="plain">
+      <li>배송이 온 날 바로 <b>상품 상태를 확인</b>하고 마음이 바뀌었다면 7일을 넘기지 않는다.</li>
+      <li>주문제작·디지털콘텐츠·신선식품은 구매 전에 <b>철회 제한 고지</b>가 있는지 본다.</li>
+      <li>해외직구는 판매자가 외국 업체이면 국내법 적용과 구제 절차가 달라질 수 있으니, 결제 수단(카드 차지백 등)의 보호 제도를 함께 확인한다.</li>
+    </ul>
+
+    <div class="hashtag-wrap"><span class="hashtag">#청약철회</span><span class="hashtag">#청약철회기간</span><span class="hashtag">#온라인쇼핑반품</span><span class="hashtag">#단순변심</span><span class="hashtag">#전자상거래법</span><span class="hashtag">#환불3영업일</span><span class="hashtag">#소비자원1372</span></div>
+    <div class="sources">
+      <h4>📰 참고 출처</h4>
+      <a href="https://www.easylaw.go.kr/CSA/template/hwp/csm/2985/2-3-1-1/parsed/content.view.html" target="_blank" rel="noopener">생활법령정보 — 전자상거래 청약철회 안내</a>
+      <a href="https://www.easylaw.go.kr/CSA/template/hwp/csm/835/4-1-2-10/parsed/content.view.html" target="_blank" rel="noopener">생활법령정보 — 인터넷 쇼핑 청약철회와 환급</a>
+      <a href="https://www.law.go.kr/LSW/ftcInfoP.do?ftcSeq=489" target="_blank" rel="noopener">국가법령정보센터 — 공정거래위원회 심결·해석 자료</a>
+      <a href="https://www.moleg.go.kr/lawinfo/nwLwAnInfo.mo?cs_seq=445069" target="_blank" rel="noopener">법제처 — 청약철회등에 교환이 포함되는지 여부 해석</a>
+      <a href="https://news.seoul.go.kr/economy/?p=95" target="_blank" rel="noopener">서울특별시 경제분야 누리집 — 청약철회 안내</a>
+    </div>
+    <p class="disclaimer">※ 본 아티클은 공공기관 안내와 법률 해설을 정리한 정보성 콘텐츠이며 법률 자문이 아닙니다. 철회 제한 사유의 세부 요건, 3영업일 기산점, 지연배상금 이율은 개별 사안과 개정 시점에 따라 다를 수 있으므로 국가법령정보센터의 전자상거래법 제17조·제18조와 한국소비자원(1372) 상담으로 확인하시기 바랍니다.</p>
+  </div>
+
+
+<!-- HUB:RELATED:BEGIN -->
+<style>
+.hub-bc{font-size:13px;color:#5b6672;margin:0 0 18px;font-family:'Noto Sans KR',sans-serif}
+.hub-bc a{color:#5b6672;text-decoration:none}.hub-bc a:hover{text-decoration:underline}
+.hub-rel{margin:38px 0 6px;padding:20px 22px;border:1px solid #e3e8ee;border-radius:10px;
+  background:#fafbfc;font-family:'Noto Sans KR',sans-serif}
+.hub-rel h2{font-size:15px;margin:0 0 14px;font-weight:700;color:#12202e;
+  font-family:'Noto Sans KR',sans-serif;border:0;padding:0}
+.hub-rel ul{list-style:none;padding:0;margin:0}
+.hub-rel li{padding:7px 0;font-size:14.5px;line-height:1.55}
+.hub-rel li a{color:#12202e;text-decoration:none}
+.hub-rel li a:hover{color:#1a5f8a;text-decoration:underline}
+.hub-rel .hub-more{margin:14px 0 0;font-size:13.5px}
+.hub-rel .hub-more a{color:#1a5f8a;text-decoration:none;font-weight:700}
+</style>
+<aside class="hub-rel">
+  <h2>같은 분야 다른 글 — 통신·생활지원</h2>
+  <ul>
+    <li><a href="/2026-08-23-휴대폰-위약금-계산법">휴대폰 위약금 계산법 — 선택약정 할인반환금과 공시지원금 반환금 차이</a></li>
+    <li><a href="/2026-08-30-휴대폰-명의도용-확인방법">휴대폰 명의도용 확인방법 — 가입사실현황조회와 가입제한 신청 절차</a></li>
+    <li><a href="/2026-08-11-탄소중립포인트-신청방법">탄소중립포인트 신청방법 — 지급 대상과 적립 기준, 예산 소진 문제 정리</a></li>
+    <li><a href="/2026-08-28-조기폐차-지원금-신청방법">조기폐차 지원금 신청방법 — 배출가스 5등급 차량 조회와 상한액 산정</a></li>
+    <li><a href="/2026-10-03-배출권거래제-뜻-유상할당-비율">배출권거래제 뜻 — 유상할당 비율과 배출권 가격, 전기요금 영향</a></li>
+    <li><a href="/2026-10-11-전기차-보조금-신청방법-전환지원금-조건">전기차 보조금 신청방법 — 국비 상한과 가격 구간, 전환지원금 조건</a></li>
+    <li><a href="/2026-10-19-에너지바우처-대상-자격-지원금액-사용기한">에너지바우처 대상 자격 — 세대원 수별 지원금액과 사용기한 언제까지</a></li>
+    <li><a href="/2026-10-23-스미싱-문자-클릭-대처방법-악성앱-삭제-118-신고-소액결제-차단">스미싱 문자 클릭 대처방법 — 악성앱 삭제·118 신고·소액결제 차단 순서</a></li>
+    <li><a href="/2026-10-25-폐가전-무상수거-품목-종류-냉장고-소형가전-5개-조건-수거불가-확인">폐가전 무상수거 품목 종류 — 냉장고 1대·소형가전 5개 조건과 수거 불가 확인</a></li>
+    <li><a href="/2026-10-31-딥페이크-피해-신고방법-삭제-요청-순서-증거-확보-체크리스트">딥페이크 피해 신고방법 — 삭제 요청 순서와 증거 확보 체크리스트</a></li>
+    <li><a href="/2026-11-02-5등급-차량-운행제한-단속-계절관리제-과태료-제외-대상">5등급 차량 운행제한 언제까지 — 계절관리제 단속 시간·과태료 얼마·면제 대상</a></li>
+    <li><a href="/2026-11-10-에너지캐시백-지급-시기-절감률-1퍼센트-기준사용량-차감-방식-신규입주">에너지캐시백 지급 시기 — 절감률 1% 기준과 기준사용량·차감 방식·신규 입주 제외</a></li>
+    <li><a href="/2026-11-19-한파주의보-뜻-한파경보-발령-기온-비교-언제">한파주의보 뜻 — 한파경보와 발령 기온 비교, 언제 내려지나</a></li>
+    <li><a href="/2026-11-24-eSIM-개통방법-듀얼심-사용-조건-발급-비용-지원-기종">eSIM 개통방법 — 듀얼심 사용 조건과 발급 비용, 지원 기종</a></li>
+    <li><a href="/2026-11-27-음식물쓰레기-분리배출-종류-뼈-조개껍데기-양파껍질-일반쓰레기-구분-확인">음식물쓰레기 분리배출 종류 — 뼈·조개껍데기·양파껍질 일반쓰레기 구분 확인</a></li>
+    <li><a href="/2026-12-03-AI-기본법-워터마크-뜻-생성형-AI-표시-의무-범위-과태료-언제부터">AI 기본법 워터마크 뜻 — 생성형 AI 표시 의무 범위와 과태료 언제부터</a></li>
+    <li><a href="/2026-12-05-대형폐기물-수수료-소파-장롱-매트리스-품목별-금액-비교-신고-스티커-주의점">대형폐기물 수수료 — 소파·장롱·매트리스 품목별 금액 비교와 인터넷 신고·스티커 주의점</a></li>
+    <li><a href="/2026-12-11-휴대폰-개통-안면인증-대체-수단-모바일신분증-초본-조건-가입제한-해지">휴대폰 개통 안면인증 대체 수단 — 모바일 신분증·초본 조건과 가입제한 해지</a></li>
+    <li><a href="/2026-12-19-선택약정-25퍼센트-할인-받는-법-월정액-계산-공시지원금-유리한-쪽-재약정-시기">선택약정 25% 할인 받는 법 — 월정액 계산과 공시지원금 중 유리한 쪽, 재약정 시기</a></li>
+    <li><a href="/2026-12-13-K-패스-환급-받는-법-모두의-카드-기준금액-월-15회-이용-카드-재등록-주의">K-패스 환급 받는 법 — 모두의 카드 기준금액과 월 15회 이용, 카드 재등록 주의</a></li>
+    <li><a href="/2026-12-22-전기요금-누진제-구간-계산방법-하계-300-450kWh-기타계절-200-400kWh-경계">전기요금 누진제 구간 계산방법 — 하계 300·450kWh와 기타계절 200·400kWh 경계</a></li>
+  </ul>
+  <p class="hub-more"><a href="/life/">통신·생활지원 전체 보기 →</a></p>
+</aside>
+<!-- HUB:RELATED:END -->
+</article>
+<!-- BIZINFO:BEGIN -->
+<div style="text-align:center;padding:16px 12px;font-size:12px;line-height:1.7;color:#6b7280;background:#f5f5f5;border-top:1px solid #e5e7eb;">
+  <p style="margin:0;">에브라임 시드(Ephraim Seed) · 대표 김남호 · 사업자등록번호 359-05-03748</p>
+  <p style="margin:2px 0 0;">인천광역시 연수구 아카데미로 446 · 전화 010-5944-0714 · 이메일 ephraimseed88@gmail.com</p>
+  <p style="margin:2px 0 0;">© 2026 에브라임 시드(Ephraim Seed) All Rights Reserved</p>
+</div>
+<!-- BIZINFO:END -->
+</body>
+</html>
